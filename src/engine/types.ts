@@ -473,7 +473,19 @@ export interface PhaseDef {
 	intro?: string;
 }
 
+/** Ce qu'une expédition emporte : des quantités par unité, ressource ou bâtiment. */
+export interface ExpeditionCargo {
+	units?: Record<Id, number>;
+	resources?: Record<Id, number>;
+	buildings?: Record<Id, number>;
+}
+
 export interface ScenarioDef {
+	/**
+	 * Ce qu'il faut envoyer pour lancer l'expédition vers ce scénario. `required` : prérempli et impossible à retirer (sans quoi
+	 * on ne part pas). `suggested` : prérempli, mais la joueuse peut le changer. Une variante d'un héros compte pour lui.
+	 */
+	expedition?: { required?: ExpeditionCargo; suggested?: ExpeditionCargo };
 	/** Expédition : secondes avant l'échec (tout le monde rentre). */
 	timeLimit?: number;
 	/** Expédition gagnée : butin ajouté au stock de la base. */

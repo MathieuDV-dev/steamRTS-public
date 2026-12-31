@@ -6,6 +6,7 @@
 	"fertility": { "food": "hay", "perFarm": 1 },
 	"resources": [],
 	"units": {},
+	"expedition": { "required": { "units": { "garreth": 1 } } },
 	"objectives": [{ "id": "rebouteux", "type": "signal", "on": "event.done", "match": { "event": "rebouteux-trouve" } }],
 	"victory": "all",
 	"events": [

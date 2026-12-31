@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { build } from "esbuild";
 
-const HTML = "editeur-scenarios.html";
+const HTML = "tools/editeur-scenarios.html";
 const entry = `
 import { mergeHeroes, withHeroData } from "./data/heroData";
 import { loadGameData } from "./data/loader";

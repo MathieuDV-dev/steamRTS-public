@@ -267,6 +267,14 @@ export function loadGameData(raw: RawData): GameData {
 			);
 		}
 		for (const k of Object.keys(s.units ?? {})) need(has(units, k), `${at} : unité inconnue "${k}"`);
+		for (const list of ["required", "suggested"]) {
+			for (const [section, known] of Object.entries({ units, resources, buildings })) {
+				for (const [k, n] of Object.entries(s.expedition?.[list]?.[section] ?? {})) {
+					need(has(known, k), `${at} : expedition.${list}.${section} : "${k}" n'existe pas`);
+					need(typeof n === "number" && n > 0, `${at} : expedition.${list}.${section}."${k}" doit être un nombre > 0`);
+				}
+			}
+		}
 		checkObjectives(s, at, { buildings, resources, units, enemies }, need);
 		checkTriggers(s, at, need);
 		for (const ev of s.events ?? []) need(has(events, ev.event), `${at} : évènement inconnu "${ev.event}"`);

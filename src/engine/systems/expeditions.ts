@@ -16,15 +16,16 @@
 import raw from "../../data/json/expeditions.json";
 import type { GameContext } from "../context";
 import { createWorld } from "../state";
-import type { Exploration, ExpeditionSite, Id, Unit, World } from "../types";
+import type { ExpeditionCargo, Exploration, ExpeditionSite, Id, Unit, World } from "../types";
 import { builtEffects, effectsOfType } from "./effects";
 import { holds } from "./conditions";
 import { describeDuration, groupSpeed, roundTripSeconds, tripSeconds } from "./distance";
 import { normalizeGroups } from "./groups";
 import { isHero, unitName } from "./heroes/state";
+import { isKind } from "./kinds";
 import { signal } from "./signals";
 import { addStock } from "./storage";
-import { t } from "../../i18n";
+import { joinList, t } from "../../i18n";
 
 const SCOUT = "percebrume";
 const STEP = 10;
@@ -64,6 +65,12 @@ export const canSendExpeditions = (ctx: GameContext): boolean => !ctx.world.expe
 
 /** Les unités qui peuvent partir : toutes celles qui ne sont pas en train de construire. */
 export const available = (w: World, kind: Id): Unit[] => w.units.filter((u) => u.kind === kind && u.task?.type !== "build");
+
+/** Au repos : aucune tâche (récolte, artisanat, chantier) et pas en route. */
+const isIdle = (u: Unit): boolean => !u.task && u.path.length === 0;
+
+/** Qui peut partir vers un lieu de ce type : un petit gisement ne prend que les unités au repos. */
+const departing = (w: World, k: KindCfg, kind: Id): Unit[] => (k.mode === "deposit" ? available(w, kind).filter(isIdle) : available(w, kind));
 
 const allowedUnit = (ctx: GameContext, k: KindCfg, kind: Id): boolean => {
 	const d = ctx.data.units[kind];
@@ -194,6 +201,8 @@ export interface CargoLine {
 	/** Ce qu'on peut choisir maintenant. */
 	max: number;
 	step: number;
+	/** Quantité obligatoire : on ne peut pas descendre en dessous. 0 : rien d'imposé. */
+	min: number;
 }
 export const emptyCargo = (): Cargo => ({ units: {}, resources: {}, buildings: {} });
 
@@ -201,24 +210,86 @@ export const emptyCargo = (): Cargo => ({ units: {}, resources: {}, buildings: {
 const spent = (ctx: GameContext, c: Cargo, res: Id): number =>
 	Object.entries(c.buildings).reduce((sum, [key, n]) => sum + n * (ctx.data.buildings[key].cost[res] ?? 0), c.resources[res] ?? 0);
 
+/* ---------- Ce que le scénario visé impose ou propose ---------- */
+
+const needsOf = (ctx: GameContext, site: ExpeditionSite) => (site.scenario ? ctx.data.scenarios[site.scenario].expedition : undefined);
+
+/** Répartit les unités demandées entre les types présents (un héros transformé compte pour le héros d'origine). */
+function unitShares(ctx: GameContext, k: KindCfg, wanted: Record<Id, number> = {}): Record<Id, number> {
+	const present = [...new Set(ctx.world.units.map((u) => u.kind))];
+	const out: Record<Id, number> = {};
+	for (const [id, n] of Object.entries(wanted)) {
+		const matches = present.filter((kind) => isKind(ctx.data, kind, id));
+		let left = n;
+		for (const kind of matches) {
+			const take = Math.min(left, departing(ctx.world, k, kind).length - (out[kind] ?? 0));
+			if (take > 0) out[kind] = (out[kind] ?? 0) + take;
+			left -= Math.max(0, take);
+		}
+		if (left > 0) out[matches[0] ?? id] = (out[matches[0] ?? id] ?? 0) + left; // absent ou occupé : la ligne le montre quand même
+	}
+	return out;
+}
+
+const labelOf = (ctx: GameContext, section: Section, id: Id): string =>
+	section === "units" ? ctx.data.units[id].label : section === "resources" ? ctx.data.resources[id].label : ctx.data.buildings[id].label;
+
+const listNeeds = (ctx: GameContext, needs: [Section, Id, number][]): string =>
+	joinList(needs.map(([section, id, amount]) => t("common:amountOf", { amount, label: labelOf(ctx, section, id) })));
+
+const entries = (c: ExpeditionCargo = {}): [Section, Id, number][] =>
+	(["units", "resources", "buildings"] as const).flatMap((section) => Object.entries(c[section] ?? {}).map(([id, n]): [Section, Id, number] => [section, id, n]));
+
+/** « 1 Garreth, 20 pierre » : ce qui est obligatoire pour ce lieu (null : rien). */
+export function requiredText(ctx: GameContext, site: ExpeditionSite): string | null {
+	const needs = entries(needsOf(ctx, site)?.required);
+	return needs.length ? listNeeds(ctx, needs) : null;
+}
+
+/** Ce qui manque à cette cargaison par rapport à l'obligatoire (null : rien). */
+function missingText(ctx: GameContext, site: ExpeditionSite, c: Cargo): string | null {
+	const sent = (section: Section, id: Id): number =>
+		section !== "units" ? (c[section][id] ?? 0) : Object.entries(c.units).reduce((sum, [kind, n]) => sum + (isKind(ctx.data, kind, id) ? n : 0), 0);
+	const missing = entries(needsOf(ctx, site)?.required)
+		.map(([section, id, n]): [Section, Id, number] => [section, id, n - sent(section, id)])
+		.filter(([, , n]) => n > 0);
+	return missing.length ? listNeeds(ctx, missing) : null;
+}
+
+/** La cargaison à l'ouverture du panneau : l'obligatoire puis le proposé, dans la limite de ce qu'on a. */
+export function initialCargo(ctx: GameContext, site: ExpeditionSite): Cargo {
+	const needs = needsOf(ctx, site);
+	let cargo = emptyCargo();
+	for (const wanted of [needs?.required, needs?.suggested]) {
+		const units = unitShares(ctx, KINDS[site.kind], wanted?.units);
+		for (const [section, id, n] of entries({ ...wanted, units })) {
+			const line = cargoLines(ctx, cargo, site).find((l) => l.section === section && l.id === id);
+			if (line) cargo = { ...cargo, [section]: { ...cargo[section], [id]: Math.max(cargo[section][id] ?? 0, Math.min(n, line.max)) } };
+		}
+	}
+	return cargo;
+}
+
 /** Les lignes du panneau : seulement ce que le type de lieu permet d'envoyer. */
 export function cargoLines(ctx: GameContext, c: Cargo, site: ExpeditionSite): CargoLine[] {
 	const w = ctx.world;
 	const k = KINDS[site.kind];
 	const stock = (res: Id) => ctx.state.stock[res] ?? 0;
+	const required = needsOf(ctx, site)?.required;
+	const shares = unitShares(ctx, k, required?.units);
 	const units = !k.cargo.includes("units")
 		? []
-		: [...new Set(w.units.map((u) => u.kind))]
+		: [...new Set([...w.units.map((u) => u.kind), ...Object.keys(shares)])]
 				.filter((id) => allowedUnit(ctx, k, id))
 				.map((id): CargoLine => {
-					const have = available(w, id).length;
-					return { section: "units", id, have, max: have, step: 1 };
+					const have = departing(w, k, id).length;
+					return { section: "units", id, have, max: have, step: 1, min: shares[id] ?? 0 };
 				});
 	const resources = !k.cargo.includes("resources")
 		? []
 		: Object.keys(ctx.data.resources)
-				.filter((id) => stock(id) > 0)
-				.map((id): CargoLine => ({ section: "resources", id, have: stock(id), max: stock(id) - spent(ctx, c, id) + (c.resources[id] ?? 0), step: STEP }));
+				.filter((id) => stock(id) > 0 || (required?.resources?.[id] ?? 0) > 0)
+				.map((id): CargoLine => ({ section: "resources", id, have: stock(id), max: stock(id) - spent(ctx, c, id) + (c.resources[id] ?? 0), step: STEP, min: required?.resources?.[id] ?? 0 }));
 	const slots = ctx.data.town[0].slots;
 	const buildings = !k.cargo.includes("buildings")
 		? []
@@ -226,7 +297,7 @@ export function cargoLines(ctx: GameContext, c: Cargo, site: ExpeditionSite): Ca
 				.filter(([id, b]) => (slots[id] ?? 0) > 0 && (b.requires?.townLevel ?? 1) <= 1 && holds(ctx, b.requires?.if))
 				.map(([id, b]): CargoLine => {
 					const more = Math.min(...Object.entries(b.cost).map(([res, n]) => (n > 0 ? Math.floor((stock(res) - spent(ctx, c, res)) / n) : Infinity)));
-					return { section: "buildings", id, have: slots[id], max: Math.min(slots[id], (c.buildings[id] ?? 0) + more), step: 1 };
+					return { section: "buildings", id, have: slots[id], max: Math.min(slots[id], (c.buildings[id] ?? 0) + more), step: 1, min: required?.buildings?.[id] ?? 0 };
 				});
 	return [...units, ...resources, ...buildings];
 }
@@ -234,7 +305,8 @@ export function cargoLines(ctx: GameContext, c: Cargo, site: ExpeditionSite): Ca
 export function adjustCargo(c: Cargo, line: CargoLine, delta: -1 | 1): Cargo {
 	const value = c[line.section][line.id] ?? 0;
 	const next = delta > 0 ? Math.min(line.max, value + line.step) : Math.max(0, Math.ceil(value / line.step - 1) * line.step);
-	return { ...c, [line.section]: { ...c[line.section], [line.id]: next } };
+	const floor = Math.min(line.min, line.max); // l'obligatoire ne se retire pas
+	return { ...c, [line.section]: { ...c[line.section], [line.id]: Math.max(floor, next) } };
 }
 
 /** Envoie l'expédition vers un lieu découvert. Retourne false si c'est refusé (la raison est dite quand il y en a une). */
@@ -243,8 +315,14 @@ export function launchSite(ctx: GameContext, siteId: Id, c: Cargo): boolean {
 	const site = w.found?.find((s) => s.id === siteId);
 	if (!site || !canSendExpeditions(ctx)) return false;
 	const k = KINDS[site.kind];
+	const missing = missingText(ctx, site, c);
+	if (missing) {
+		ctx.fail(t("expeditions:missingRequired", { items: missing }));
+		return false;
+	}
 	if (!Object.values(c.units).some((n) => n > 0)) {
-		ctx.fail(t("expeditions:noUnit"));
+		const nobodyIdle = k.mode === "deposit" && !w.units.some((u) => allowedUnit(ctx, k, u.kind) && isIdle(u));
+		ctx.fail(t(nobodyIdle ? "expeditions:noIdleWorker" : "expeditions:noUnit"));
 		return false;
 	}
 	const lines = cargoLines(ctx, c, site);
@@ -256,7 +334,7 @@ export function launchSite(ctx: GameContext, siteId: Id, c: Cargo): boolean {
 		return false;
 	}
 
-	const units = Object.entries(c.units).flatMap(([kind, n]) => available(w, kind).slice(0, n));
+	const units = Object.entries(c.units).flatMap(([kind, n]) => departing(w, k, kind).slice(0, n));
 	for (const res of Object.keys(ctx.data.resources)) ctx.state.stock[res] = (ctx.state.stock[res] ?? 0) - spent(ctx, c, res);
 	detach(ctx, units);
 	w.found = (w.found ?? []).filter((s) => s.id !== site.id);

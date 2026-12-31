@@ -2,15 +2,15 @@
 import { useState } from 'react';
 import type { Game } from '../engine/game';
 import { formatCost } from '../engine/describe';
-import { adjustCargo, cargoLines, emptyCargo, launchSite, siteName, type CargoLine } from '../engine/systems/expeditions';
+import { adjustCargo, cargoLines, emptyCargo, initialCargo, launchSite, requiredText, siteName, type CargoLine } from '../engine/systems/expeditions';
 import { useT } from '../i18n/react';
 import { Modal } from './Modal';
 
 /** `target` : l'id du lieu découvert (world.found). */
 export function AdventureDialog({ game, target, onClose, onSent }: { game: Game; target: string; onClose: () => void; onSent: () => void }) {
   const t = useT();
-  const [cargo, setCargo] = useState(emptyCargo);
   const site = game.world.found?.find((s) => s.id === target);
+  const [cargo, setCargo] = useState(() => (site ? initialCargo(game, site) : emptyCargo()));
   if (!site) return null;
   const lines = cargoLines(game, cargo, site);
 
@@ -20,6 +20,13 @@ export function AdventureDialog({ game, target, onClose, onSent }: { game: Game;
     const b = game.data.buildings[l.id];
     return t('expeditions:buildingLabel', { label: b.label, cost: formatCost(game, b.cost) });
   };
+
+  const required = requiredText(game, site);
+  const help = [
+    required ? t('expeditions:required', { items: required }) : '',
+    site.scenario ? '' : t('expeditions:idleOnly'),
+    t('expeditions:help'),
+  ].filter(Boolean).join(' ');
 
   const send = () => {
     let sent = false;
@@ -34,10 +41,10 @@ export function AdventureDialog({ game, target, onClose, onSent }: { game: Game;
     <Modal
       menu
       title={t('expeditions:prepare', { place: siteName(game, site) })}
-      text={t('expeditions:help')}
+      text={help}
       items={[
         ...lines.map((l) => ({
-          label: t('expeditions:line', { section: t(`expeditions:section.${l.section}`), label: name(l), value: cargo[l.section][l.id] ?? 0, max: l.have }),
+          label: t(l.min > 0 ? 'expeditions:lineRequired' : 'expeditions:line', { section: t(`expeditions:section.${l.section}`), label: name(l), value: cargo[l.section][l.id] ?? 0, max: l.have }),
         })),
         { label: t('expeditions:send') },
         { label: t('dialogs:close') },

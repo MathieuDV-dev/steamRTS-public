@@ -11,7 +11,7 @@ import { checkCondition } from "./validateStory";
 
 type Loose = Record<string, any>;
 
-const EFFECT_TYPES = ["storage", "food", "recruit", "modifier", "expedition", "craft", "reopen", "heal"];
+const EFFECT_TYPES = ["storage", "food", "recruit", "modifier", "expedition", "craft", "reopen", "heal", "trade"];
 const known = (o: Loose, k: string): boolean => Object.prototype.hasOwnProperty.call(o, k);
 
 export function checkContent(d: { resources: Loose; units: Loose; buildings: Loose; tools: Loose; levels: Loose[] }): string[] {
@@ -62,6 +62,7 @@ export function checkContent(d: { resources: Loose; units: Loose; buildings: Loo
 				if (!(e.amount > 0)) out.push(`${where} : reopen demande amount > 0`);
 				if (e.gatherSeconds !== undefined && !(e.gatherSeconds > 0)) out.push(`${where} : reopen, gatherSeconds doit être un nombre > 0`);
 				break;
+			case "trade":
 			case "expedition":
 				break;
 			case "heal":
