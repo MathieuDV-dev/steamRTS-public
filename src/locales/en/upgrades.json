@@ -1,0 +1,9 @@
+{
+  "unknown": "This upgrade does not exist.",
+  "owned": "Already acquired: {{label, lowercase}}.",
+  "bought": "Upgrade bought: {{label, lowercase}}, level {{level, num}}.",
+  "boughtEffects": "Upgrade bought: {{label, lowercase}}, level {{level, num}} ({{effects}}).",
+  "equipped_one": "{{count}} unit equipped, and the next recruits will be too.",
+  "equipped_other": "{{count}} units equipped, and the next recruits will be too.",
+  "equippedNone": "No unit to equip for now: the next recruits will be."
+}

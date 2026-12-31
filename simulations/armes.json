@@ -1,0 +1,8 @@
+{
+	"_comment": "Comparer des armes : tools.epee.attack varie dans les DONNÉES (une copie par série). Pour comparer deux objets différents : vary sur allies.fantassin.addTools avec une liste de listes, par exemple [[\"epee\"], [\"epee-acier\"]] (l'objet remplace celui du même emplacement).",
+	"runs": 1000,
+	"ai": "attaque-simple",
+	"allies": { "fantassin": 2 },
+	"foes": [{ "enemy": "loup", "count": 5 }],
+	"vary": { "tools.epee.attack": [2, 4, 6, 8] }
+}

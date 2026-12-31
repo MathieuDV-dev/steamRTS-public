@@ -1,0 +1,3 @@
+{
+  "pays": "{{source}} rapporte {{amount}} {{label}}. Total : {{total}}."
+}

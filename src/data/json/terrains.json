@@ -1,0 +1,24 @@
+{
+  "_comment": "Types de terrain posés sur les cases d'une carte (zones déclarées dans .json/scenarios/*.json > terrain). letter : lettre affichée sur la carte visuelle. walkable : false = infranchissable à pied (ex. une rivière, en attendant un pont). Une unité franchit ce terrain malgré tout si elle liste son id dans .json/units.json > canCross (id : riviere). moveFactor : multiplie la durée d'un pas sur ce terrain (1,5 = un tiers plus lent). sound : nom du fichier public/sounds/<nom>.ogg joué en boucle à proximité de ces cases (soundRange : distance en cases où on l'entend, défaut .json/game.json > audio.hearRange ; une zone de scénario peut avoir son propre sound). place : true = apparaît dans « Aller vers ». buildable : bâtiments qui se construisent SUR ce terrain (les autres se construisent au campement). Les TEXTES lus par le joueur (noms, descriptions…) ne sont pas ici : ils sont dans src/locales/<langue>/terrains.json.",
+  "riviere": {
+    "sound": "riviere",
+    "soundRange": 4,
+    "letter": "R",
+    "walkable": false,
+    "moveFactor": 1
+  },
+  "champ": {
+    "letter": "C",
+    "walkable": true,
+    "moveFactor": 1,
+    "place": true,
+    "buildable": [
+      "ferme"
+    ]
+  },
+  "foret": {
+    "letter": "F",
+    "walkable": true,
+    "moveFactor": 1.5
+  }
+}

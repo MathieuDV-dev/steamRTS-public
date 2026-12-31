@@ -1,0 +1,20 @@
+{
+  "cannotUse": "{{name}} ne peut pas utiliser : {{label, lowercase}}.",
+  "alreadyHas": "{{name}} a déjà : {{label, lowercase}} (emplacement « {{slot}} »).",
+  "busy": "{{name}} est occupé à construire.",
+  "atTown": "{{name}} doit être sur la case du campement pour s'équiper.",
+  "done": "{{name}} s'équipe : {{label, lowercase}}, niveau {{level, num}}.",
+  "doneEffects": "{{name}} s'équipe : {{label, lowercase}}, niveau {{level, num}} ({{effects}}).",
+  "doneReplace": "{{name}} s'équipe : {{label, lowercase}}, niveau {{level, num}}, à la place de : {{replaced, lowercase}}.",
+  "doneReplaceEffects": "{{name}} s'équipe : {{label, lowercase}}, niveau {{level, num}}, à la place de : {{replaced, lowercase}} ({{effects}}).",
+  "_slot": "Le nom d'un emplacement d'équipement (un seul objet par emplacement), lu entre guillemets dans le message « a déjà : … (emplacement … ) ».",
+  "slot": {
+    "sac": "sac",
+    "hache": "hache",
+    "pioche": "pioche",
+    "bottes": "bottes",
+    "arme": "arme",
+    "bouclier": "bouclier",
+    "monture": "monture"
+  }
+}

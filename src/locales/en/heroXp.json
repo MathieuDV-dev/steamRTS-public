@@ -1,0 +1,12 @@
+{
+  "gainHp_one": "+{{count}} hit point",
+  "gainHp_other": "+{{count}} hit points",
+  "gainAttack_one": "+{{count}} damage",
+  "gainAttack_other": "+{{count}} damage",
+  "levelUp": "{{name}} reaches level {{level}}! {{gains}}.",
+  "levelUpBare": "{{name}} reaches level {{level}}!",
+  "gained": "{{name}} gains {{amount}} experience.",
+  "gainedProgress": "{{name}} gains {{amount}} experience, {{xp}} of {{next}}.",
+  "toSpend_one": "{{count}} skill point to spend, in F2 then H.",
+  "toSpend_other": "{{count}} skill points to spend, in F2 then H."
+}

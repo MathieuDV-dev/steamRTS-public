@@ -1,0 +1,85 @@
+{
+	"tuto-expedition": {
+		"type": "dialog",
+		"log": true,
+		"options": [
+			{},
+			{
+				"effects": [
+					{
+						"type": "skipEvents",
+						"prefix": "tuto-"
+					}
+				]
+			}
+		]
+	},
+	"tuto-pierre": {
+		"type": "hint"
+	},
+	"tuto-depot": {
+		"type": "hint"
+	},
+	"tuto-ours": {
+		"type": "dialog",
+		"log": true,
+		"options": [
+			{
+				"next": "tuto-combat-ours"
+			},
+			{
+				"effects": [
+					{
+						"type": "skipEvents",
+						"prefix": "tuto-"
+					}
+				]
+			}
+		]
+	},
+	"tuto-combat-ours": {
+		"type": "attack",
+		"enemy": "ours-malade",
+		"count": 1,
+		"direct": true
+	},
+	"fumee-au-loin": {
+		"type": "hint"
+	},
+	"rebouteux-intro": {
+		"type": "dialog",
+		"log": true
+	},
+	"rebouteux-bandits": {
+		"type": "attack",
+		"enemy": "bandit",
+		"count": 3,
+		"joker": "contrebandier",
+		"then": {
+			"victory": "rebouteux-traces",
+			"joker": "rebouteux-traces"
+		}
+	},
+	"rebouteux-traces": {
+		"type": "dialog",
+		"log": true,
+		"options": [
+			{
+				"effects": [
+					{
+						"type": "setChoice",
+						"choice": "rebouteux-bandits",
+						"option": "vaincus"
+					}
+				]
+			}
+		]
+	},
+	"rebouteux-trouve": {
+		"type": "dialog",
+		"log": true,
+		"options": [
+			{}
+		]
+	}
+}

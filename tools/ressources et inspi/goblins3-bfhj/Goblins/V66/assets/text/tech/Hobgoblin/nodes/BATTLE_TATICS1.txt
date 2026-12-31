@@ -1,0 +1,2 @@
+NAME: "Battle tactics I",
+DESC: "A little it of instructions, slightly better training dummies, and a guy in the corner with a whip can go a long way. Increases the goblins training ability at barracks and archery.",

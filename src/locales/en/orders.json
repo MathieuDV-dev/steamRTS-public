@@ -1,0 +1,31 @@
+{
+  "lockedBuilder": "{{name}} is busy building. Press S to stop the construction (the cost is refunded).",
+  "deselect": {
+    "none": "No unit is selected.",
+    "done": "Unit deselected."
+  },
+  "alreadyMoving": "{{name}} is already on the way.",
+  "diagonalBlocked": "{{cell}} cannot be reached directly: the diagonal passage is blocked.",
+  "move": {
+    "start": "{{name}} heads to {{cell}}.",
+    "startUnknown": "{{name}} heads to {{cell}}, unknown cell."
+  },
+  "alreadyThere": "{{name}} is already there.",
+  "goTo": {
+    "start": "{{name}} heads to {{place, lowercase}}, about {{duration}}.",
+    "startUnknown": "{{name}} heads to {{place, lowercase}}, about {{duration}}, crossing {{crossing}}."
+  },
+  "harvest": {
+    "cannot": "{{name}} cannot gather.",
+    "depleted": "{{name}} is depleted.",
+    "full": "Storage full: {{label}} {{amount}} of {{max}}. Build a warehouse or spend some before gathering.",
+    "start": "{{name}} gathers: {{resource, lowercase}}, going back and forth to the camp.",
+    "stopped": "{{name}} stops. {{problem}}",
+    "gathered": "{{name}} gathered {{amount}} {{label}} and returns to the camp."
+  },
+  "stop": {
+    "nothing": "{{name}} has nothing in progress.",
+    "build": "{{name}} stops building. The cost is refunded.",
+    "done": "{{name}} stops."
+  }
+}

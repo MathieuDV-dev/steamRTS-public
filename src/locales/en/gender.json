@@ -1,0 +1,6 @@
+{
+  "pronoun_male": "he",
+  "pronoun_female": "she",
+  "pronoun_neutral": "they",
+  "unitName": "{{label}} {{n}}"
+}

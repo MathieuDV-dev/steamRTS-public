@@ -1,0 +1,14 @@
+{
+	"choices": {
+		"dispensaire": {
+			"options": {
+				"oui": {}
+			}
+		},
+		"rebouteux-bandits": {
+			"options": {
+				"vaincus": {}
+			}
+		}
+	}
+}

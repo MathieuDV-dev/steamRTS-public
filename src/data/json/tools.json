@@ -1,0 +1,136 @@
+{
+  "_comment": "Objets d'équipement (outils, armes, armures…). Un seul objet par emplacement (slot) et par unité ; un objet de NIVEAU supérieur remplace celui de son emplacement (amélioration). Propriétés : level, attack (dégâts en plus), defense (dégâts reçus en moins), capacityMultiplier (portage), workSpeedMultiplier (vitesse de travail, toutes ressources), moveSpeedMultiplier (vitesse de déplacement), harvest ({ ressource: multiplicateur } : récolte plus rapide d'UNE ressource), effectText (phrase lue pour les effets de récolte), description (phrase libre). units : types d'unités autorisés (par défaut ceux qui récoltent). buyable false : objet de départ, non vendu au campement. Les objets de départ de chaque type d'unité sont dans units.json > startTools. modifiers : liste de modificateurs { stat, op, value, resources? } (op add = on ajoute, mul = on multiplie ; voir engine/systems/stats.ts), en plus des champs ci-dessus. Les TEXTES lus par le joueur (noms, descriptions…) ne sont pas ici : ils sont dans src/locales/<langue>/tools.json.",
+  "sac": {
+    "kind": "sac",
+    "level": 1,
+    "slot": "sac",
+    "cost": {
+      "wood": 3
+    },
+    "capacityMultiplier": 2
+  },
+  "hache": {
+    "kind": "outil",
+    "level": 1,
+    "slot": "hache",
+    "cost": {},
+    "buyable": false,
+    "units": [
+      "ouvrier"
+    ],
+    "harvest": {
+      "wood": 1
+    }
+  },
+  "pioche": {
+    "kind": "outil",
+    "level": 1,
+    "slot": "pioche",
+    "cost": {},
+    "buyable": false,
+    "units": [
+      "ouvrier"
+    ],
+    "harvest": {
+      "gold": 1
+    }
+  },
+  "hache-acier": {
+    "kind": "outil",
+    "level": 2,
+    "slot": "hache",
+    "cost": {
+      "wood": 5
+    },
+    "units": [
+      "ouvrier"
+    ],
+    "harvest": {
+      "wood": 2
+    }
+  },
+  "pioche-acier": {
+    "kind": "outil",
+    "level": 2,
+    "slot": "pioche",
+    "cost": {
+      "wood": 5
+    },
+    "units": [
+      "ouvrier"
+    ],
+    "harvest": {
+      "gold": 2
+    }
+  },
+  "bottes": {
+    "kind": "chaussures",
+    "level": 1,
+    "slot": "bottes",
+    "cost": {
+      "wood": 4
+    },
+    "units": [
+      "ouvrier",
+      "fantassin",
+      "fusillier"
+    ],
+    "moveSpeedMultiplier": 1.25
+  },
+  "epee": {
+    "kind": "arme",
+    "level": 1,
+    "slot": "arme",
+    "cost": {},
+    "buyable": false,
+    "units": [
+      "fantassin"
+    ],
+    "attack": 4
+  },
+  "armure-cuir": {
+    "kind": "armure",
+    "level": 1,
+    "slot": "armure",
+    "cost": {},
+    "buyable": false,
+    "units": [
+      "fantassin"
+    ],
+    "defense": 1
+  },
+  "bouclier": {
+    "kind": "bouclier",
+    "level": 1,
+    "slot": "bouclier",
+    "cost": {},
+    "buyable": false,
+    "units": [
+      "fantassin"
+    ],
+    "defense": 1
+  },
+  "fusil": {
+    "kind": "arme",
+    "level": 1,
+    "slot": "arme",
+    "cost": {},
+    "buyable": false,
+    "units": [
+      "fusillier"
+    ],
+    "attack": 5
+  },
+  "moto-vapeur": {
+    "kind": "monture",
+    "level": 1,
+    "slot": "monture",
+    "cost": {},
+    "buyable": false,
+    "units": [
+      "percebrume"
+    ],
+    "moveSpeedMultiplier": 1.5,
+    "bound": true
+  }
+}

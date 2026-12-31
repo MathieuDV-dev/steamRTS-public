@@ -1,0 +1,2 @@
+NAME: "Witch hut III",
+DESC: "The shamans have recently went on a sudden mad rampage, running around screaming and fighting anything that moves. When the shamans were finally calmed down(or beaten into submission), they said they had finally managed to perfect the chemicals to bestow the wrath of Aminion into combat smokes. Definitely seem to be effective if nothing else...",

@@ -1,0 +1,9 @@
+{
+  "_comment": "Textes des panneaux visuels (Panels.tsx) : barre d'état et légende de la carte. Visuels seulement (aria-hidden) : NVDA ne les lit pas.",
+  "time": "{{n}} s",
+  "paused": "PAUSE",
+  "noUnit": "Aucune unité sélectionnée",
+  "buildings": "{{n}} bât.",
+  "terrain": "{{letter}} {{label, lowercase}}",
+  "legend": "H campement · {{terrains}} · autre lettre = ressource · chiffre + initiale = unités · cadre = unité choisie · case vide en pointillé = inconnue"
+}

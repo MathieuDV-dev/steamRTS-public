@@ -1,0 +1,11 @@
+{
+  "_comment": "Vapeur posée sur les cases INCONNUES d'une carte (.json/scenarios/*.json > veils et defaultVeil). walkable : true = on peut entrer, la case se découvre ; false = infranchissable, la case RESTE inconnue (ce qu'elle cache, rivière comprise, n'est pas révélé). Une unité franchit cette vapeur malgré tout si elle liste son id dans .json/units.json > canCross (id : vapeur-epaisse). announce : le mot dit dans « Attention, … au sud » quand une unité arrive à côté (mettez « case inconnue » partout si vous ne voulez pas distinguer les vapeurs). blockedText : phrase dite quand une unité essaie d'entrer. dissipatesTo : ce que devient la vapeur quand elle se dissipe (null = elle disparaît) ; voir engine/systems/discovery.ts > dissipate. Pour un nouveau type de vapeur : une entrée ici, puis l'utiliser dans un scénario. Les TEXTES lus par le joueur (noms, descriptions…) ne sont pas ici : ils sont dans src/locales/<langue>/veils.json.",
+  "vapeur-legere": {
+    "walkable": true,
+    "dissipatesTo": null
+  },
+  "vapeur-epaisse": {
+    "walkable": false,
+    "dissipatesTo": "vapeur-legere"
+  }
+}

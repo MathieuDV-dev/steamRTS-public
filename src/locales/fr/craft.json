@@ -1,0 +1,14 @@
+{
+  "effect": "transforme {{input}} en {{output}} en {{duration}}, {{slots}} postes par bâtiment",
+  "assign": "Affecter {{name}}, {{activity}} ({{used}} sur {{slots}} postes occupés)",
+  "remove": "Retirer {{name}}",
+  "removed": "{{name}} quitte son poste.",
+  "assigned": "{{name}} va travailler : {{label, lowercase}}.",
+  "cannot": "{{name}} ne peut pas travailler ici.",
+  "full": "{{label}} : tous les postes sont occupés.",
+  "missing": "{{name}} attend : il manque {{items}}.",
+  "storageFull": "{{name}} attend : stock plein, {{items}}.",
+  "produced": "{{name}} produit {{amount}} {{label}}. Total : {{total}}.",
+  "going": "va travailler : {{label, lowercase}}",
+  "working": "travaille : {{label, lowercase}}"
+}

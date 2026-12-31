@@ -1,0 +1,14 @@
+{
+  "turns_one": "Summary: {{count}} turn.",
+  "turns_other": "Summary: {{count}} turns.",
+  "hp_one": "{{name}}, {{count}} hit point out of {{max}}.",
+  "hp_other": "{{name}}, {{count}} hit points out of {{max}}.",
+  "down": "{{name}}, down.",
+  "foesNone": "All enemies are defeated.",
+  "foesRemain_one": "{{count}} enemy remains.",
+  "foesRemain_other": "{{count}} enemies remain.",
+  "foesHold_one": "{{count}} enemy still stands.",
+  "foesHold_other": "{{count}} enemies still stand.",
+  "dead": "{{name}} is dead.",
+  "recovers": "{{name}} gets back up with 1 hit point."
+}

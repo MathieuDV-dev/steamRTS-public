@@ -1,0 +1,56 @@
+{
+  "_comment": "Names of the options in src/data/json/story.json, read in the bonus details (V key) and in menus. Code: src/engine/systems/story.ts.",
+  "choices": {
+    "heures-sup": {
+      "options": {
+        "non": {
+          "label": "Overtime forbidden"
+        },
+        "oui": {
+          "label": "Overtime allowed"
+        }
+      }
+    },
+    "levee-en-masse": {
+      "options": {
+        "non": {
+          "label": "No mass levy"
+        },
+        "oui": {
+          "label": "Mass levy"
+        }
+      }
+    },
+    "garreth": {
+      "options": {
+        "daemon": {
+          "label": "Garreth bound to a demon"
+        },
+        "robot": {
+          "label": "Garreth roboticized"
+        }
+      }
+    },
+    "percebrume-demasque": {
+      "options": {
+        "oui": {
+          "label": "The mist-piercer is unmasked"
+        }
+      }
+    },
+    "dispensaire": {
+      "options": {
+        "oui": {
+          "label": "A bonesetter heals at the camp"
+        }
+      }
+    },
+    "rebouteux-bandits": {
+      "options": {
+        "vaincus": {
+          "label": "The refugees' bandits are defeated"
+        }
+      }
+    }
+  }
+}

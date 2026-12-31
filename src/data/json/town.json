@@ -1,0 +1,52 @@
+{
+  "_comment": "Niveaux de campement. slots = nombre maximum de bâtiments par type. recruit = unités qu'on peut recruter au campement sans bâtiment (prix : units.json > cost). baseSupply = population maximale sans ferme. storage = ce que le campement stocke, par ressource : { \"gold\": 100, \"*\": 10 } (\"*\" = toutes les autres ressources) ; sans storage, aucune limite. Les bâtiments ajoutent leur propre stockage (buildings.json > effects). Le niveau 2 est un exemple à ajuster : aucune règle ne permet encore d'y monter.",
+  "levels": [
+    {
+      "level": 1,
+      "baseSupply": 4,
+      "recruit": [
+        "ouvrier"
+      ],
+      "slots": {
+        "ferme": 3,
+        "caserne": 1,
+        "entrepot": 2,
+        "guilde-explorateurs": 1,
+        "comptoir": 1,
+        "charbonniere": 1,
+        "puits-mine": 1,
+        "dispensaire": 1
+      },
+      "storage": {
+        "gold": 500,
+        "wood": 500,
+        "stone": 500,
+        "*": 10
+      }
+    },
+    {
+      "level": 2,
+      "baseSupply": 8,
+      "recruit": [
+        "ouvrier"
+      ],
+      "slots": {
+        "ferme": 5,
+        "caserne": 2,
+        "entrepot": 3,
+        "guilde-explorateurs": 1,
+        "comptoir": 1,
+        "charbonniere": 1,
+        "puits-mine": 1,
+        "tresorerie": 1,
+        "dispensaire": 1
+      },
+      "storage": {
+        "gold": 1000,
+        "wood": 1000,
+        "stone": 1000,
+        "*": 20
+      }
+    }
+  ]
+}

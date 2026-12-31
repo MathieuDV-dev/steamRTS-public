@@ -1,0 +1,11 @@
+{
+  "vapeur-legere": {
+    "label": "vapeur légère",
+    "announce": "case inconnue"
+  },
+  "vapeur-epaisse": {
+    "label": "vapeur épaisse",
+    "announce": "vapeur épaisse",
+    "blockedText": "Une vapeur épaisse bloque le passage."
+  }
+}

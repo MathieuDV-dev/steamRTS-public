@@ -1,0 +1,12 @@
+{
+  "incoming": "Incoming",
+  "outgoing": "Outgoing",
+  "secs": "{{n}} s",
+  "harvestSource": "{{name}}: {{resource}} ↔ camp",
+  "plus": "+{{amount}} {{label}}",
+  "minus": "-{{cost}}",
+  "roundTrip": "one round trip every {{n}} s",
+  "every": "every {{n}} s",
+  "buildSource": "{{name}} builds: {{label}} (already paid)",
+  "once": "once"
+}

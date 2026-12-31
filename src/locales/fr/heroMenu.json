@@ -1,0 +1,43 @@
+{
+  "_comment": "Textes de la fiche du héros (F2 > Fiche de Garreth…) : compétences de combat, arbre, supervision. Code : src/engine/heroMenu.ts. Les phrases d'un nœud, d'une compétence et de la supervision viennent de systems/heroes.",
+  "entry": "Fiche de {{name}}…",
+  "points_one": "{{count}} point de compétence",
+  "points_other": "{{count}} points de compétence",
+  "notHero": {
+    "title": "Fiche du héros",
+    "text": "{{name}} n'est pas un héros."
+  },
+  "menu": {
+    "title": "Fiche de {{name}}",
+    "skills": "Compétences de combat…",
+    "tree": "Arbre de compétences…",
+    "supervise": "Superviser une activité…",
+    "superviseElsewhere": "Superviser ailleurs…",
+    "stopSupervising": "Arrêter de superviser"
+  },
+  "skills": {
+    "title": "Compétences de combat de {{name}}",
+    "text": "Elles se choisissent en combat, dans le menu Compétences.",
+    "none": "Aucune compétence de combat."
+  },
+  "tree": {
+    "title": "Arbre de compétences",
+    "text": "{{points}} à dépenser.",
+    "branch_one": "{{label}}, {{count}} compétence",
+    "branch_other": "{{label}}, {{count}} compétences",
+    "confirmTitle": "Apprendre cette compétence ?",
+    "confirmText": "Dépenser un point de compétence pour apprendre « {{label}} » ?",
+    "confirm": "Apprendre",
+    "cancel": "Annuler"
+  },
+  "branch": {
+    "text": "{{points}}. Les compétences indisponibles sont désactivées. Entrée demande confirmation pour dépenser un point."
+  },
+  "supervise": {
+    "title": "Superviser où ?",
+    "item": "{{name}}, {{cell}}",
+    "none": "Aucune ressource à superviser.",
+    "text": "{{state}} Les ouvriers qui récoltent là profitent des compétences de supervision.",
+    "textGroup": "{{state}} Les ouvriers qui récoltent là profitent des compétences de supervision. Le groupe s'y rend avec le héros."
+  }
+}

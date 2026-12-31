@@ -1,0 +1,13 @@
+{
+	"_comment": "Partenaires de commerce (la métropole, plus tard d'autres communautés). distance : jours de trajet (1 distance = 1 jour, voir engine/systems/distance.ts) ; convoySpeed : vitesse du convoi (1 = à pied ; plus tard : charrette, train). sells : ce que le partenaire vend (le joueur paie en or). buys : ce qu'il achète contre de l'or (\"all\" = tout sauf l'or, ou une liste). sellRate : part de la valeur de la ressource (resources.json > value) payée au joueur qui vend. buyRate : multiple de cette valeur payé par le joueur qui achète. saturation : chaque unité vendue baisse le prix de perUnit (jamais sous min, 1 = prix normal) ; le prix remonte de recoverPerDay par jour. lots : quantités proposées dans le menu (en plus de « tout »). Les TEXTES (noms) sont dans src/locales/<langue>/trade.json.",
+	"metropole": {
+		"distance": 4,
+		"convoySpeed": 1,
+		"sells": ["wood", "stone", "iron"],
+		"buys": "all",
+		"sellRate": 0.8,
+		"buyRate": 1.5,
+		"saturation": { "perUnit": 0.002, "min": 0.4, "recoverPerDay": 0.02 },
+		"lots": [10, 50, 100]
+	}
+}

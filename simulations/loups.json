@@ -1,0 +1,7 @@
+{
+	"_comment": "2 fantassins contre 2, 5 puis 30 loups. Les loups sont en première ligne : seuls 3 combattent à la fois (game.json > combat.rows.front), les autres attendent en réserve. Pour en avoir 5 en même temps, décommenter la ligne set.",
+	"runs": 1000,
+	"ai": "attaque-simple",
+	"allies": { "fantassin": 2 },
+	"foes": [{ "enemy": "loup", "count": [2, 5, 10, 20, 30] }]
+}

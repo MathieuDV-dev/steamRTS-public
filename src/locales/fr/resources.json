@@ -1,0 +1,29 @@
+{
+	"resource": {
+		"gold": {
+			"label": "or"
+		},
+		"wood": {
+			"label": "bois"
+		},
+		"stone": {
+			"label": "pierre"
+		},
+		"iron": {
+			"label": "fer"
+		},
+		"coal": {
+			"label": "charbon"
+		}
+	},
+	"food": {
+		"potato": {
+			"label": "pomme de terre",
+			"plural": "pommes de terre"
+		},
+		"hay": {
+			"label": "foin",
+			"plural": "foin"
+		}
+	}
+}

@@ -1,0 +1,10 @@
+{
+	"_comment": "Garreth (compétence : tromblon) avec un fantassin, contre 4 loups, à plusieurs niveaux. L'IA utilise le tromblon quand il rapporte plus qu'une attaque normale, et se repose quand l'endurance manque.",
+	"runs": 1000,
+	"ai": "meilleure-competence",
+	"allies": {
+		"garreth": { "count": 1, "ranks": { "lunette-precision": 3 } }
+	},
+	"foes": [{ "enemy": "loup", "count": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] }],
+	"vary": { "allies.garreth.level": [1, 3, 5, 8, 9, 10] }
+}

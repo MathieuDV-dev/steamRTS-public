@@ -1,0 +1,2 @@
+NAME: "Crafty tinkers II",
+DESC: " Refining materials into more complex forms is a relatively easy thing for goblins to do. Except for metal working, as they seem quite poor with it. None the less, the goblin artificers try their best to craft better ways to refine ore and other materials into better forms.",

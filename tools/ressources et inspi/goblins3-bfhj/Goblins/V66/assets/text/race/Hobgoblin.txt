@@ -1,0 +1,49 @@
+NAME: "Hobgoblins",
+NAMES: "Hobgoblins",
+POSSESSIVE: "Hobgoblin",
+DESC: 
+"Hobgoblins, a larger, more brutal creed of goblin, with a love of slaughter and mining. Poor scholars and farmers, they excel at hunting, combat, and mining."
+",
+DESC_LONG:
+"A subspecies of goblin who dwell in the mountains, used by the dark gods as soldiers alongside the garthini. Though they are skilled in crafting and mining, they are rather poor farmers, preferring to hunt down prey or use pastures to gain food. Unlike their smaller cousins, they have a liking of mining, as well as mountain forts, likely due to them being faster to attack the dondorians. Also unlike their goblin and human cousins, they have a distaste for the sciences, preferring to handle such arts, as well as any farming, to be done by slaves.
+",
+
+ARMY_NAMES: [
+	"Shields of Vengeance",
+	"Host of Chaos",
+	"Legends of Lake Hoth",
+	"Chosen of Aminion",
+	"The Boyz",
+	"The Moster Hunters",
+	"The Unbreakables",
+	"The Vengence of Aminion",
+	"The Red Raiders",
+	"The Bane of Cantors", 
+	"The Dwarf Eaters",
+	"The Slayers of Children",
+	"The Deathbringers",
+	"The Mob",
+	"The Horde of Aminion",
+	"The Horde of Gnosh",
+	"The Conquerors of the Ethen Hills",
+	"The Whips of Aminion",
+
+],
+
+CHALLENGE: "HARD",
+
+PROS: [
+	"Rapid breeders",
+	"good miners",
+	"great herders",
+	"Decent crafters",
+	"Effective soldiers",
+],
+
+CONS: [
+	"Slavers",
+	"Wants large, grant shrines and temples.",
+	"poor farmers and scholars",
+	"hates Dondorians and Cantors",
+	"Hard to please",
+],

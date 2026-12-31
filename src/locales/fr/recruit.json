@@ -1,0 +1,9 @@
+{
+  "noBuilding": "Aucun bâtiment ne permet de recruter : {{label, lowercase}}.",
+  "full": "Population pleine ({{used}} sur {{cap}}, recrutements en cours compris) : il faut plus de nourriture pour recruter : {{label, lowercase}}.",
+  "queuedFirst": "Recrutement : {{label, lowercase}}, prêt dans {{duration}}.",
+  "queuedMore_one": "Recrutement : {{label, lowercase}}. {{count}} recrutement en cours, celui-ci sera prêt dans {{duration}}.",
+  "queuedMore_other": "Recrutement : {{label, lowercase}}. {{count}} recrutements en cours, celui-ci sera prêt dans {{duration}}.",
+  "joined": "{{name}} rejoint le campement. Population : {{used}} sur {{cap}}.",
+  "joinedGroup": "{{name}} rejoint le campement, dans {{group}}. Population : {{used}} sur {{cap}}."
+}

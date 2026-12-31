@@ -1,0 +1,2 @@
+NAME: "Gobbo farming II",
+DESC: "Though skilled at herding beasts to their will, goblins tend to be a bit... cruel to the animals. Teaching restraint to the herders as well as a few techniques "learned" from the Tilapi can improve the output of pastures.",

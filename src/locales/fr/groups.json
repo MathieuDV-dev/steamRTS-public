@@ -1,0 +1,39 @@
+{
+  "defaultName": "Groupe {{n}}",
+  "unitCount_one": "{{count}} unité",
+  "unitCount_other": "{{count}} unités",
+  "gone": "{{name}} n'existe plus.",
+  "problem": {
+    "already": "{{name}} est déjà dans {{group}}.",
+    "apart": "{{group}} n'est pas sur la même case que {{name}}, ou il se déplace."
+  },
+  "full": "{{group}} est plein, {{max}} unités au plus : il faut échanger.",
+  "joined": "{{name}} rejoint {{group}}.",
+  "swap": {
+    "same": "Ces deux unités sont dans le même groupe.",
+    "apart": "{{a}} et {{b}} ne sont pas sur la même case, ou se déplacent.",
+    "done": "{{a}} passe dans {{groupB}} et {{b}} dans {{groupA}}."
+  },
+  "split": {
+    "notGroupable": "{{name}} ne peut pas être dans un groupe.",
+    "alone": "{{name}} est déjà seul dans {{group}}.",
+    "moving": "{{name}} est en route.",
+    "done": "{{name}} forme un nouveau groupe : {{group}}."
+  },
+  "rename": {
+    "default": "Le groupe s'appelle {{group}}.",
+    "tooLong": "Nom trop long : {{max}} caractères au plus.",
+    "taken": "Un autre groupe s'appelle déjà {{group}}.",
+    "done": "Le groupe s'appelle maintenant {{name}}."
+  },
+  "prefix": "{{name}}. ",
+  "inCell": "en {{cell}}",
+  "describe": "{{parts}}.",
+  "deselected": "Groupe désélectionné.",
+  "empty": "{{group}} n'a plus personne.",
+  "join": {
+    "moving": "{{group}} se déplace : attendez qu'il s'arrête.",
+    "already": "{{group}} est déjà avec {{target}}.",
+    "start": "{{group}} part rejoindre {{target}}, en {{cell}}, environ {{duration}}."
+  }
+}

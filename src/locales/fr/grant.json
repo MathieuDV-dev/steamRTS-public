@@ -1,0 +1,5 @@
+{
+  "arrived_one": "Un renfort arrive au campement : {{names}}.",
+  "arrived_other": "{{count}} {{label}} arrivent au campement : {{names}}.",
+  "joinedGroup": "{{name}} (groupe : {{group}})"
+}

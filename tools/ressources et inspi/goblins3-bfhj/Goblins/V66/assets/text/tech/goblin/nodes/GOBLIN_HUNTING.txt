@@ -1,0 +1,2 @@
+NAME: "Goblin hunting",
+DESC: "Goblins are rather decent hunters, though they are known to draw out the hunt for the enjoyment of it. Though highly satisfying, it's also not exactly efficient for getting meat for their kindred.",

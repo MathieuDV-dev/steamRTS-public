@@ -1,0 +1,22 @@
+{
+	"dispensaire": {
+		"cost": {
+			"gold": 40,
+			"wood": 30
+		},
+		"seconds": 20,
+		"requires": {
+			"if": {
+				"choice": "dispensaire"
+			}
+		},
+		"effects": [
+			{
+				"type": "heal",
+				"amount": 1,
+				"everySeconds": 8
+			}
+		],
+		"category": "soins"
+	}
+}

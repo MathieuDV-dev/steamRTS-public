@@ -1,0 +1,23 @@
+{
+  "paused": "Paused. Orders given will start on resume.",
+  "invalidName": "Invalid name: it must be non-empty and not start with autosave.",
+  "saved": "Game saved: {{name}}.",
+  "saveFailed": "Save failed: {{reason}}",
+  "overwriteTitle": "Overwrite the save?",
+  "overwriteText": "A save “{{name}}” already exists. Replace it?",
+  "replace": "Replace",
+  "cancel": "Cancel",
+  "saveNotFound": "Save not found.",
+  "missingSave": "save not found",
+  "loadTitle": "Load the save?",
+  "loadText": "Load “{{name}}” ({{scenario}})? The current game will be lost.",
+  "load": "Load",
+  "loaded": "Game loaded. {{name}}. {{objective}}",
+  "loadFailed": "Load failed: {{reason}}",
+  "autosaved": "Autosave: {{name}}.",
+  "autosaveFailed": "Autosave failed: {{reason}}",
+  "start": "Start",
+  "started": "{{name}}. {{objective}}",
+  "languageChanged": "Language: {{language}}.",
+  "languageSame": "The language is already: {{language}}."
+}

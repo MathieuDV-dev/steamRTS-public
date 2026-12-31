@@ -1,0 +1,11 @@
+{
+  "_comment": "Textes du mode curseur (Alt + P) : lecture de la carte case par case.",
+  "on": "Mode curseur. Flèches : déplacer. 5 : détail de la case. {key:cursor} ou Échap : quitter. {{line}}",
+  "off": "Mode curseur terminé.",
+  "empty": "vide",
+  "line": "{{cell}}, {{what}}.",
+  "lineUnits": "{{cell}}, {{what}}. {{units}}.",
+  "unitsOnly": "{{cell}}, {{units}}.",
+  "group": "{{name}} ({{units}})",
+  "unitCount": "{{n}} {{label, lowercase}}"
+}

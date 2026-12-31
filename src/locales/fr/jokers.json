@@ -1,0 +1,14 @@
+{
+  "viande": {
+    "label": "Stock de viande",
+    "description": "Rassasie les loups : évite une attaque de loups."
+  },
+  "cadeau": {
+    "label": "Cadeau diplomatique",
+    "description": "Calme la métropole (mécanique à venir)."
+  },
+  "contrebandier": {
+    "label": "Contrebandier endetté",
+    "description": "Évite une attaque de bandits (mécanique à venir)."
+  }
+}

@@ -1,0 +1,10 @@
+{
+	"!next": "tuto-combat",
+	"+objectives": [
+		{
+			"type": "build",
+			"building": "guilde-explorateurs",
+			"count": 1
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+  "turns_one": "Bilan : {{count}} tour.",
+  "turns_other": "Bilan : {{count}} tours.",
+  "hp_one": "{{name}}, {{count}} point de vie sur {{max}}.",
+  "hp_other": "{{name}}, {{count}} points de vie sur {{max}}.",
+  "down": "{{name}}, à terre.",
+  "foesNone": "Tous les ennemis sont vaincus.",
+  "foesRemain_one": "{{count}} ennemi reste.",
+  "foesRemain_other": "{{count}} ennemis restent.",
+  "foesHold_one": "{{count}} ennemi tient encore.",
+  "foesHold_other": "{{count}} ennemis tiennent encore.",
+  "dead": "{{name}} est mort.",
+  "dead_female": "{{name}} est morte.",
+  "dead_neutral": "{{name}} est mort·e.",
+  "recovers": "{{name}} se relève avec 1 point de vie."
+}

@@ -1,0 +1,10 @@
+{
+  "unknown": "Unknown skill.",
+  "maxed": "{{label}} is already at maximum.",
+  "requires": "{{label}}, level {{level}}, is needed first.",
+  "notEnough": "Not enough skill points: {{have}}, {{need}} needed.",
+  "noneLeft": "No skill points left.",
+  "left_one": "{{count}} skill point left.",
+  "left_other": "{{count}} skill points left.",
+  "learns": "{{name}} learns {{label}}, level {{rank}} of {{max}}. {{left}}"
+}

@@ -1,0 +1,18 @@
+{
+	"choices": {
+		"dispensaire": {
+			"options": {
+				"oui": {
+					"label": "Un rebouteux soigne au campement"
+				}
+			}
+		},
+		"rebouteux-bandits": {
+			"options": {
+				"vaincus": {
+					"label": "Les bandits des réfugiés sont vaincus"
+				}
+			}
+		}
+	}
+}

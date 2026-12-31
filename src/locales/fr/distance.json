@@ -1,0 +1,7 @@
+{
+  "days_one": "{{count}} jour",
+  "days_other": "{{count}} jours",
+  "hours_one": "{{count}} heure",
+  "hours_other": "{{count}} heures",
+  "duration": "{{game}} ({{seconds}})"
+}

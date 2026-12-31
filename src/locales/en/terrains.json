@@ -1,0 +1,8 @@
+{
+  "riviere": {
+    "label": "River",
+    "blockedText": "The river cannot be crossed on foot. A bridge will be needed."
+  },
+  "champ": { "label": "Fertile field" },
+  "foret": { "label": "Forest" }
+}

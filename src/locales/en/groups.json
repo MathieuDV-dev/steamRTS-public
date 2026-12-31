@@ -1,0 +1,39 @@
+{
+  "defaultName": "Group {{n}}",
+  "unitCount_one": "{{count}} unit",
+  "unitCount_other": "{{count}} units",
+  "gone": "{{name}} no longer exists.",
+  "problem": {
+    "already": "{{name}} is already in {{group}}.",
+    "apart": "{{group}} is not on the same cell as {{name}}, or is moving."
+  },
+  "full": "{{group}} is full, {{max}} units at most: you need to swap.",
+  "joined": "{{name}} joins {{group}}.",
+  "swap": {
+    "same": "These two units are in the same group.",
+    "apart": "{{a}} and {{b}} are not on the same cell, or are moving.",
+    "done": "{{a}} moves to {{groupB}} and {{b}} to {{groupA}}."
+  },
+  "split": {
+    "notGroupable": "{{name}} cannot be in a group.",
+    "alone": "{{name}} is already alone in {{group}}.",
+    "moving": "{{name}} is on the way.",
+    "done": "{{name}} forms a new group: {{group}}."
+  },
+  "rename": {
+    "default": "The group is called {{group}}.",
+    "tooLong": "Name too long: {{max}} characters at most.",
+    "taken": "Another group is already called {{group}}.",
+    "done": "The group is now called {{name}}."
+  },
+  "prefix": "{{name}}. ",
+  "inCell": "in {{cell}}",
+  "describe": "{{parts}}.",
+  "deselected": "Group deselected.",
+  "empty": "{{group}} has nobody left.",
+  "join": {
+    "moving": "{{group}} is moving: wait for it to stop.",
+    "already": "{{group}} is already with {{target}}.",
+    "start": "{{group}} goes to join {{target}}, in {{cell}}, about {{duration}}."
+  }
+}

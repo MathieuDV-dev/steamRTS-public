@@ -1,0 +1,2 @@
+NAME: " Scholary 1",
+DESC: " Hobgoblins, unlike their goblin and human cousins, are loathed to do any form of 'research'. Without either of the other 2 species or slaves to do it for them, they must put aside their distaste and do the research themselves. Increases productivity of laboratories and paper makers.",

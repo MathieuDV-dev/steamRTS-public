@@ -1,0 +1,32 @@
+{
+  "direction": {
+    "n": "au nord",
+    "ne": "au nord-est",
+    "e": "à l'est",
+    "se": "au sud-est",
+    "s": "au sud",
+    "sw": "au sud-ouest",
+    "w": "à l'ouest",
+    "nw": "au nord-ouest"
+  },
+  "unknownCell": "case inconnue",
+  "attention": "Attention, {{groups}}.",
+  "unknownWhere": "{{what}} {{directions}}",
+  "dissipate": {
+    "more_one": "{{list}} et {{count}} autre",
+    "more_other": "{{list}} et {{count}} autres",
+    "many": "sur {{n}} cases : {{list}}",
+    "one": "en {{list}}",
+    "what": "la {{label}}",
+    "fallbackLabel": "vapeur",
+    "line": "{{what, capitalize}} se dissipe {{where}}."
+  },
+  "veilBlocked": "{{cell}} : {{label}}, le passage est bloqué.",
+  "blocked": "{{cell}} est infranchissable.",
+  "hiddenFound": "Case {{cell}} découverte : {{terrain, lowercase}}. {{text}}",
+  "noRoute": "Aucun chemin ne mène à {{cell}}.",
+  "newCell": "Nouvelle case découverte. {{cell}}.",
+  "around_one": "{{count}} case autour se découvre aussi.",
+  "around_other": "{{count}} cases autour se découvrent aussi.",
+  "arrive": "{{name}} arrive en {{cell}}."
+}

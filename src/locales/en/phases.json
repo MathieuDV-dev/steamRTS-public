@@ -1,0 +1,6 @@
+{
+  "_comment": "What is said when the base moves to a new phase (systems/phases.ts). Each phase's name and introduction are in scenarios.json: base.phases.2.name, base.phases.2.intro.",
+  "title": "Phase {{n}}.",
+  "titleNamed": "Phase {{n}}: {{name}}.",
+  "grow": "The map grows: {{width}} by {{height}}, columns A to {{lastColumn}}, rows 1 to {{height}}."
+}

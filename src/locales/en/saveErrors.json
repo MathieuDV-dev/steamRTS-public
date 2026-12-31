@@ -1,0 +1,6 @@
+{
+  "unreadable": "Unreadable save.",
+  "version": "Incompatible save version ({{found}}, expected {{expected}}).",
+  "missingScenario": "The scenario “{{id}}” of the save no longer exists.",
+  "noCurrentMap": "Save without a current map."
+}

@@ -1,0 +1,42 @@
+{
+  "fusil-long-canon": {
+    "label": "Long-barrelled rifle",
+    "description": "Garreth's weapon: rifled barrel, brass stock, long range."
+  },
+  "sac": {
+    "label": "Sack",
+    "description": "Lets you carry twice as much on each trip."
+  },
+  "hache": {
+    "label": "Axe",
+    "description": "A lumberjack's tool.",
+    "effectText": "wood gathered at normal speed"
+  },
+  "pioche": {
+    "label": "Pickaxe",
+    "description": "A miner's tool.",
+    "effectText": "gold gathered at normal speed"
+  },
+  "hache-acier": {
+    "label": "Steel axe",
+    "description": "Replaces the axe: wood is gathered twice as fast.",
+    "effectText": "wood gathered x2"
+  },
+  "pioche-acier": {
+    "label": "Steel pickaxe",
+    "description": "Replaces the pickaxe: gold is gathered twice as fast.",
+    "effectText": "gold gathered x2"
+  },
+  "bottes": {
+    "label": "Boots",
+    "description": "Walk faster."
+  },
+  "epee": { "label": "Sword" },
+  "armure-cuir": { "label": "Leather armor" },
+  "bouclier": { "label": "Shield" },
+  "fusil": { "label": "Rifle" },
+  "moto-vapeur": {
+    "label": "Steam motorcycle",
+    "description": "A steam motorcycle specific to mistpiercers: it speeds up their movement even more, and cannot be removed or given away."
+  }
+}

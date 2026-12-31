@@ -1,0 +1,10 @@
+{
+  "tromblon": {
+    "label": "Blunderbuss",
+    "description": "A scatter shot that hits every enemy in the same row, front or back."
+  },
+  "se-reposer": {
+    "label": "Rest",
+    "description": "Catch your breath for a turn: recovers half of the maximum stamina."
+  }
+}

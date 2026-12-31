@@ -1,0 +1,42 @@
+{
+  "entry": "{{name}}'s sheet…",
+  "points_one": "{{count}} skill point",
+  "points_other": "{{count}} skill points",
+  "notHero": {
+    "title": "Hero sheet",
+    "text": "{{name}} is not a hero."
+  },
+  "menu": {
+    "title": "{{name}}'s sheet",
+    "skills": "Combat skills…",
+    "tree": "Skill tree…",
+    "supervise": "Supervise an activity…",
+    "superviseElsewhere": "Supervise elsewhere…",
+    "stopSupervising": "Stop supervising"
+  },
+  "skills": {
+    "title": "{{name}}'s combat skills",
+    "text": "They are chosen in combat, in the Skills menu.",
+    "none": "No combat skills."
+  },
+  "tree": {
+    "title": "Skill tree",
+    "text": "{{points}} to spend.",
+    "branch_one": "{{label}}, {{count}} skill",
+    "branch_other": "{{label}}, {{count}} skills",
+    "confirmTitle": "Learn this skill?",
+    "confirmText": "Spend one skill point to learn “{{label}}”?",
+    "confirm": "Learn",
+    "cancel": "Cancel"
+  },
+  "branch": {
+    "text": "{{points}}. Unavailable skills are disabled. Enter asks for confirmation before spending a point."
+  },
+  "supervise": {
+    "title": "Supervise where?",
+    "item": "{{name}}, {{cell}}",
+    "none": "No resource to supervise.",
+    "text": "{{state}} Workers gathering there benefit from the supervision skills.",
+    "textGroup": "{{state}} Workers gathering there benefit from the supervision skills. The group goes there with the hero."
+  }
+}

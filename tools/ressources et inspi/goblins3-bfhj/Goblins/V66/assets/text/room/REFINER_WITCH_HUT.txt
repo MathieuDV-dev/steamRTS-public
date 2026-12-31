@@ -1,0 +1,43 @@
+INFO: {
+	NAME: "Witch Hut",
+	NAMES: "Witch Huts",
+	DESC: "A hut where shamans do some magic, as well as make masks.",
+},
+
+BONUS: {
+	NAME: "Shaman magics"
+	DESC: "Increases effectiveness of Shamans",
+},
+
+WORK: {
+	TITLE: "Shaman",
+	VERB: "Carving mask and making paints",
+},
+STATS: [
+	{
+		NAME: "Workers",
+		DESC: "The amount of workers",
+	},
+	{
+		NAME: "Efficiency",
+		DESC: " Efficiency increases production",
+	},
+	{
+
+	},
+],
+
+ITEMS: [
+	{
+		NAME: "Work Bench",
+		DESC: "Where subjects work.",
+	},
+	{
+		NAME: "Storage",
+		DESC: "The internal storage for produce",
+	},
+	{
+		NAME: "Auxiliary Station",
+		DESC: "Adds Efficiency to the room",
+	},
+],

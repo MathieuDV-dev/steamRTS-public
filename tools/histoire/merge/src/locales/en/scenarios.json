@@ -1,0 +1,35 @@
+{
+	"tuto-combat": {
+		"name": "Survival: combat tutorial",
+		"resources": {
+			"pierre-tuto": {
+				"name": "Stone deposit"
+			}
+		},
+		"objectives": {
+			"ours": {
+				"text": "meet the bear in B1"
+			}
+		}
+	},
+	"rebouteux": {
+		"name": "The bonesetter",
+		"objectives": {
+			"rebouteux": {
+				"text": "find the bonesetter"
+			}
+		}
+	},
+	"base": {
+		"phases": {
+			"2": {
+				"name": "After the tutorial",
+				"intro": "The recruits have learned to fight. Rumours speak of civilians fleeing bandits, further south: the base must grow stronger before going to meet them."
+			},
+			"3": {
+				"name": "The dispensary",
+				"intro": "The bonesetter has settled at the camp. With a dispensary, he can heal the units. Build it."
+			}
+		}
+	}
+}

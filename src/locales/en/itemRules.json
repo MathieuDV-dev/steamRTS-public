@@ -1,0 +1,4 @@
+{
+  "bound": "{{label}} is bound to {{unit, lowercase}}: it cannot be removed or given away.",
+  "notUsable": "{{label}} cannot be used by {{unit, lowercase}}."
+}

@@ -1,0 +1,6 @@
+{
+  "_comment": "Petits morceaux injectés dans l'aide F1 d'une unité (les {variables} de help.json). Code : src/engine/help.ts. Les textes des lignes de l'aide sont dans help.json.",
+  "atTown": ", sur le campement",
+  "onResource": ", sur : {{resource, lowercase}}",
+  "toBuyItem": "{{label}} ({{cost}} : {{effects}})"
+}

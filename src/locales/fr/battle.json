@@ -1,0 +1,10 @@
+{
+  "_comment": "Combat : noms des panneaux (J, E, A) et titres de fin. Le déroulé est dans combat.json et recap.json.",
+  "log": "Journal du combat",
+  "foesLabel": "Liste des ennemis",
+  "foesTitle": "Ennemis",
+  "allies": "Mes troupes",
+  "victory": "Victoire !",
+  "defeat": "Déroute !",
+  "fled": "Fuite !"
+}

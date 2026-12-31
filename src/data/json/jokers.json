@@ -1,0 +1,6 @@
+{
+  "_comment": "Jokers : objets à usage unique qui évitent une situation difficile. Donnés au début de la partie (game.json > startJokers) ou en récompense de scénario. Les TEXTES lus par le joueur (noms, descriptions…) ne sont pas ici : ils sont dans src/locales/<langue>/jokers.json.",
+  "viande": {},
+  "cadeau": {},
+  "contrebandier": {}
+}

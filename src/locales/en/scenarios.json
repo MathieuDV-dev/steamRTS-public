@@ -1,0 +1,75 @@
+{
+  "base": {
+    "name": "The Base",
+    "resources": {
+      "mine-or": {
+        "name": "Gold mine"
+      },
+      "bois": {
+        "name": "Wood"
+      },
+      "foret-1": {
+        "name": "Forest"
+      },
+      "foret-2": {
+        "name": "Forest"
+      },
+      "foret-3": {
+        "name": "Forest"
+      },
+      "mine-or-2": {
+        "name": "Gold mine"
+      },
+      "bois-2": {
+        "name": "Wood"
+      }
+    },
+    "phases": {
+      "2": {
+        "resources": {
+          "mine-argent": {
+            "name": "Silver mine"
+          }
+        },
+        "name": "After the tutorial",
+        "intro": "The recruits have learned to fight. Rumours speak of civilians fleeing bandits, further south: the base must grow stronger before going to meet them."
+      },
+      "3": {
+        "name": "The dispensary",
+        "intro": "The bonesetter has settled at the camp. With a dispensary, he can heal the units. Build it."
+      }
+    },
+    "tiles": {
+      "mine": {
+        "text": "Gold mine. The vein glitters in the rock."
+      },
+      "ruines": {
+        "text": "Soot-covered ruins. An old rusted rail disappears into the steam."
+      }
+    }
+  },
+  "survie": {
+    "name": "Scenario 1: Survival"
+  },
+  "tuto-combat": {
+    "name": "Survival: combat tutorial",
+    "resources": {
+      "pierre-tuto": {
+        "name": "Stone deposit"
+      }
+    },
+    "objectives": {
+      "ours": {
+        "text": "meet the bear in B1"
+      }
+    }
+  },
+  "rebouteux": {
+    "name": "The bonesetter",
+    "objectives": {
+      "rebouteux": {
+        "text": "find the bonesetter"
+      }
+    }
+  }
+}

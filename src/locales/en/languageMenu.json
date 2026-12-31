@@ -1,0 +1,7 @@
+{
+  "entry": "Language…",
+  "title": "Language",
+  "text": "Choose the game language. It is remembered for next time.",
+  "item": "{{name}}",
+  "current": "{{name}}, current language"
+}

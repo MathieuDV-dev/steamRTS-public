@@ -1,0 +1,22 @@
+{
+  "unlock": "débloque la compétence {{skill}}",
+  "damagePlus": "+{{pct, num}} % de dégâts",
+  "damageMinus": "{{pct, num}} % de dégâts",
+  "damageMul": "dégâts x{{value, num}}",
+  "forGroup": "{{what}}, pour tout le groupe",
+  "forSupervised": "{{what}}, pour l'activité supervisée",
+  "nodeLevel": "{{label}}, niveau {{rank}} sur {{max}}.",
+  "nodeEffects": "{{effects}}.",
+  "nodeEffectsPerLevel": "{{effects}}, par niveau.",
+  "cost_one": "Coût : {{count}} point.",
+  "cost_other": "Coût : {{count}} points.",
+  "free": "gratuit",
+  "skillLine": "{{label}}, {{cost}}.",
+  "notHero": "{{name}} n'est pas un héros.",
+  "maxLevel": "niveau maximum",
+  "xp": "expérience {{have}} sur {{need}}",
+  "noPoints": "aucun point de compétence",
+  "points_one": "{{count}} point de compétence à dépenser",
+  "points_other": "{{count}} points de compétence à dépenser",
+  "summary": "{{name}}, niveau {{level}}, {{xp}}, {{points}}. Points de vie {{hp, num}}, dégâts {{attack, num}}, endurance {{stamina}}."
+}

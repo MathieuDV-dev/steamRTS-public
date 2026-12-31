@@ -1,0 +1,7 @@
+{
+  "_comment": "Musique en STREAMING : aucune musique n'est embarquée dans l'app. tracks : chaque piste est un lien https:// (musique libre de droits) OU un nom de fichier de public/music (ex. \"calme.mp3\"). volume (facultatif, 0 à 1) : équilibre une piste trop forte. playlists : des listes de pistes (shuffle: true = ordre aléatoire). default : la playlist jouée par défaut. combat : la playlist jouée pendant un combat ; elle s'arrête à la fin du combat et la musique habituelle reprend. Une carte peut avoir la sienne (.json/scenarios/*.json > music), un évènement aussi (.json/events.json > music). Où trouver de la musique libre, et le détail : voir ../docs/SONS-ET-MUSIQUE.md. Laisser vide = pas de musique.",
+  "tracks": {},
+  "playlists": {},
+  "default": null,
+  "combat": null
+}

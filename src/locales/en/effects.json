@@ -1,0 +1,20 @@
+{
+  "storageItem": "+{{n}} {{label}}",
+  "storageOthers": "+{{n}} for each of the other resources",
+  "storageOthersExcept": "+{{n}} for each of the other resources, except {{except}}",
+  "storageAll": "+{{n}} for each resource",
+  "storageAllExcept": "+{{n}} for each resource, except {{except}}",
+  "storage": "storage {{parts}}",
+  "recruit": "allows recruiting: {{units}}",
+  "modifier": "{{effect}}",
+  "modifierResources": "{{effect}} for {{resources}}",
+  "modifierUnits": "{{effect}} ({{units}})",
+  "modifierBoth": "{{effect}} for {{resources}} ({{units}})",
+  "sentence": "{{text, capitalize}}.",
+  "heal": "restores hit points to the wounded: {{amount}} every {{every}}",
+  "scope": {
+    "local": "{{text}}, for units on its cell",
+    "region": "{{text}}, across the map",
+    "global": "{{text}}, on every map"
+  }
+}

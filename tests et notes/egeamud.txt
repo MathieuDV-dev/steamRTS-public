@@ -1,0 +1,242 @@
+Menu principal:
+1 - Se connecter à un compte existant
+2 - Créer un nouveau compte de jeu
+3 - Conditions d'utilisation, données personnelles et mentions légales
+
+Choisissez l'identifiant du nouveau compte:
+De 5 à 20 caractères, lettres minuscules et tiret bas (_) uniquement.
+Les majuscules seront converties.
+@ pour renoncer
+
+Entrez un mot de passe pour ce compte:
+De 12 à 200 caractères, avec au moins une minuscule, une majuscule,
+un chiffre et un caractère spécial. Il ne doit pas contenir le nom du compte.
+@ pour revenir au choix précédent
+@@ pour tout annuler
+
+Le mot de passe doit contenir au moins un chiffre.
+
+Entrez un mot de passe pour ce compte:
+De 12 à 200 caractères, avec au moins une minuscule, une majuscule,
+un chiffre et un caractère spécial. Il ne doit pas contenir le nom du compte.
+@ pour revenir au choix précédent
+@@ pour tout annuler
+
+CONFIRMEZ le mot de passe pour ce compte:
+@ pour revenir au choix précédent
+@@ pour tout annuler
+
+Adresse e-mail (FACULTATIVE) :
+Elle ne servira qu'à une chose : vous envoyer un lien
+pour choisir un nouveau mot de passe si vous oubliez le vôtre.
+Ni lettre d'information, ni publicité, et elle n'est
+communiquée à personne.
+Tapez votre adresse, ou - (un tiret) pour passer cette étape.
+Vous pourrez la donner plus tard depuis le menu du compte.
+@ pour revenir au choix précédent
+@@ pour tout annuler
+
+
+Choisissez un thème d'affichage pour votre compte :
+1 - Standard
+2 - Malvoyant (haut contraste, police agrandie)
+3 - Non-voyant (optimisé lecteur d'écran)
+4 - Daltonien (protanopie)
+5 - Daltonien (deutéranopie)
+6 - Daltonien (tritanopie)
+@ pour revenir au choix précédent
+@@ pour tout annuler
+
+En créant un compte, vous acceptez les règles suivantes.
+
+1. Egea est un jeu gratuit, tenu par un particulier. Il peut
+   s'arrêter, perdre des données ou changer sans préavis, et rien ne
+   vous est garanti.
+2. Vous êtes responsable de ce que vous écrivez. Les propos
+   illégaux — haine, harcèlement, menaces, contenus pédopornographiques —
+   sont interdits et peuvent être signalés à la justice.
+3. Un manquement peut coûter un avertissement, un silence, un gel
+   ou la fermeture du compte. Toute sanction vous est expliquée et peut
+   être contestée.
+4. Le serveur conserve votre pseudonyme, l'empreinte de votre mot
+   de passe, l'adresse e-mail que vous choisissez de donner — pour
+   récupérer votre mot de passe, rien d'autre — et vos adresses de
+   connexion pendant un an. Il ne conserve NI vos conversations, NI vos
+   actions de jeu.
+5. Si vous avez moins de 15 ans, l'accord d'un parent est
+   nécessaire.
+
+Le texte complet se lit à tout moment : aide cgu,
+aide confidentialite, aide mentions.
+
+Tapez /unlog n'importe quand pour revenir à l'écran d'accueil
+
+OUI
+
+Conditions acceptées. Bienvenue dans Egea.
+
+Menu du compte [xenofexs]
+<n>   - Jouer un personnage existant:
+c     - Créer un nouveau personnage (0/4)
+S <n> - Supprimer un personnage
+t     - Relire les tutoriels découverts (0)
+p     - Changer le mot de passe du compte
+e     - Adresse e-mail de récupération : p********u@hotmail.fr
+o     - Options du compte
+X     - Supprimer définitivement ce compte
+
+
+╭───────────────────────────────────────┤ Tutoriels découverts ├───────────────────────────────────────╮
+│ Vous n'avez encore découvert aucun tutoriel. Ils se dévoilent en jouant.                             │
+├─┤ Commandes ├────────────────────────────────────────────────────────────────────────────────────────┤
+│ @     retour au menu du compte                                                                       │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+
+Votre âge apparent: mature
+1 - jeune
+2 - mature
+3 - âgé
+@ pour revenir au choix précédent
+@@ pour tout annuler
+
+Définissez l'apparence physique de votre personnage. Ces choix sont purement cosmétiques et sont
+affichés aux autres joueurs lorsqu'ils vous regardent. Certains éléments visuels apparaîtront en
+fonction de l'évolution de votre personnage, comme la musculature selon l'augmentation de votre
+force, ou encore des effets visuels magiques.
+
+1  - Âge apparent: jeune
+2  - Taille: petite
+3  - Teint: mat
+4  - Forme du visage: ovale
+5  - Forme du nez: droit
+6  - Forme des yeux: droits
+7  - Couleur des yeux: marrons
+8  - Couleur des cheveux: marrons
+9  - Coiffure: courts en bataille
+10 - Pilosité faciale: glabre
+
+
+
+Choisissez la classe de ce personnage.
+1 - Guerrier : combat au corps à corps, armes et bouclier
+2 - Élémentaliste : magie des éléments, dégâts à distance
+3 - Rôdeur : tir à distance, pièges et compagnon animal
+4 - Prêtre : soins et soutien, au nom des divinités
+5 - Nécromancien : se nourrit des morts, relève les cadavres
+6 - Druide : nature, potions et formes animales
+Tapez son numéro pour la choisir, ou « ? » suivi du numéro pour la découvrir en détail (par exemple « ? 1 »).
+@ pour revenir au choix précédent
+@@ pour tout annuler
+
+Situé approximativement au centre géographique d'Egea, cet endroit est un carrefour très emprunté, y
+compris de nuit et quel que soit le climat. D'ici vous pouvez marcher en direction du port à
+l'ouest, des magasins et artisans dans la partie nord, tandis que le sud est occupé plus
+généralement par les bâtiments ayant trait à la magie et aux sciences mystiques. Au loin vers le
+nord-est brille un halo de lumière bleutée sur lequel se dessinent les silhouettes des habitations.
+Les cristaux bruts enchâssés dans les murs brillent autour de vous et illuminent la nuit de mille
+couleurs vives. Au nord se dresse la façade imposante de l'édifice administratif, ses hautes
+fenêtres encadrées de pierre taillée dominant la place. À l'est s'ouvre la rue menant au quartier
+des arts et des loisirs, dont vous parviennent déjà des échos de musique. À l'ouest la voie pavée
+descend en pente douce vers le port et ses embruns. Le sol est rendu glissant par une fine pellicule
+de glace épousant la forme régulière des pavés.
+> est : la Rue du Théâtre
+> nord : la rue des Corbeaux
+> ouest : la rue du Sel
+> sud : la voie des Temples
+
+╭─┤ TUTORIEL: l'élémentaliste ├────────────────────────────────────────────────────────────────────────╮
+│ Vous êtes un Élémentaliste. Le feu, l'eau, l'air, la terre, la foudre et le givre vous obéissent,    │
+│ et c'est tout ce que vous savez faire — mais vous le faites mieux que quiconque. Votre ressource     │
+│ est la mana, qui ne se régénère que très lentement en plein combat : chaque sort doit être choisi    │
+│ avec soin, sous peine de vous retrouver à sec face à l'adversaire ; l'impulsion fulgurante vous en   │
+│ rend une part en frappant. Vos sortilèges les plus puissants exigent un temps d'incantation durant   │
+│ lequel vous canalisez votre énergie sans porter de coup. Votre très faible constitution vous rend    │
+│ extrêmement fragile au corps à corps : votre survie dépend de votre capacité à neutraliser vos       │
+│ ennemis avant qu'ils n'arrivent au contact. Ne comptez pas sur vos soins pour vous tirer d'affaire   │
+│ — vous en avez juste assez pour souffler, pas pour encaisser. Un élémentaliste bien géré est une     │
+│ artillerie ; un élémentaliste imprudent est une proie.                                               │
+│                                                                                                      │
+│ Votre bâton dort dans votre sac : tapez « équiper bâton » pour le prendre en main. Sans lui, vos     │
+│ sortilèges perdent le canal qui les porte, et vos rares coups portés ne valent guère mieux qu'un     │
+│ revers de la main. « déséquiper » le range, et « sac » vous dit ce que vous portez.                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─┤ PREMIERS PAS 1/22 : regarder autour de soi ├───────────────────────────────────────────────────────╮
+│ Bienvenue à Egea ! Ce guide vous accompagne pour vos premiers pas : une consigne à la fois,          │
+│ rappelée sous vos jauges jusqu'à ce que vous l'ayez accomplie. Tapez guide pour la relire, ou        │
+│ guide passer si vous connaissez déjà le jeu.                                                         │
+│                                                                                                      │
+│ Tout commence par regarder où l'on est. Tapez regarder (ou simplement l) : la description du         │
+│ lieu s'affiche, avec les personnes présentes et les sorties.                                         │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+Le froid vous gagne : vous récupérez plus lentement.
+
+La petite pluie finit par cesser et un brouillard dense s'installe et enveloppe les environs d'un voile laiteux.
+
+Un rat traverse la chaussée sans se presser et disparaît sous une porte.
+
+Une chanson de taverne s'échappe d'une porte entrouverte, deux vers seulement.
+
+Vous équipez un bâton de pratique.
+
+╭─┤ TUTORIEL: votre première arme ├────────────────────────────────────────────────────────────────────╮
+│ Une arme en main change deux choses à chacun de vos coups.                                           │
+│                                                                                                      │
+│ La force de frappe d'abord. Les dégâts de l'arme s'ajoutent à ceux de votre corps, qui valent deux   │
+│ fois votre force plus deux fois votre niveau. À mains nues, vous ne frappiez qu'avec ce socle :      │
+│ une arme, même frustre, vaut mieux que des poings.                                                   │
+│                                                                                                      │
+│ La nature du coup ensuite. Chaque arme inflige son propre type de dégâts, et l'on ne résiste pas     │
+│ également à tous. Une lame qui excelle contre l'un peut mordre médiocrement sur l'autre : garder     │
+│ une seconde arme d'un autre genre dans son sac est rarement du poids perdu.                          │
+│                                                                                                      │
+│ Les quatre armes de corps à corps — épée, hache, masse et lance — ont chacune leur compétence        │
+│ d'amélioration, à choisir en montant en niveau : mieux vaut s'attacher à un genre que d'en changer   │
+│ sans cesse. Gardez enfin à l'esprit qu'une arme de tir conservée en main dans un corps à corps ne    │
+│ fait que la moitié de ses dégâts ; une simple lame vous servira mieux une fois l'ennemi au           │
+│ contact.                                                                                             │
+│                                                                                                      │
+│ La commande 'combat' affiche vos dégâts maximum, et 'combat explique' le détail de leur              │
+│ calcul.                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+Une chanson de taverne s'échappe d'une porte entrouverte, deux vers seulement.
+
+
+╭─┤ Commandes disponibles (détails avec 'aide <commande>') ├───────────────────────────────────────────╮
+│ absent          (acheter)       achever         aide            alarme          alias                │
+│ animation       appliquer       apprendre       (atelier)       attaquer        (barbier)            │
+│ boire           bonus           (cdire)         chercher        (cible)         ciel                 │
+│ clan            (classement)    combat          compagnon       compétence      compte               │
+│ converser       cote            couleur         courrier        crier           déballer             │
+│ dépecer         désalias        déséquiper      désignorer      détruire        dire                 │
+│ donner          échanger        echo            (edire)         effets          emballer             │
+│ émotes          enchère         encyclopédie    (énigme)        entraîner       équipement           │
+│ équiper         examiner        expédition      fermer          fiche           (gdire)              │
+│ grappiner       groupe          guide           heure           ignorer         incanter             │
+│ interventions   joueurs         journal         lancer          lire            (magasin)            │
+│ manger          minions         offrir-thème    ouvrir          panneau         parrainage           │
+│ piste           poser           proposer        qui-est         quitter         ramasser             │
+│ rappel          recette         récolter        regarder        réinitialiser   repérer              │
+│ répondre        sablier         sac             (sondage)       soupeser        (stockage)           │
+│ ticket          titre           troquer         tutoriel        (vendre)        (viser)              │
+├─┤ Comprendre le jeu (détails avec 'aide <sujet>') ├──────────────────────────────────────────────────┤
+│ afflictions     astronomie      cadavres        calendrier      caracteristique cgu                  │
+│ clans           clavier         combattre       confidentialite egea            groupes              │
+│ mentions        rapide          sons                                                                 │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+Le brouillard pâlit lentement. C'est tout ce que l'aube en laisse voir.
+
+Vous retrouvez une température supportable.
+
+Maline arrive de 'ouest'.
+
+Maline s'en va vers 'nord'.
+
+Un marteau frappe le métal quelque part, à cadence lente et obstinée.
+
+Borkan arrive de 'nord'.

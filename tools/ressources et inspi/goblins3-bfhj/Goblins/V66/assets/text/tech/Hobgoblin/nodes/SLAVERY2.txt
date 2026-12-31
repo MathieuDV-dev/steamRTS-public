@@ -1,0 +1,2 @@
+NAME: "Slavery 2",
+DESC: "Using certain training of the slaves, such as lifting and carrying heavy rocks and giving them simple clothe shoes seems to make them both more submissive as well as quicker and more able to carry heavier loads. Increases submission, carry weight, and speed.",

@@ -1,0 +1,2 @@
+NAME: "Grog 2",
+DESC: "Making use of learned techniques and pilfered blueprints, goblins and hobgoblins can not only make more use of their brews, but even make them more fulfilling! Increases brewery productivity and happiness",

@@ -1,0 +1,9 @@
+{
+	"_comment": "PROGRESSION DES HÉROS. Expérience nécessaire pour passer du niveau N au suivant : xpFirstLevel x xpGrowth^(N-1), arrondi (100, 150, 225, 338…). pointsPerLevel : points de compétence gagnés à chaque niveau. heroSkills : compétences de combat que TOUS les héros possèdent. xp.combatPerFoe : expérience par ennemi vaincu (un ennemi peut la remplacer avec un champ « xp » dans enemies.json) ; xp.discovery : par case découverte. Un évènement peut aussi en donner : { \"type\": \"xp\", \"amount\": 30 } dans les effects d'un choix de events.json (tous les héros de la carte).",
+	"maxLevel": 10,
+	"xpFirstLevel": 100,
+	"xpGrowth": 1.5,
+	"pointsPerLevel": 1,
+	"heroSkills": ["se-reposer"],
+	"xp": { "combatPerFoe": 10, "discovery": 5 }
+}

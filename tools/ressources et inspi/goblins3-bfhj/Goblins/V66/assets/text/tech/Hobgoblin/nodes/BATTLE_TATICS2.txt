@@ -1,0 +1,2 @@
+NAME: "Battle tatics II",
+DESC: "A little extra aid to goblins in their fight, usually involving proper gloves to hold weapons and a more regiment diet of dwarf meat. Increases offence skill, defense skill, morale, and hit points.",

@@ -1,0 +1,9 @@
+{
+  "deposit": "{{name}} dépose {{amount}} {{label}}. Total : {{total}}.",
+  "depositMax": "{{name}} dépose {{amount}} {{label}}. Total : {{total}} sur {{max}}.",
+  "dropped": "{{name}} dépose {{amount}} {{label}}.",
+  "full": "Stock plein : {{label}} {{total}}.",
+  "fullMax": "Stock plein : {{label}} {{total}} sur {{max}}.",
+  "kept": "{{name}} garde {{amount}} {{label}}.",
+  "stops": "{{name}} s'arrête. Construisez un entrepôt ou dépensez-en."
+}

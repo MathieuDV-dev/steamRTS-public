@@ -1,0 +1,62 @@
+/* Thème clair / sombre selon le système. Les couleurs sont des variables : changez-les ici. */
+:root {
+  --bg: #fbf8f2; --fg: #1d1a15; --mut: #6b6458; --ac: #9a5b13; --bd: #cfc6b6; --box: #efe8da; --sel: #f3d9a8;
+  color-scheme: light dark;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #17140f; --fg: #eee6d8; --mut: #a89f8f; --ac: #e0a050; --bd: #4a4234; --box: #261f15; --sel: #5a4318; }
+}
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+body { margin: 0 auto; padding: 1rem; max-width: 44rem; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, sans-serif; }
+h1 { font-size: 1.3rem; color: var(--ac); margin: 0.2rem 0; }
+#game:focus { outline: none; }
+.sr-only { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.status, .help, .legend { color: var(--mut); }
+.map { display: grid; gap: 4px; }
+.cell { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 3.2rem; background: var(--box); border: 2px solid var(--bd); border-radius: 6px; }
+.cell.sel { border-color: var(--ac); background: var(--sel); }
+.cell.cursor { outline: 3px solid var(--fg); outline-offset: -2px; }
+.cell small { color: var(--mut); min-height: 1em; }
+.recent { margin: 0.6rem 0; padding: 0.4rem 1.6rem; border: 1px solid var(--bd); border-radius: 6px; }
+
+.dialog { position: fixed; inset: 8% 1rem auto; max-width: 34rem; max-height: 84%; overflow-y: auto; margin: auto; padding: 1rem; background: var(--box); border: 2px solid var(--ac); border-radius: 8px; z-index: 9; }
+.dialog h2 { margin: 0 0 0.4rem; font-size: 1.1rem; color: var(--ac); }
+.dialog h3 { margin: 0.8rem 0 0.2rem; font-size: 1rem; }
+.dialog ul, .dialog ol { margin: 0.2rem 0; padding-left: 1.4rem; }
+.dialog table { border-collapse: collapse; width: 100%; margin: 0.5rem 0; font-size: 0.9rem; }
+.dialog th, .dialog td { border: 1px solid var(--bd); padding: 0.3rem; text-align: left; }
+.dialog label { display: block; margin: 0.5rem 0 0.2rem; }
+.dialog input { width: 100%; box-sizing: border-box; padding: 0.5rem; font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--bd); border-radius: 6px; }
+.log-scroll { max-height: 40vh; overflow: auto; margin: 0.5rem 0; border: 1px solid var(--bd); border-radius: 6px; background: var(--bg); }
+.log-scroll:focus { outline: 3px solid var(--ac); }
+.choices button { display: block; width: 100%; margin: 0.4rem 0; padding: 0.6rem; font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--bd); border-radius: 6px; text-align: left; cursor: pointer; }
+.choices button:focus { outline: 3px solid var(--ac); }
+
+/* Case inconnue : vide, sans point central, bordure en pointillés. */
+.cell.unknown { background: transparent; border-style: dashed; }
+
+/* Coordonnées : lettres des colonnes et numéros des lignes (pour le regard, aria-hidden côté App). */
+.axis { display: flex; align-items: center; justify-content: center; color: var(--mut); font-size: 0.85rem; font-weight: 600; }
+
+/* Bulle de coordonnée au survol d'une case : instantanée, contrairement à l'attribut title (délai d'environ 1 s). */
+.cell { position: relative; }
+.cell:hover { border-color: var(--ac); }
+.cell:hover::after {
+  content: attr(data-coord);
+  position: absolute; bottom: calc(100% + 2px); left: 50%; transform: translateX(-50%);
+  padding: 0.1rem 0.4rem; border-radius: 4px; z-index: 5; pointer-events: none;
+  background: var(--fg); color: var(--bg); font-size: 0.8rem; font-weight: 700; white-space: nowrap;
+}
+
+/* Menus sobres : lignes focalisables (<li>), sans boutons (voir ui/Modal.tsx). */
+.menu-list { list-style: none; margin: 0; padding: 0; }
+.menu-list [data-nav] { margin: 0.3rem 0; padding: 0.5rem 0.6rem; border: 1px solid var(--bd); border-radius: 6px; background: var(--bg); }
+.menu-list [data-nav]:not([data-item]):not([data-tab]) { border: none; background: transparent; padding-left: 0; }
+.menu-list [data-nav]:first-child { color: var(--ac); font-weight: 700; }
+.menu-list [data-nav][data-tab] { font-weight: 700; border-color: var(--ac); }
+.menu-list [data-nav][data-item] { cursor: pointer; }
+.menu-list [data-nav]:focus { outline: 3px solid var(--ac); }
+.menu-list .shortcut { color: var(--mut); }

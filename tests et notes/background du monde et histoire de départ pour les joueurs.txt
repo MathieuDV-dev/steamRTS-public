@@ -1,0 +1,50 @@
+Ce fichier contient le background du monde, ainsi que le point de départ de l'histoire du jeu.
+Sauf ordre explicite contraire de ma part, il ne doit pas être trop dévoilé lors de la construction du jeu : l'intéret de ce jeu va beaucoup s'appuyer sur la richesse de son univers, donc il doit rester une surprise (n'oublions pas que je fais ça à la base pour ma compagne non voyante, même si je serai ravis qu'il soit mis en ligne et disponible pour n'importe qui souhaitera y jouer par la suite.)
+Ce fichier est là dans le contexte pour diriger les choix de scénario et de fonctionnalités futures.
+Il pose l'ambiance, donc permet d'orienter le gameplay.
+Je répète : Certains éléments "logiques" vont être dévoilé pendant la construction mais "applati" comme : mine d'or, bois, fantassin ... en gros, des noms un peu dépersonnalisés que je remplacerais ensuite lorsque je voudrai finir le jeu et que je mettrai en place l'histoire.
+
+L’univers est de type steampunk. Mon univers à la base a été pensé pour un univers fantasy médiéval, à la donjon & dragon, mais on peut, je pense, facilement le transposer.
+
+Il y a deux entités majeure dans l’univers : Yz et Az, la Création et l’Alteration. 
+
+On peut voir l’Alteration comme étant à la fois un gaz et le temps : sans lui, les créations sont figées, pas de réactions chimiques, rien ne se passe. Invisible, il est partout dans l’air, altérant la réalité, lui donnant Vie.
+
+Il y a plusieurs royaumes. Celui du Joueur est Dual¨Khan. Ses voisins frontaliers directs sont : Walemar à l’Ouest, Ashard au Nord et Rostok au Sud et Tashililiadirkass à l’Est.
+
+Les seuls peuples de ce monde sont les humains et les hommes lézards, qui sont un peu cons et bourrins mais forts. Seul le Royaume de Tashililiadirkass a pour peuple les hommes lézards, le reste de la “planète” (nous verrons plus tard pourquoi je met des guillemets à planète) est occupé par les humains.
+
+Le monde est un plateau incurvé : + un dôme qu’une sphère complète.
+
+Personne ne le sait, mais il y a un autre dôme à l’opposé (on peut voir ça comme un sablier de cette forme : “(-)”. Le centre de la planète (représenté par le trait d’union) est ce qui maintient les deux dômes (les deux parenthèses dans ma représentation). Les deux mondes de cette planètes ignorent l’existence de l’autre.
+
+La “planète” est un dieu : Öhm. Il y en a d’autres, mais c’est clairement le + puissant, le + immuable (le temps géologique n’est clairement pas le même que le temps humain !)
+
+Les autres dieux, se trouvant parfait, ne voulant pas être altéré, se sont arrangé avec Öhm pour contenir un maximum de l’altération sur un seul coté du monde. D’où la séparation : Öhm, la planète donc, c’est reformée pour contenir le gaz/le temps d’un côté du dôme .
+
+Mais l’altération est comme un gaz : elle circule donc malgré tout les efforts d’Öhm.
+
+Il y a donc deux mondes sur la planète : 
+
+L’un (appelons le “monde 2”) est “vicié” par l’altération, où les différentes espèces se sont adaptées (nains, elfes, gnomes etc ont tous une longévité + importantes que les humains, pour ne pas mourir hyper jeune de leur coté du monde où tout s’altère vite). Dans ce monde, il y a aussi une tonne de bêbêtes monstrueuses, nées du chaos/de l’altération de la vie (un peu style bestiaires de donjon & dragons, mais là on peut l’adapter au monde steampunk). Il y avait aussi 5 dragons. Öhm a condensé beaucoup d’altération dans ces dragons, car immortels, donc ils peuvent “encaisser” une quantité presque infinie d’altération sans la “relâcher” en mourant. Ensuite, il a enfermé ces dragons en son coeur, les condamnant à n’être que des réceptacles pour contenir une grosse partie de l’altération.
+
+Le monde des humains & hommes lézards (appelons le “monde 1”), a aussi de l’altération, mais beaucoup moins.
+
+Cette notion de gaz/altération n’est pas connue du monde des humains.
+
+La magie utilise l’altération pour se manifester : après tout, faire apparaitre une boule de feu, c’est faire passer l’air de 20° à 1000°C en une fraction de seconde : c’est concentrer de l’altération pour altérer, très rapidement, la réalité.
+
+La magie est donc hyper présente dans le monde 2, et peu dans le monde 1.
+
+Dans le secret, les dirigeants de Dual¨Khan ouvrent un portail magique entre les deux mondes dans le royaume de Walemar, et là, c’est la merde !
+
+Le portail traverse de part en part les deux mondes, libérant les dragons qui déferlent dans le monde 1, celui des humains, qui ne comprennent pas du tout ce qu’il se passe. La magie déboule en force, les elfes, nains et monstres commencent à être vomis du portail et foutent le bordel dans le monde 1. Il y a des espèces intelligentes (nain, elfes, gnomes etc.) qui vont essayer de s’adapter et de faire copain copain dans ce monde qui est beaucoup moins chaotiques que le leur (ils vont notamment créer leur propre royaume plus tard, pour s’installer, mais ça n’est pas dans la fenêtre chronologique du jeu.)
+
+Comme je le disais au début, cet univers a été pensé pour être de la fantasy médiévale. Il faut réfléchir pour qu’il s’adapte à du steampunk. Les gnomes peuvent très bien avoir utilisé leur génie mécanique pour s’être modifié en mi-chair mi-golem, un peu à la Iron Hands de l’univers de Warhammer 30/40k. Le “gaz” de l’altération peut être de la vapeur : très dense, elle se repends petit à petit, ce qui donne, dans le jeu, des cases infranchissables (disons RP parlant que si un humain lambda va dedans, il vieilli de plusieurs années en quelques minutes). Attention, c’est juste une idée et cela ne veut pas dire que la vapeur “normale” dû à de l’eau chauffée, ne peut pas exister. Dans le style steampunk, j’imagine deux vapeurs : la normale, qui ne change rien, et la “mauvaise” vapeur, épaisse, soufrée, étouffante, persistante, qui s’étend presque comme mue d’un désir de recouvrir le monde 1 et de tout altérer sur son passage.
+Certains humains semblent, on ne sait pas trop pourquoi, beaucoup moins affectés (pourquoi pas parler de mutation spontanée ?). Ces rares êtres humains vont, en jeu, permettre d'avoir des éclaireurs, qui pourront partir découvrir les contrées environnentes et traverser les cases infranchissables où la "mauvaise vapeur" est présente. Se sont aussi eux qui vont découvrir les scénarios ressources : vous trouvez une mine d'or, les éclaireurs arrivent à dégager un petit chemin direct vers votre base, et vous avez maintenant 10or / secondes qui arrive.
+
+Maintenant que l’on a vu le background de l’univers, passons à l’histoire du jeu : ce qu’il se passe dans le monde quand les joueurs jouent :
+
+La métropole (la ville de Dual¨Khan, capitale du royaume du même monde, dont les dirigeants ont, oupsy oupsy, ouvert le portail) vont commissionner plusieurs expéditions pour aller à l’Ouest, en direction du portail, pour faire un petit état des lieux. l’ordre de mission des joueurs, en gros, c’est : un portail c’est ouvert en Walemar, on ne comprend pas trop ce qu’il se passe, on a perdu le contact avec nos frontières, c’est la merde, allez faire un tour et tenez nous au courant. Ah, et dépêchez vous, débrouillez vous pour vous développer, sécuriser les terres, et nous prouver que vous bossez bien en nous envoyant régulièrement des ressources (genre, on a perdu une mine d’argent, alors allez la sécuriser et envoyez nous des lingots de temps en temps, sinon on envoie l’armée s’occuper de vous).
+
+Donc voilà le point de départ pour choisir la direction des scénarios et des fonctionnalités :)

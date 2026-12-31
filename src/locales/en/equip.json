@@ -1,0 +1,19 @@
+{
+  "cannotUse": "{{name}} cannot use: {{label, lowercase}}.",
+  "alreadyHas": "{{name}} already has: {{label, lowercase}} (slot “{{slot}}”).",
+  "busy": "{{name}} is busy building.",
+  "atTown": "{{name}} must be on the camp cell to equip.",
+  "done": "{{name}} equips: {{label, lowercase}}, level {{level, num}}.",
+  "doneEffects": "{{name}} equips: {{label, lowercase}}, level {{level, num}} ({{effects}}).",
+  "doneReplace": "{{name}} equips: {{label, lowercase}}, level {{level, num}}, replacing: {{replaced, lowercase}}.",
+  "doneReplaceEffects": "{{name}} equips: {{label, lowercase}}, level {{level, num}}, replacing: {{replaced, lowercase}} ({{effects}}).",
+  "slot": {
+    "sac": "sack",
+    "hache": "axe",
+    "pioche": "pickaxe",
+    "bottes": "boots",
+    "arme": "weapon",
+    "bouclier": "shield",
+    "monture": "mount"
+  }
+}

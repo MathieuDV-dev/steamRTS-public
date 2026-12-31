@@ -1,0 +1,13 @@
+{
+  "resumedNone": "Resumed.",
+  "resumed_one": "Resumed, {{count}} order started.",
+  "resumed_other": "Resumed, {{count}} orders started.",
+  "pending_one": "{{count}} order pending.",
+  "pending_other": "{{count}} orders pending.",
+  "noted": "Noted. {{pending}}",
+  "newOrder": "{{name}}: new order",
+  "undoNotPaused": "Z undoes the last order given during the pause. Press Space first.",
+  "noneToUndo": "No order to undo.",
+  "noneLeft": "No orders left pending.",
+  "undone": "Undone: {{label}} {{left}}"
+}

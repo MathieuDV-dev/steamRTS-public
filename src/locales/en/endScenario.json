@@ -1,0 +1,9 @@
+{
+  "announceNext": "New scenario: {{name}}.",
+  "announceBack": "Back to {{name}}.",
+  "titleNext": "Objective accomplished!",
+  "titleDone": "Scenario finished!",
+  "started_one": "{{name}}. {{count}} unit in {{town}}. {{objective}}",
+  "started_other": "{{name}}. {{count}} units in {{town}}. {{objective}}",
+  "back": "Back to {{name}}. {{objective}}"
+}

@@ -1,0 +1,12 @@
+{
+	"_comment": "Phase 2 de la base : après « Survie - Tuto combat ». Objectifs : de quoi se défendre (une caserne) et de l'or de côté. Quand ils sont atteints, la suite de l'histoire se cherche par expédition (nextBy : expedition dans base.json) : le scénario « rebouteux ». Remplace l'ancien fichier d'essai (bandits-2 / butin-monstres). Textes : src/locales/<langue>/scenarios.json > base > phases > 2.",
+	"objectives": [
+		{ "type": "build", "building": "caserne" },
+		{ "id": "stock-or", "type": "stock", "resource": "gold", "amount": 50 }
+	],
+	"victory": "all",
+	"events": [{ "id": "fumee-2", "event": "fumee-au-loin", "at": 30 }],
+	"rewards": [],
+	"next": "rebouteux",
+	"addResources": [{ "id": "mine-or-2", "kind": "gold", "cell": "A4", "amount": 80 }]
+}

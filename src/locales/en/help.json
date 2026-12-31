@@ -1,0 +1,83 @@
+{
+  "intro": "Keyboard-playable prototype. No unit is selected: Alt + right arrow to choose one. F1: help. F2: action menu. Escape: game menu.",
+  "words": {
+    "front": "front row",
+    "back": "back row",
+    "melee": "melee (can only target the enemy front row)",
+    "ranged": "ranged (targets all enemy rows)",
+    "flying": "flying (targets all enemy rows)"
+  },
+  "noSelection": {
+    "title": "Help: no unit selected",
+    "sections": [
+      {
+        "heading": "Situation",
+        "lines": [
+          "No unit is selected.",
+          "Alt + right or left arrow: select the next or previous unit.",
+          "E: list all your units and what they are doing.",
+          "F2: action menu (select a unit first)."
+        ]
+      }
+    ]
+  },
+  "unit": {
+    "title": "Help: {unit}",
+    "sections": [
+      {
+        "heading": "This unit: {unitLabel}",
+        "lines": [
+          "{unitHelp}",
+          "{unit} is at {cell}{where}.",
+          "{Il} cannot do anything else while building. S stops the construction and refunds its cost, and then {il} can act again.",
+          "{Il} will keep gathering back and forth until S stops it.",
+          "{Il} will stop after the current step if you press S.",
+          "R: gather here, with round trips to the camp.",
+          "R: choose a resource to gather.",
+          "B: build (at the camp, {il} can start right away), or F2 then C.",
+          "To build, {il} must first go to the camp, or to the fertile field for a farm: G then the place.",
+          "G: go to the camp, the mine, the wood…"
+        ]
+      },
+      {
+        "heading": "Characteristics",
+        "lines": [
+          "In combat: {row}, {reach}.",
+          "Carrying capacity: {capacity}. Work speed: x{speed}.",
+          "Equipped: {tools}.",
+          "No tool equipped.",
+          "Possible upgrades: {toolsToBuy}. U: buy them, for every unit of this type."
+        ]
+      },
+      {
+        "heading": "Action menu",
+        "lines": [
+          "F2: opens the menu that only offers the actions possible right now. Up and down arrows to read, Enter to confirm.",
+          "In this menu, a letter starts the action directly: F2 then R, A, C, E or S."
+        ]
+      }
+    ]
+  },
+  "general": {
+    "sections": [
+      {
+        "heading": "General keys",
+        "lines": [
+          "F1: this help. F2: the unit's action menu. Escape: closes the open window, or opens the game menu (save, load).",
+          "Alt + right or left arrow: change unit. Alt + up or down arrow: read the places (camp, resources, fertile field). Backspace: deselect.",
+          "Numeric keypad or arrows: move one cell (8 north, 2 south, 4 west, 6 east; diagonals: 7, 9, 1, 3). 5: describe the cell.",
+          "I: resources, population and jokers. O: objective. L: read the map. E: units. T: time.",
+          "V: the unit's inventory (menu). X: quick reading of what it carries and its equipment. H: list of all keys.",
+          "U: upgrades (a purchase equips every unit of the type). N: recruit a unit at the camp. C: the unit's sheet (health, equipment, story). M: list of buildings and their sheets. F: resource flow table. J: log history. Space: pause."
+        ]
+      },
+      {
+        "heading": "During a battle",
+        "lines": [
+          "Attack or Defend, then choose the target if several are in range.",
+          "J: battle log, line by line, most recent first. E: enemy list. A: list of your troops. Escape: back to the battle."
+        ]
+      }
+    ]
+  }
+}

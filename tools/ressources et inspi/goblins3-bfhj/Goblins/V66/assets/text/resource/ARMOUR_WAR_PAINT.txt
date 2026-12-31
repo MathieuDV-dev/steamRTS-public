@@ -1,0 +1,3 @@
+NAME: "War paint",
+NAMES: "War paints",
+DESC: "A oily, slick substance usually painted in the symbols and runes of the chaos lord upon the bodies oof warriors. Supposedly gives otherworldly protection to those it's painted on, though it does at least give the wearer a speed boost, though this may merely be due to the notion the wearers wear little else besides the paint...",

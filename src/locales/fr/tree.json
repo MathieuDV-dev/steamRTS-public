@@ -1,0 +1,10 @@
+{
+  "unknown": "Compétence inconnue.",
+  "maxed": "{{label}} est déjà au maximum.",
+  "requires": "Il faut d'abord {{label}}, niveau {{level}}.",
+  "notEnough": "Pas assez de points de compétence : {{have}}, il en faut {{need}}.",
+  "noneLeft": "Plus aucun point de compétence.",
+  "left_one": "{{count}} point de compétence restant.",
+  "left_other": "{{count}} points de compétence restants.",
+  "learns": "{{name}} apprend {{label}}, niveau {{rank}} sur {{max}}. {{left}}"
+}

@@ -1,0 +1,7 @@
+VERSION: "0.3",
+GAME_VERSION_MAJOR: 66,
+GAME_VERSION_MINOR: 0,
+NAME: "Goblins",
+DESC: "Goblins adds a new race of goblins",
+AUTHOR: "Bobrocks",
+INFO: "Goblins adds a new race of warlike goblins to the game",

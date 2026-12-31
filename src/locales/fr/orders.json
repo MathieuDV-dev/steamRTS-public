@@ -1,0 +1,31 @@
+{
+  "lockedBuilder": "{{name}} est occupé à construire. Appuyez sur S pour arrêter la construction (le coût est remboursé).",
+  "deselect": {
+    "none": "Aucune unité n'est sélectionnée.",
+    "done": "Unité désélectionnée."
+  },
+  "alreadyMoving": "{{name}} est déjà en route.",
+  "diagonalBlocked": "{{cell}} est inaccessible directement : le passage en diagonale est bloqué.",
+  "move": {
+    "start": "{{name}} part vers {{cell}}.",
+    "startUnknown": "{{name}} part vers {{cell}}, case inconnue."
+  },
+  "alreadyThere": "{{name}} est déjà là.",
+  "goTo": {
+    "start": "{{name}} part vers {{place, lowercase}}, environ {{duration}}.",
+    "startUnknown": "{{name}} part vers {{place, lowercase}}, environ {{duration}}, en traversant {{crossing}}."
+  },
+  "harvest": {
+    "cannot": "{{name}} ne sait pas récolter.",
+    "depleted": "{{name}} est épuisée.",
+    "full": "Stock plein : {{label}} {{amount}} sur {{max}}. Construisez un entrepôt ou dépensez-en avant de récolter.",
+    "start": "{{name}} récolte : {{resource, lowercase}}, avec des allers-retours au campement.",
+    "stopped": "{{name}} s'arrête. {{problem}}",
+    "gathered": "{{name}} a récolté {{amount}} {{label}} et retourne au campement."
+  },
+  "stop": {
+    "nothing": "{{name}} n'a rien en cours.",
+    "build": "{{name}} arrête la construction. Le coût est remboursé.",
+    "done": "{{name}} s'arrête."
+  }
+}

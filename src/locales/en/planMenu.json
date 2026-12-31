@@ -1,0 +1,9 @@
+{
+  "title": "Pending orders",
+  "none": "No pending orders.",
+  "noneHint": "No pending orders. Space pauses the game: you can then give orders, and they will start on resume.",
+  "text_one": "{{count}} pending order, from oldest to most recent.",
+  "text_other": "{{count}} pending orders, from oldest to most recent.",
+  "item": "Order {{n}}: {{label}}",
+  "undo": "Undo the last order"
+}

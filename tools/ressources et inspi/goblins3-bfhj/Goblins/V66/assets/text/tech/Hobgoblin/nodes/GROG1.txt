@@ -1,0 +1,2 @@
+NAME: "Grog",
+DESC: "Using a few old tricks they 'Borrowed' from the dwarves, Goblins can make slight adjustments to their brew making. Increases productivity of breweries.",

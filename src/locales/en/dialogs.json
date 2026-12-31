@@ -1,0 +1,26 @@
+{
+  "close": "Close",
+  "nothing": "Nothing to show.",
+  "flows": {
+    "title": "Resource flows",
+    "none": "No active flows.",
+    "row": "{{direction}}: {{source}}, {{quantity}}, in {{next}}.",
+    "seeTable": "Detailed table below.",
+    "colDirection": "Direction",
+    "colSource": "Source",
+    "colQuantity": "Quantity",
+    "colFrequency": "Frequency",
+    "colNext": "Next arrival"
+  },
+  "journal": {
+    "title": "Log",
+    "empty": "The log is empty.",
+    "text_one": "{{count}} message, most recent first. Latest: {{last}}",
+    "text_other": "{{count}} messages, most recent first. Latest: {{last}}",
+    "label": "Message history"
+  },
+  "text": {
+    "submit": "Confirm",
+    "cancel": "Cancel"
+  }
+}

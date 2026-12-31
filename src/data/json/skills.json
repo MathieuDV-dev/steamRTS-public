@@ -1,0 +1,20 @@
+{
+	"_comment": "COMPÉTENCES DE COMBAT : les actions du menu « Compétences » pendant un combat (une entrée = un id). Les héros les reçoivent via data/json/heroes/<id>.json > hero.skills (ou data/json/progression.json > heroSkills pour TOUS les héros). cost.stamina = endurance dépensée (absent = gratuit). effect.type : « damage » (target : single = une cible, row = une ligne entière à choisir, all = tous les ennemis atteignables ; power = multiplicateur des dégâts du lanceur, 1 par défaut) ou « restore » (rend une fraction de l'endurance maximale). Un nouveau type d'effet : types.ts (SkillEffect), data/heroData.ts, combat.ts. Les TEXTES lus par le joueur (noms, descriptions…) ne sont pas ici : ils sont dans src/locales/<langue>/skills.json.",
+	"tromblon": {
+		"cost": {
+			"stamina": 15
+		},
+		"effect": {
+			"type": "damage",
+			"target": "row",
+			"power": 1
+		}
+	},
+	"se-reposer": {
+		"effect": {
+			"type": "restore",
+			"stat": "stamina",
+			"fraction": 0.5
+		}
+	}
+}

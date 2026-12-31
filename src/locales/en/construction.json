@@ -1,0 +1,12 @@
+{
+  "siteTown": "{{name}} must be on the camp cell to build.",
+  "site": "{{name}} must be on: {{sites}} to build: {{building, lowercase}}.",
+  "busy": "{{name}} is already busy building.",
+  "noSlot": "No more slots for: {{label, lowercase}} ({{used}} of {{limit}}).",
+  "start": "{{name}} builds: {{label, lowercase}}, {{used}} of {{limit}}. Duration: {{duration}}.",
+  "done": "{{label}} finished: {{n}} of {{max}}.",
+  "food": "+{{perFarm}} {{food}}, maximum population {{cap}}.",
+  "cannot": "{{name}} cannot build.",
+  "locked": "{{label}}: requires a camp of level {{level}}.",
+  "lockedStory": "{{label}}: not available yet."
+}

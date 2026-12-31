@@ -1,0 +1,20 @@
+{
+  "noUnitTitle": "Inventory",
+  "title": "Inventory of {{name}}",
+  "noItems": "No equipped item.",
+  "items_one": "{{count}} item: up and down arrows to browse, Escape to close.",
+  "items_other": "{{count}} items: up and down arrows to browse, Escape to close.",
+  "hint": "Bonus details at the end of the list.",
+  "noBonus": "No bonus: base value.",
+  "detail": {
+    "speed": "Movement speed details",
+    "speedTitle": "Movement speed",
+    "speedText": "{{name}}: speed x{{value, num}}. Where it comes from:",
+    "terrain": "Terrain, {{line}}",
+    "work": "Work and carrying details",
+    "workTitle": "Work and carrying",
+    "workText": "{{name}}: where the work bonuses come from.",
+    "workLine": "Work, {{line}}",
+    "carryLine": "Carrying, {{line}}"
+  }
+}

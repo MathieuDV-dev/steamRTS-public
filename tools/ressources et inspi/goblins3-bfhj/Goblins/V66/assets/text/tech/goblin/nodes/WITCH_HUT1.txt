@@ -1,0 +1,2 @@
+NAME: "Witch huts",
+DESC: "Shamans reside at the outskirts of a goblin settlement, crafting dubious potions and masks for the warriors of the settlement, and the special tools they need being rather sophisticated for such creatures to make themselves.",

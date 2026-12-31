@@ -1,0 +1,6 @@
+{
+  "pronoun_male": "il",
+  "pronoun_female": "elle",
+  "pronoun_neutral": "iel",
+  "unitName": "{{label}} {{n}}"
+}

@@ -1,0 +1,8 @@
+{
+  "income": "{{amount}} {{label}} every {{every}}",
+  "joker": "{{n}} {{label, lowercase}}",
+  "xp": "{{amount}} experience for the heroes",
+  "units_one": "{{count}} {{label}} joins the camp",
+  "units_other": "{{count}} {{label}} join the camp",
+  "line": "Reward: {{list}}."
+}

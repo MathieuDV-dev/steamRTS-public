@@ -1,0 +1,10 @@
+{
+  "_comment": "Textes du menu des ordres en attente (touche P). Code : src/engine/planMenu.ts. Les phrases dites au moment de noter ou d'annuler un ordre sont dans planning.json.",
+  "title": "Ordres en attente",
+  "none": "Aucun ordre en attente.",
+  "noneHint": "Aucun ordre en attente. Espace met le jeu en pause : vous pouvez alors donner des ordres, ils partiront à la reprise.",
+  "text_one": "{{count}} ordre en attente, du plus ancien au plus récent.",
+  "text_other": "{{count}} ordres en attente, du plus ancien au plus récent.",
+  "item": "Ordre {{n}} : {{label}}",
+  "undo": "Annuler le dernier ordre"
+}

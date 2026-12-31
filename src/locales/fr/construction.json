@@ -1,0 +1,12 @@
+{
+  "siteTown": "{{name}} doit être sur la case du campement pour construire.",
+  "site": "{{name}} doit être sur : {{sites}} pour construire : {{building, lowercase}}.",
+  "busy": "{{name}} est déjà occupé à construire.",
+  "noSlot": "Plus d'emplacement pour : {{label, lowercase}} ({{used}} sur {{limit}}).",
+  "start": "{{name}} construit : {{label, lowercase}}, {{used}} sur {{limit}}. Durée : {{duration}}.",
+  "done": "{{label}} terminée : {{n}} sur {{max}}.",
+  "food": "+{{perFarm}} {{food}}, population maximale {{cap}}.",
+  "cannot": "{{name}} ne sait pas construire.",
+  "locked": "{{label}} : réservé à un campement de niveau {{level}}.",
+  "lockedStory": "{{label}} : pas encore disponible."
+}

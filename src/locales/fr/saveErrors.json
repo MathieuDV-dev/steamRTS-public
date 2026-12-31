@@ -1,0 +1,7 @@
+{
+  "_comment": "Pourquoi une sauvegarde ne se charge pas (lu après « Chargement impossible : »). Code : src/save/serialize.ts.",
+  "unreadable": "Sauvegarde illisible.",
+  "version": "Version de sauvegarde incompatible ({{found}}, attendu {{expected}}).",
+  "missingScenario": "Le scénario \"{{id}}\" de la sauvegarde n'existe plus.",
+  "noCurrentMap": "Sauvegarde sans carte en cours."
+}

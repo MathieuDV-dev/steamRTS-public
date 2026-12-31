@@ -1,0 +1,6 @@
+{
+  "_comment": "Textes de l'écran principal (App.tsx) : ligne d'aide du bas et messages des menus.",
+  "noOptions": "Aucune option disponible.",
+  "backToDialog": "Échap pour revenir au dialogue.",
+  "helpLine": "F1 aide · F2 actions de l'unité · Échap menu du jeu · J journal · F flux de ressources"
+}

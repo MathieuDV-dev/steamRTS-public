@@ -1,0 +1,5 @@
+TREE: {
+	0: [_____,BATTLE_TATICS1,_____,GROG1,SCHOLARY1,SLAVERY1,],
+	1: [_____,BATTLE_TATICS2,_____,GROG2,SCHOLARY2,SLAVERY2,],
+	2: [_____,BATTLE_TATICS3,_____,_____,_____,_____,],
+},

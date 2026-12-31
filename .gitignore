@@ -1,0 +1,6 @@
+node_modules
+logs
+cmp
+cmp-rand.ts
+vitest.cmp.config.ts
+vitest.golden.config.ts

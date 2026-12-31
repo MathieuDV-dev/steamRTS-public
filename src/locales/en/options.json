@@ -1,0 +1,21 @@
+{
+  "entry": "Options…",
+  "title": "Options",
+  "text": "Tab: move between options. Up and down arrows: move through the title, explanation, and options. Left and right arrows: change an option. Escape: return to the menu.",
+  "channels": {
+    "movement": "Steps",
+    "work": "Work",
+    "effects": "Effects",
+    "cues": "Signals",
+    "ambience": "Ambience",
+    "music": "Music"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "volume": {
+    "label": "{{channel}} volume",
+    "off": "off",
+    "level": "{{level}} of {{max}}"
+  }
+}

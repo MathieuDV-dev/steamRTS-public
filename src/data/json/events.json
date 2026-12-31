@@ -1,0 +1,133 @@
+{
+  "_comment": "Définitions d'évènements, réutilisables par plusieurs scénarios (qui disent seulement QUAND ils arrivent). type attack : {count} est remplacé dans le texte. joker : joker qui évite l'attaque. flee.loseUnit : unité perdue si on fuit. Les TEXTES lus par le joueur (noms, descriptions…) ne sont pas ici : ils sont dans src/locales/<langue>/events.json.",
+  "attaque-loups": {
+    "type": "attack",
+    "enemy": "loup",
+    "count": 2,
+    "joker": "viande",
+    "flee": {
+      "loseUnit": "ouvrier"
+    }
+  },
+  "first-vapeur-epaisse": {
+    "type": "dialog"
+  },
+  "monstres-au-loin": {
+    "type": "dialog",
+    "options": [
+      {
+        "next": "combat-monstres"
+      },
+      {}
+    ]
+  },
+  "combat-monstres": {
+    "type": "attack",
+    "enemy": "loup",
+    "count": 1,
+    "direct": true,
+    "then": {
+      "victory": "butin-monstres"
+    }
+  },
+  "butin-monstres": {
+    "type": "dialog",
+    "options": [
+      {
+        "next": "first-vapeur-epaisse",
+        "effects": [
+          {
+            "type": "income",
+            "resource": "gold",
+            "amount": 5,
+            "everySeconds": 60
+          }
+        ]
+      },
+      {}
+    ]
+  },
+  "tuto-expedition": {
+    "type": "dialog",
+    "log": true,
+    "options": [
+      {},
+      {
+        "effects": [
+          {
+            "type": "skipEvents",
+            "prefix": "tuto-"
+          }
+        ]
+      }
+    ]
+  },
+  "tuto-pierre": {
+    "type": "hint"
+  },
+  "tuto-depot": {
+    "type": "hint"
+  },
+  "tuto-ours": {
+    "type": "dialog",
+    "log": true,
+    "options": [
+      {
+        "next": "tuto-combat-ours"
+      },
+      {
+        "effects": [
+          {
+            "type": "skipEvents",
+            "prefix": "tuto-"
+          }
+        ]
+      }
+    ]
+  },
+  "tuto-combat-ours": {
+    "type": "attack",
+    "enemy": "ours-malade",
+    "count": 1,
+    "direct": true
+  },
+  "fumee-au-loin": {
+    "type": "hint"
+  },
+  "rebouteux-intro": {
+    "type": "dialog",
+    "log": true
+  },
+  "rebouteux-bandits": {
+    "type": "attack",
+    "enemy": "bandit",
+    "count": 3,
+    "joker": "contrebandier",
+    "then": {
+      "victory": "rebouteux-traces",
+      "joker": "rebouteux-traces"
+    }
+  },
+  "rebouteux-traces": {
+    "type": "dialog",
+    "log": true,
+    "options": [
+      {
+        "effects": [
+          {
+            "type": "setChoice",
+            "choice": "rebouteux-bandits",
+            "option": "vaincus"
+          }
+        ]
+      }
+    ]
+  },
+  "rebouteux-trouve": {
+    "type": "dialog",
+    "log": true,
+    "options": [
+      {}
+    ]
+  }
+}

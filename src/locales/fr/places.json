@@ -1,0 +1,4 @@
+{
+  "_comment": "Noms des lieux d'« Aller vers » qui ne viennent pas des données. Code : src/engine/state.ts > listPlaces.",
+  "town": "Campement"
+}

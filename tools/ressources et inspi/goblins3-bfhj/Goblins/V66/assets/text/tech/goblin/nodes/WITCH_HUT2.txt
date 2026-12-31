@@ -1,0 +1,2 @@
+NAME: "Witch hut II",
+DESC: "The shamans seem quite happy about this, managing to turn a sheet of metal into a rather beautiful mask of war, giving more protection to the face than normal wood masks.",

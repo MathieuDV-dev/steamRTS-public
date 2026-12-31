@@ -1,0 +1,32 @@
+{
+	"size": 3,
+	"town": "B2",
+	"baseSupply": 6,
+	"fertility": {
+		"food": "hay",
+		"perFarm": 1
+	},
+	"resources": [],
+	"units": {
+		"ouvrier": 3,
+		"fantassin": 2,
+		"fusillier": 1
+	},
+	"objectives": [
+		{
+			"type": "survive",
+			"duration": 10
+		}
+	],
+	"events": [],
+	"rewards": [
+		{
+			"type": "income",
+			"resource": "gold",
+			"amount": 10,
+			"everySeconds": 60
+		}
+	],
+	"next": null,
+	"returnTo": "base"
+}

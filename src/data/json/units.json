@@ -1,0 +1,111 @@
+{
+  "_comment": "Un type d'unité par entrée. food = nourriture consommée. workSpeed / capacity = vitesse de travail et capacité de portage de base (les objets les modifient, voir tools.json). attack = dégâts de BASE : les armes de startTools s'y ajoutent (fantassin 5 + épée 4 = 9, fusillier 2 + fusil 5 = 7). startTools : objets que l'unité possède dès sa création (ids de tools.json). combat : row front|back, reach melee|ranged|flying (ranged et flying peuvent viser toutes les lignes ; melee seulement la première). sounds (fichiers de public/sounds, sans extension) : select (une fois), walk / gather / build (en boucle), attack (en combat). cost : prix de recrutement (pour les unités qu'un bâtiment permet de recruter). seconds : durée du recrutement en secondes (absent ou 0 : l'unité arrive tout de suite). lore : texte d'ambiance (roleplay) lu avec la touche H dans la fiche de l'unité, les paragraphes sont séparés par un retour à la ligne. modifiers : modificateurs propres au type d'unité, { stat, op, value } (voir engine/systems/stats.ts), ex. { \"stat\": \"moveSpeed\", \"op\": \"mul\", \"value\": 1.5 } = 1,5 fois plus vite ; terrainPenalty à 0 = ignore les ralentissements du terrain. canCross : obstacles que l'unité franchit malgré tout (id d'un terrain de terrains.json ou d'une vapeur de veils.json), ex. [\"vapeur-epaisse\"]. Dans modifiers, \"resources\": [\"wood\"] limite un modificateur de travail à certaines ressources. Les TEXTES lus par le joueur (noms, descriptions…) ne sont pas ici : ils sont dans src/locales/<langue>/units.json.",
+  "ouvrier": {
+    "hp": 20,
+    "attack": 3,
+    "food": 0,
+    "canHarvest": true,
+    "canBuild": true,
+    "workSpeed": 1,
+    "capacity": 1,
+    "cost": {
+      "gold": 5
+    },
+    "seconds": 8,
+    "startTools": [
+      "hache",
+      "pioche"
+    ],
+    "combat": {
+      "row": "front",
+      "reach": "melee"
+    },
+    "sounds": {
+      "walk": "pieton_terre_desactivé"
+    }
+  },
+  "fantassin": {
+    "hp": 40,
+    "attack": 5,
+    "food": 0,
+    "canHarvest": false,
+    "canBuild": false,
+    "workSpeed": 1,
+    "capacity": 1,
+    "cost": {
+      "gold": 15,
+      "wood": 5
+    },
+    "seconds": 12,
+    "startTools": [
+      "epee",
+      "armure-cuir",
+      "bouclier"
+    ],
+    "groupable": true,
+    "combat": {
+      "row": "front",
+      "reach": "melee"
+    },
+    "sounds": {}
+  },
+  "fusillier": {
+    "hp": 25,
+    "attack": 2,
+    "food": 1,
+    "canHarvest": false,
+    "canBuild": false,
+    "workSpeed": 1,
+    "capacity": 1,
+    "cost": {
+      "gold": 20,
+      "wood": 5
+    },
+    "seconds": 12,
+    "startTools": [
+      "fusil"
+    ],
+    "groupable": true,
+    "combat": {
+      "row": "back",
+      "reach": "ranged"
+    },
+    "sounds": {}
+  },
+  "percebrume": {
+    "hp": 1,
+    "attack": 1,
+    "food": 1,
+    "canHarvest": false,
+    "canBuild": false,
+    "workSpeed": 1,
+    "capacity": 1,
+    "cost": {
+      "gold": 20,
+      "wood": 5
+    },
+    "startTools": [
+      "moto-vapeur"
+    ],
+    "modifiers": [
+      {
+        "stat": "moveSpeed",
+        "op": "mul",
+        "value": 1.5
+      },
+      {
+        "stat": "terrainPenalty",
+        "op": "mul",
+        "value": 0
+      }
+    ],
+    "canCross": [
+      "vapeur-epaisse"
+    ],
+    "combat": {
+      "row": "back",
+      "reach": "ranged"
+    },
+    "sounds": {}
+  }
+}

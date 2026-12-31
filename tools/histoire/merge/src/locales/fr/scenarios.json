@@ -1,0 +1,35 @@
+{
+	"tuto-combat": {
+		"name": "Survie : tuto de combat",
+		"resources": {
+			"pierre-tuto": {
+				"name": "Gisement de pierre"
+			}
+		},
+		"objectives": {
+			"ours": {
+				"text": "rencontrer l'ours en B1"
+			}
+		}
+	},
+	"rebouteux": {
+		"name": "Le rebouteux",
+		"objectives": {
+			"rebouteux": {
+				"text": "retrouver le rebouteux"
+			}
+		}
+	},
+	"base": {
+		"phases": {
+			"2": {
+				"name": "Après le tuto",
+				"intro": "Les recrues ont appris à se battre. Des rumeurs parlent de civils qui fuient des bandits, plus au sud : la base doit se renforcer avant de partir à leur rencontre."
+			},
+			"3": {
+				"name": "Le dispensaire",
+				"intro": "Le rebouteux s'est installé au campement. Avec un dispensaire, il pourra soigner les unités. Construisez-le."
+			}
+		}
+	}
+}

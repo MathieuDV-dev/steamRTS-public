@@ -1,0 +1,9 @@
+{
+  "deposit": "{{name}} drops off {{amount}} {{label}}. Total: {{total}}.",
+  "depositMax": "{{name}} drops off {{amount}} {{label}}. Total: {{total}} of {{max}}.",
+  "dropped": "{{name}} drops off {{amount}} {{label}}.",
+  "full": "Storage full: {{label}} {{total}}.",
+  "fullMax": "Storage full: {{label}} {{total}} of {{max}}.",
+  "kept": "{{name}} keeps {{amount}} {{label}}.",
+  "stops": "{{name}} stops. Build a warehouse or spend some."
+}

@@ -1,0 +1,9 @@
+{
+  "unknown": "Cette amélioration n'existe pas.",
+  "owned": "Déjà acquis : {{label, lowercase}}.",
+  "bought": "Amélioration achetée : {{label, lowercase}}, niveau {{level, num}}.",
+  "boughtEffects": "Amélioration achetée : {{label, lowercase}}, niveau {{level, num}} ({{effects}}).",
+  "equipped_one": "{{count}} unité équipée, et les prochaines recrues le seront aussi.",
+  "equipped_other": "{{count}} unités équipées, et les prochaines recrues le seront aussi.",
+  "equippedNone": "Aucune unité à équiper pour le moment : les prochaines recrues le seront."
+}

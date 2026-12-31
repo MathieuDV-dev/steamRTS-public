@@ -1,0 +1,107 @@
+{
+  "_comment": "HÉROS : Garreth. Le nom du fichier est l'id du héros. Le fichier est une définition d'UNITÉ (mêmes champs que units.json) plus : « hero » (endurance, compétences de combat, gain par niveau, arbre de compétences) et « items » (équipement propre à ce héros, ajouté à tools.json). « gender » : le genre se choisit ici pour un héros (neutral = iel) ; une unité ordinaire est tirée au sort (voir engine/gender.ts). « groupable » : le héros entre dans un groupe militaire. Pour ajouter un héros : copier ce fichier, changer l'id (le nom du fichier) et le contenu. Voir LISEZ-MOI.md. Les TEXTES lus par le joueur (noms, descriptions…) ne sont pas ici : ils sont dans src/locales/<langue>/units.json.",
+  "hp": 30,
+  "attack": 3,
+  "food": 0,
+  "canHarvest": false,
+  "canBuild": false,
+  "workSpeed": 1,
+  "capacity": 1,
+  "combat": {
+    "row": "back",
+    "reach": "ranged"
+  },
+  "startTools": [
+    "fusil-long-canon"
+  ],
+  "groupable": true,
+  "gender": "neutral",
+  "hero": {
+    "stamina": 100,
+    "skills": [
+      "tromblon"
+    ],
+    "levelUp": {
+      "hp": 1,
+      "attack": 1
+    },
+    "tree": {
+      "distance": {
+        "nodes": {
+          "lunette-precision": {
+            "maxLevel": 3,
+            "effects": [
+              {
+                "target": "self",
+                "stat": "damage",
+                "op": "add",
+                "value": 0.03
+              }
+            ]
+          }
+        }
+      },
+      "campement": {
+        "nodes": {
+          "supervision-travaux": {
+            "maxLevel": 1,
+            "effects": [
+              {
+                "target": "supervised",
+                "stat": "workSpeed",
+                "op": "mul",
+                "value": 1.2
+              }
+            ]
+          }
+        }
+      },
+      "deplacement": {
+        "nodes": {
+          "allure-soutenue": {
+            "maxLevel": 3,
+            "effects": [
+              {
+                "target": "group",
+                "stat": "moveSpeed",
+                "op": "mul",
+                "value": 1.1
+              }
+            ]
+          },
+          "pied-sur": {
+            "maxLevel": 1,
+            "requires": [
+              {
+                "node": "allure-soutenue",
+                "level": 3
+              }
+            ],
+            "effects": [
+              {
+                "target": "group",
+                "stat": "terrainPenalty",
+                "op": "mul",
+                "value": 0
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "items": {
+    "fusil-long-canon": {
+      "kind": "arme",
+      "level": 1,
+      "slot": "arme",
+      "cost": {},
+      "attack": 7,
+      "units": [
+        "garreth"
+      ],
+      "bound": true,
+      "buyable": false
+    }
+  }
+}

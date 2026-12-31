@@ -1,0 +1,29 @@
+{
+  "resource": {
+    "gold": {
+      "label": "gold"
+    },
+    "wood": {
+      "label": "wood"
+    },
+    "stone": {
+      "label": "stone"
+    },
+    "iron": {
+      "label": "iron"
+    },
+    "coal": {
+      "label": "coal"
+    }
+  },
+  "food": {
+    "potato": {
+      "label": "potato",
+      "plural": "potatoes"
+    },
+    "hay": {
+      "label": "hay",
+      "plural": "hay"
+    }
+  }
+}

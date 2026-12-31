@@ -1,0 +1,187 @@
+Prompt : 
+
+
+J'aimerai faire un jeu pour ma compagne, non-voyante.
+Il faut donc que ça soit parfaitement accessible, tout au clavier, compatible NVDA.
+Je vais partir sur une version web, en PWA. Donne moi ton avis là dessus.
+
+Pour m'aider à me représenter le jeu, il faut une interface visuelle très simple. Par exemple un M pour l'emplacement d'une mine, un B pour le bois ...
+
+Je m'inspire de plusieurs jeux : Final fantasy pour les combats. Conquest of the new world. Warcraft 1. SoundRTS
+
+Elle aime les trains.
+Univers Steampunk.
+
+Il doit y avoir 3 types de cartes : une base principale, une métropole non jouable avec laquelle on peut faire du commerce, et des autres "cartes" faisant office de scénario.
+Le premier scénario a lieu dans la base principale.
+Il doit y avoir une liste d'objectif à accomplir pour la base principal (premier scénario) et les autres cartes jouables (les scénarios suivant).
+La métropole ne sert que pour faire du commerce.
+La métropole ne peut vendre que les trois ressources de base : or, bois, fer.
+La métrope peut acheter toutes les ressources en échange d'or : or, bois, fer, rouage, poudre
+Il faut créer un système de commerce : on envoie telle ressources en échange de telle ressource. Le trajet dure X temps, en fonction de l'éloignement.
+
+Techniquement, j'imagine la gestion des cartes de la manière suivante : 
+Une <section> par carte, divisée en <div> représentant des "grandes cases", style A1, A2 etc à l'intérieur de la section. Donne moi ton avis là dessus.
+Une case est un lieu, pas une case comme dans un jeu vidéo classique. Par exemple, A1 = rivière, A2 = pont, A3 = montagne ...
+Plusieurs unités peuvent se trouver sur la même case. 
+
+Une carte doit être réfléchie intelligement, je pensais à un mélange case/graphe. En naviguant avec les touches du pavé numérique, on passe d'un point d'intéret à un autre (d'une case à l'autre ?)
+Donne moi ton avis là dessus, j'ai du mal à me représenter quelque chose sans le coté "vidéo". Du mal à imaginer sans le sens de la vue.
+
+Les cartes métropole et scénario doivent avoir une variable "distance" qui correspond à leur distance avec la base principale. Cette distance défini la durée de déplacement. 
+Ce temps de déplacement peut être modifié par des infrastructures (terre, routes, rail)
+Le temps de déplacement est également modifié par la vitesse de l'unité.
+Seul les trains peuvent aller sur les rails.
+Pour qu'un train se déplace entre deux points, il faut une gare dans les deux points.
+Les routes peuvent être construites d'un point A à un point B.
+
+Le jeu ne doit pas être punitif, mais présenter un certain challenge.
+
+Il y a plusieurs ressources, qui doivent être consultable à tout moment.
+
+Les unités se déplacent en temps réel.
+Elles peuvent bouger "case par case" ou avec une action "aller vers ..."
+
+Une touche peut mettre librement le jeu en pause.
+
+L'apparition d'un évènement met le jeu en pause tant que l'évènement n'est pas résolu (choix, bataille ...)
+Un (ou deux ? Donne moi ton avis) système d'évènements scriptés et aléatoires doit être prévu.
+
+Une touche permet de sauvegarder la partie pour ne pas recommencer à chaque fois.
+
+Les combats sont en tour par tour, avec des groupes (unités possédées) et des ennemis. Je pars sur des groupes de 3 pour le joueur, illimité pour l'ennemis.
+Les combats se font en 3v3 uniquement, les troupes ennemis au delà de 3 étant en reserve
+Les ennemis peuvent recevoir des renforts si le groupe est suppérieur à 3 unités.
+Chaque type d'unité possède ses actions : attaque, soin, tir ... que l'on peut choisir avec les touches directionnelles, en mode menu, sous menus.
+
+Les constructions se font sur la case de la carte où se situe la mairie.
+Il y a un nombre limité de bâtiments pouvant être construits par carte. Cela doit être un paramètre de chaque scénario.
+Il n'y a pas de notion d'emplacement pour les bâtiments : les bâtiments sont une liste liée à la mairie du scénario.
+La vitesse de déplacement dépend du terrain : terre, route
+
+J'aimerai ton retour sur tout ça. J'attends tes questions si tu en as. 
+Attend pour mettre les informations en mémoire, je te préciserai quand le faire.
+Je créerai une autre conversation ensuite pour qu'on se mette au dev :).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ok, je vais copier coller des morceaux de ta réponse en les mettant entre guillemet pour t'y répondre
+
+"Je préfère les noms (« Pont de fer ») aux coordonnées A1/A2 pour la joueuse. Garde les identifiants pour toi."
+Je comprend, sauf que ma compagne aime bien découvrir la carte. Donc aller sur une case, voir qu'elle est vide, avoir l'info qu'à gauche il y a une montagne, à droite l'océan ... donc s'il y a 2 cases océans et qu'il faut qu'elle retienne que l'un c'est océan sud, l'autre océan nord, ça va être hyper relou en fonction de la taille de la carte. Si tu as une idée lumineuse, je suis preneur
+
+tes questions : 
+"1. Commerce"
+On peut voir ça comme du troc : Si le joueur veut du bois de la métropole, il peut le payer avec une autre ressource, en fonction de sa valeur.
+
+"2.Production"
+Oui, comme warcraft : certains bâtiments, comme les fermes, donnent des ressources fixes. Les autres ressources sont à aller chercher (d'où la construction de route par exemple)
+
+"3. Cartes simultanées"
+On peut mettre les autres en pause ... mais il faut tout de même que la récupération des ressources arrivent et puissent transiter entre la base et le scénario en cours.
+Ca me fait penser : une fois qu'un scénario est validé, il se met à débloquer, passivement, un bonus : ça peut être un apport en or, en bois, en rouage ... (sans oublier le temps d'acheminement, d'où les trains d'ailleurs). Donc il peut, en quelque sorte, se mettre définitivement en pause (les unités sont rappatriées à la base lorsque tous les objectifs sont accomplis)
+Ah et j'y pense : il faut tout de même que des évènements puissent se déclencher sur les cartes, en tout temps : ce n'est pas pcq on est dans sa base que la carte qui nous rapporte de l'or ne peut pas se faire attaquer ;)
+
+"4. Persistance entre scénarios"
+J'y réfléchi ... Le plus simple à mon avis c'est que chaque scénario démarre avec sa mairie, ses ressources et ses unités civiles. (les militaires seront ceux envoyé pour la mission ? ou même pas, je ne sais pas, donne moi ton avis.)
+Il n'y a pas une totale indépendance non plus, car on peut envoyer des ressources d'une carte scénario à la base principale, et inversement.
+Pour simplifier tout le monde, je pense qu'une fois que le scénario est terminé, on peut considérer que la carte est "vidée" et qu'elle rapporte telle ou telle ressource tous les x temps, x dépendant de la distance et de la méthode d'acheminement. (ou tel ou tel bonus)
+
+"5. Échec : qu’est-ce qui représente un « challenge » sans punir ? Perdre un combat, voir un convoi attaqué, manquer un objectif chronométré ?"
+Oui c'est tout à fait ça : perdre un combat = déroute, pas morts des unités. Pourquoi pas des timers. Et les évènements aléatoires sont aussi là pour forcer à mettre en place des défenses, sinon ferme brulée etc par exemple.
+
+"6.Matériel :"
+Pour jouer, ordi avec clavier et NVDA sur FireFox. Elle ne joue pas sur téléphone, mais je ne suis pas fermé à l'idée de poursuivre le dev dans cette direction. Ce n'est pas prioritaire.
+
+
+
+
+
+
+
+
+
+
+L'app a été build
+
+Retour N01 :
+
+J'ai déjà fait du dev en TS avec Angular et ionic. Je fais plusieurs réflexion technique dans mes retours ci dessous. Donc si je suis à coté de la plaque car ce n'est pas la bonne logique avec cette stack, explique moi pourquoi tu a fais ces choix.
+
+J'ai "renommé" le projet, nom de code "SteamRTS" en hommage à soundRTS et en référence à l'univers steampunk.
+
+La touche pour ouvrir le Menu d'action de l'unité doit être "F2" et pas CTRL car c'est utilisé par NVDA. 
+La touche pour l'aide doit être "F1" et pas H.
+La touche d'aide (donc "F1") doit ouvrir un modal explicatif qui dépend de "où" on est : si rien n'est sélectionné, si on dirige un ouvrier, un fantassin etc etc.
+La touche "F2" ne peut proposer que les actions possible pour cette unité.
+
+Tu es sur qu'il faille mettre toute la logique du jeu dans game.ts ? Ca risque d'être hyper lourd à coder par la suite, au fil des ajouts de fonctionnalité du jeu. Essaie de découper ça intelligement si c'est possible, sinon explique moi pourquoi ce n'est pas une bonne idée.
+
+Ajoute des commentaires à ton code, je veux pouvoir le comprendre et le modifier moi même par la suite.
+
+Je ne comprend pas trop le fonctionnement de "passiveIncome". Où définis tu que la victoire du scénario "survie" déclenche le passiveIncome ?
+Et il ne vaut mieux pas gérer ça autrement, si l'on considère qu'il y aura beaucoup de scénario, avec chacun leur particularité, leur incomes potentiels, bonus débloqué etc etc ? 
+
+Peut être qu'il vaut mieux faire un .json avec les caractéristiques de chaque scénario pour faciliter la création de nouveaux ? Si oui, fais le. Si non, explique pourquoi ce n'est pas une bonne idée.
+
+Idem pour le reste, les évènements, les unités ... ?
+
+Je n'ai pas l'impression que le son se déclenche lorsque l'ouvrier se dirige vers un lieu (pourtant, j'ai ajouté un fichier son)
+D'ailleurs, il faut prévoir plusieurs sons possibles pour une même unité, en fonction de si elle marche, si elle attaque ...
+
+Ah, et pour le coté non-punitif tout en gardant du challenge, j'ai pensé à un système de Joker.
+Prenons les loups par exemple, qui attaquent actuellement au bout d'un moment. On pourrait soit attaquer, soit fuir (dans ce cas on perd un ouvrier) soit lâcher un stock de viande pour les rassasier. Sachant que le stock de viande est un joker limité.
+
+On peut imaginer avoir, dés le début de la partie, en joker : 
+
+- 1 stock de viande (permet d'éviter les évènements loups)
+- 1 cadeaux diplomatiques (permet de calmer la métropole, on verra cette mécanique + tard)
+- 1 contrebandier ayant une dette (permet d'éviter les évènements bandits)
+
+
+Il faut que l'on puisse scroller (et parcourir avec nvda) l'historique des logs.
+
+Il faut que l'ouvrier retourne sur la case mairie pour construire un bâtiment
+
+Le nombre d'emplacement de chaque bâtiment est limité, par type, en fonction du niveau de la mairie.
+Pour commencer, disons : 3 fermes max (donc, à la construction, dire 1/3 fermes construite) et 1 emplacement de caserne.
+
+Chaque carte a son propre type de fertilité. Une ferme sur la carte base fourni 1 de pomme de terre. Une ferme sur le 1er scénario fourni 1 foin.
+La nourriture n'est pas un flux. Comme dans warcraft, starcraft etc il s'agit d'une limite d'unité.
+
+Il faut mettre un système de sauvegarde : 
+Toutes les 2 minutes, avoir une autosave01,02,03
+Ceci, en boucle. la 4ème sauvegarde automatique écrasant la première.
+Il faut pouvoir aussi créer sa propre sauvegarde à tout moment, et lui donner un nom.
+Il faut pouvoir charger les sauvegardes disponibles à tout moment.
+
+
+Retour N02 :
+
+Il y a toujours un soucis avec le son : 
+Le navigateur me propose de télécharger "http://localhost:5173/sounds/pieton_terre.ogg"
+Si je télécharge, le fichier est OK avec le bon son. Mais il faut qu'il soit joué, pas téléchargé.
+
+Y a t il possibilité de créer des cheats codes pour tester ? 
+J'imagine ça dans la console du navigateur, mais il y a peut être + simple.
+Par exemple taper "add gold 100" pour gagner de l'or. Ou plus simplement faire appel à une fonction en js, par exemple addOrDev(x) qui ajoute x or 

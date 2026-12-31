@@ -1,0 +1,2 @@
+NAME: "Crafty tinkers I",
+DESC: " Already skilled in the art of crafting, goblin artificers are always trying to find better means of making more things",

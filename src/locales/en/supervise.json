@@ -1,0 +1,11 @@
+{
+  "cannot": "{{name}} has no supervision skill yet.",
+  "now": "{{name}} supervises: {{resource, lowercase}}.",
+  "later": "{{name}} will supervise {{resource, lowercase}} on arrival.",
+  "noneActive": "No supervision in progress.",
+  "stopped": "{{name}} no longer supervises.",
+  "nothing": "{{name}} supervises nothing.",
+  "state": "{{name}} supervises {{resource}}.",
+  "inactiveGroup": "{{name}} is assigned to {{resource}}, but the group is not on site: supervision is inactive.",
+  "inactiveSelf": "{{name}} is assigned to {{resource}}, but {{who}} cannot supervise from here: supervision is inactive."
+}

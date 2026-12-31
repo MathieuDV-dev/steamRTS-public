@@ -1,0 +1,56 @@
+{
+  "_comment": "Noms des options de src/data/json/story.json, lus dans le détail des bonus (touche V) et dans les menus. choices > <choix> > options > <option> > label. Sans texte, « choix : option » est lu tel quel. Code : src/engine/systems/story.ts.",
+  "choices": {
+    "heures-sup": {
+      "options": {
+        "non": {
+          "label": "Heures supplémentaires interdites"
+        },
+        "oui": {
+          "label": "Heures supplémentaires autorisées"
+        }
+      }
+    },
+    "levee-en-masse": {
+      "options": {
+        "non": {
+          "label": "Pas de levée en masse"
+        },
+        "oui": {
+          "label": "Levée en masse"
+        }
+      }
+    },
+    "garreth": {
+      "options": {
+        "daemon": {
+          "label": "Garreth lié à un démon"
+        },
+        "robot": {
+          "label": "Garreth robotisé"
+        }
+      }
+    },
+    "percebrume-demasque": {
+      "options": {
+        "oui": {
+          "label": "Le perce-brume est démasqué"
+        }
+      }
+    },
+    "dispensaire": {
+      "options": {
+        "oui": {
+          "label": "Un rebouteux soigne au campement"
+        }
+      }
+    },
+    "rebouteux-bandits": {
+      "options": {
+        "vaincus": {
+          "label": "Les bandits des réfugiés sont vaincus"
+        }
+      }
+    }
+  }
+}

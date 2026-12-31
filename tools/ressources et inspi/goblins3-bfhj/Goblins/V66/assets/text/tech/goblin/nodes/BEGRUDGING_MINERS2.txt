@@ -1,0 +1,2 @@
+NAME: "Begrudging miners II",
+DESC: "Goblins aren't fans of mining to gain the planet's riches. But their love of shiny objects tends to be quite motivating to them to mine up the gems and Sithilon ore of the world.",

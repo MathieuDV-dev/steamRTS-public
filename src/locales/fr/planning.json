@@ -1,0 +1,13 @@
+{
+  "resumedNone": "Reprise.",
+  "resumed_one": "Reprise, {{count}} ordre lancé.",
+  "resumed_other": "Reprise, {{count}} ordres lancés.",
+  "pending_one": "{{count}} ordre en attente.",
+  "pending_other": "{{count}} ordres en attente.",
+  "noted": "Noté. {{pending}}",
+  "newOrder": "{{name}} : nouvel ordre",
+  "undoNotPaused": "Z annule le dernier ordre donné pendant la pause. Appuyez d'abord sur Espace.",
+  "noneToUndo": "Aucun ordre à annuler.",
+  "noneLeft": "Plus aucun ordre en attente.",
+  "undone": "Annulé : {{label}} {{left}}"
+}

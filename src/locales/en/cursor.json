@@ -1,0 +1,10 @@
+{
+  "on": "Cursor mode. Arrows: move. 5: cell details. {key:cursor} or Escape: quit. {{line}}",
+  "off": "Cursor mode ended.",
+  "empty": "empty",
+  "line": "{{cell}}, {{what}}.",
+  "lineUnits": "{{cell}}, {{what}}. {{units}}.",
+  "unitsOnly": "{{cell}}, {{units}}.",
+  "group": "{{name}} ({{units}})",
+  "unitCount": "{{n}} {{label, lowercase}}"
+}

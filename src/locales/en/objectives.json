@@ -1,0 +1,30 @@
+{
+  "none": "No objective in progress.",
+  "single": "Objective: {{objective}}.",
+  "all": "Objectives, all must be completed. {{list}}",
+  "any": "Objectives, any one is enough. {{list}}",
+  "entry": "{{n}}. {{objective}}.",
+  "entryDone": "{{n}}. Done: {{objective}}.",
+  "done": "Objective completed: {{objective}}. {{left}}",
+  "left_one": "{{count}} objective left.",
+  "left_other": "{{count}} objectives left.",
+  "withProgress": "{{objective}}, {{progress}}",
+  "progress": {
+    "left": "{{left}} left",
+    "count": "{{done}} of {{total}}"
+  },
+  "item": {
+    "build": "build {{n}} {{building, lowercase}} ({{cost}} each)",
+    "survive": "survive {{duration}}",
+    "stock": "have {{amount}} {{resource, lowercase}} in stock",
+    "recruit_one": "recruit {{count}} {{unit, lowercase}}",
+    "recruit_other": "recruit {{count}} {{unit, lowercase}}",
+    "defeat_one": "win a battle",
+    "defeat_other": "win {{count}} battles",
+    "defeatEnemy_one": "win a battle against {{enemy, lowercase}}",
+    "defeatEnemy_other": "win {{count}} battles against {{enemy, lowercase}}",
+    "reach": "reach cell {{cell}}",
+    "reachUnit": "reach cell {{cell}} with: {{unit, lowercase}}",
+    "signal": "objective {{id}}"
+  }
+}

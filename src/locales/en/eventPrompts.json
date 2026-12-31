@@ -1,0 +1,12 @@
+{
+  "fight": "Fight",
+  "useJoker": "Use the joker: {{label}} (you will have {{left}} left)",
+  "jokerUsed": "{{label}} used: the attack is avoided. {{left}}",
+  "jokerLeft": "You have {{n}} left.",
+  "jokerNone": "You have none left.",
+  "flee": "Flee",
+  "fleeLoss": "Flee (you lose a {{unit, lowercase}})",
+  "fled": "You flee.",
+  "fledLost": "You flee. {{name}} is lost.",
+  "whatDo": "{{text}} What do you do?"
+}

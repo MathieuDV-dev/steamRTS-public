@@ -1,0 +1,34 @@
+{
+  "ferme": {
+    "label": "Ferme"
+  },
+  "caserne": {
+    "label": "Caserne"
+  },
+  "entrepot": {
+    "label": "Entrepôt"
+  },
+  "tresorerie": {
+    "label": "Trésorerie"
+  },
+  "comptoir": {
+    "label": "Comptoir",
+    "lore": "Un comptoir de planches, une balance, un registre aux pages cornées. Ici on pèse, on compte, et on confie les caisses aux convois qui partent vers la métropole."
+  },
+  "guilde-explorateurs": {
+    "label": "Guilde des explorateurs"
+  },
+  "campement-bucheron": {
+    "label": "Campement de bûcheron"
+  },
+  "charbonniere": {
+    "label": "Charbonnière"
+  },
+  "puits-mine": {
+    "label": "Puits de mine"
+  },
+  "dispensaire": {
+    "label": "Dispensaire",
+    "lore": "Une cabane de planches, des bocaux d'herbes, des bandes de toile propres : ici, on remet les corps en état avant de les renvoyer au front. Le rebouteux jure que la vapeur n'y est pour rien."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ouvrier": {
+    "label": "Worker",
+    "help": "The worker gathers gold and wood, going back and forth to the camp, and builds buildings: at the camp, or at the fertile field for a farm. Tools are upgraded for all workers at once (U). N: recruit a new worker. V: see the inventory.",
+    "label_female": "Worker",
+    "label_plural": "Workers"
+  },
+  "fantassin": {
+    "label": "Infantryman",
+    "help": "The infantryman is a melee fighter: this unit neither gathers nor builds. It fights in the front row with its sword, leather armor and shield, and protects the units in the back. V: see the inventory.",
+    "label_female": "Infantrywoman",
+    "label_plural": "Infantrymen"
+  },
+  "fusillier": {
+    "label": "Rifleman",
+    "help": "The rifleman shoots from the back row with a rifle: it can target any enemy row. Melee enemies can only reach it if the whole allied front row has fallen. V: see the inventory.",
+    "label_female": "Riflewoman",
+    "label_plural": "Riflemen"
+  },
+  "percebrume": {
+    "label": "Mistpiercer",
+    "label_plural": "Mistpiercers",
+    "help": "The mistpiercer is a scout recruited at the Explorers' Guild. Riding its steam motorcycle, it moves much faster than the other units, ignores terrain slowdowns such as forest, and can enter thick steam where the others cannot pass. But it cannot cross rivers. It is very fragile and not made for fighting. It neither gathers nor builds. V: see the inventory."
+  },
+  "garreth": {
+    "label": "Garreth",
+    "help": "Garreth is a marksman hero, fighting from the back row with a long-barrelled rifle. F2 then H opens the sheet: level, skill tree, supervising an activity. Garreth can join a group.",
+    "tree": {
+      "distance": {
+        "label": "Distance",
+        "nodes": {
+          "lunette-precision": { "label": "Precision scope upgrade" }
+        }
+      },
+      "campement": {
+        "label": "Camp",
+        "nodes": {
+          "supervision-travaux": {
+            "label": "Work supervision",
+            "description": "On site, speeds up production of the supervised activity."
+          }
+        }
+      },
+      "deplacement": {
+        "label": "Movement",
+        "nodes": {
+          "allure-soutenue": { "label": "Steady pace" },
+          "pied-sur": { "label": "Sure foot" }
+        }
+      }
+    }
+  }
+}

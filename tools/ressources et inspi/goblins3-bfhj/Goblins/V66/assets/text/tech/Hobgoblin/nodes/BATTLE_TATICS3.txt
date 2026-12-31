@@ -1,0 +1,2 @@
+NAME: "Battle tatics III",
+DESC: "A more formal training regiment and a diet of fish, fruit, and cantor meat, as well as some 'spice' can do a fair deal for the form of a goblin soldier. Increases mass, speed, morale, hit points, and defense.",

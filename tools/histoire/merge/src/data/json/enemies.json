@@ -1,0 +1,20 @@
+{
+	"ours-malade": {
+		"hp": 250,
+		"attack": 0,
+		"combat": {
+			"row": "front",
+			"reach": "melee"
+		},
+		"sounds": {}
+	},
+	"bandit": {
+		"hp": 22,
+		"attack": 6,
+		"combat": {
+			"row": "front",
+			"reach": "melee"
+		},
+		"sounds": {}
+	}
+}

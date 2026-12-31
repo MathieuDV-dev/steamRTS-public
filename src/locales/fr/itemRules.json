@@ -1,0 +1,4 @@
+{
+  "bound": "{{label}} est lié à {{unit, lowercase}} : il ne se retire pas et ne se donne pas.",
+  "notUsable": "{{label}} n'est pas utilisable par {{unit, lowercase}}."
+}

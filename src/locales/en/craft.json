@@ -1,0 +1,14 @@
+{
+  "effect": "turns {{input}} into {{output}} in {{duration}}, {{slots}} posts per building",
+  "assign": "Assign {{name}}, {{activity}} ({{used}} of {{slots}} posts taken)",
+  "remove": "Remove {{name}}",
+  "removed": "{{name}} leaves the post.",
+  "assigned": "{{name}} goes to work: {{label, lowercase}}.",
+  "cannot": "{{name}} cannot work here.",
+  "full": "{{label}}: all posts are taken.",
+  "missing": "{{name}} is waiting: missing {{items}}.",
+  "storageFull": "{{name}} is waiting: storage full, {{items}}.",
+  "produced": "{{name}} produces {{amount}} {{label}}. Total: {{total}}.",
+  "going": "going to work: {{label, lowercase}}",
+  "working": "working: {{label, lowercase}}"
+}

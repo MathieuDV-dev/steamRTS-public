@@ -1,0 +1,2 @@
+NAME: " Scholary 2",
+DESC: " With some extra begrudging work into labs and universities, the hobgoblins seem to be learning how to handle the mental load of being a scholar. Some even seem to be enjoying learning too... Increases productivity of laboratories, universities, and slightly increases happiness & sanity.", 

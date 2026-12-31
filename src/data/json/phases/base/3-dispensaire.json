@@ -1,0 +1,8 @@
+{
+	"_comment": "Phase 3 de la base : après « Le rebouteux ». Le dispensaire est proposé (le choix `dispensaire` a été posé par la récompense du scénario rebouteux) : l'objectif est de le construire. ⚠ `next` est un PLACEHOLDER (une phase doit désigner un scénario d'histoire) : le remplacer par la suite de l'histoire. Textes : src/locales/<langue>/scenarios.json > base > phases > 3.",
+	"objectives": [{ "type": "build", "building": "dispensaire" }],
+	"victory": "all",
+	"events": [],
+	"rewards": [],
+	"next": "carriere"
+}

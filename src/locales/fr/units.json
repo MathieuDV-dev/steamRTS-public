@@ -1,0 +1,59 @@
+{
+  "ouvrier": {
+    "label": "Ouvrier",
+    "help": "L'ouvrier récolte l'or et le bois en faisant des allers-retours avec le campement, et construit les bâtiments : au campement, ou au champ fertile pour une ferme. Ses outils s'améliorent pour tous les ouvriers à la fois (U). N : recruter un nouvel ouvrier. V : voir son inventaire.",
+    "label_female": "Ouvrière",
+    "label_plural": "Ouvriers"
+  },
+  "fantassin": {
+    "label": "Fantassin",
+    "help": "Le fantassin est un combattant au corps à corps : il ne récolte pas et ne construit pas. Il combat en première ligne avec son épée, son armure en cuir et son bouclier, et protège les unités de l'arrière. V : voir son inventaire.",
+    "label_female": "Fantassine",
+    "label_plural": "Fantassins"
+  },
+  "fusillier": {
+    "label": "Fusillier",
+    "help": "Le fusillier tire à distance avec son fusil depuis l'arrière : il peut viser n'importe quelle ligne ennemie. Les ennemis au corps à corps ne l'atteignent que si toute la première ligne alliée est tombée. V : voir son inventaire.",
+    "label_female": "Fusillière",
+    "label_plural": "Fusilliers"
+  },
+  "percebrume": {
+    "label": "Perce-brume",
+    "label_plural": "Perce-brumes",
+    "help": "Le perce-brume est un éclaireur recruté à la guilde des explorateurs. Monté sur sa moto à vapeur, il se déplace bien plus vite que les autres, ignore les ralentissements du terrain comme la forêt, et peut entrer dans la vapeur épaisse où les autres ne passent pas. Mais il ne traverse pas les rivières. Il est très fragile et n'est pas fait pour se battre. Il ne récolte ni ne construit. V : voir son inventaire."
+  },
+  "garreth": {
+    "label": "Garreth",
+    "help": "Garreth est un héros tireur, armé d'un fusil à long canon, qui combat à l'arrière. F2 puis H ouvre la fiche : niveau, arbre de compétences, supervision d'une activité. Garreth entre dans un groupe.",
+    "tree": {
+      "distance": {
+        "label": "Distance",
+        "nodes": {
+          "lunette-precision": {
+            "label": "Perfectionnement de la lunette de précision"
+          }
+        }
+      },
+      "campement": {
+        "label": "Campement",
+        "nodes": {
+          "supervision-travaux": {
+            "label": "Supervision des travaux",
+            "description": "Sur place, accélère la production de l'activité supervisée."
+          }
+        }
+      },
+      "deplacement": {
+        "label": "Déplacement",
+        "nodes": {
+          "allure-soutenue": {
+            "label": "Allure soutenue"
+          },
+          "pied-sur": {
+            "label": "Pied sûr"
+          }
+        }
+      }
+    }
+  }
+}

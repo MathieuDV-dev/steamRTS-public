@@ -1,0 +1,30 @@
+{
+  "_comment": "Ennemis des évènements d'attaque. combat : même format que pour les unités (row, reach). sounds.attack = son joué quand il attaque. Les TEXTES lus par le joueur (noms, descriptions…) ne sont pas ici : ils sont dans src/locales/<langue>/enemies.json.",
+  "loup": {
+    "hp": 18,
+    "attack": 5,
+    "combat": {
+      "row": "front",
+      "reach": "melee"
+    },
+    "sounds": {}
+  },
+  "ours-malade": {
+    "hp": 250,
+    "attack": 0,
+    "combat": {
+      "row": "front",
+      "reach": "melee"
+    },
+    "sounds": {}
+  },
+  "bandit": {
+    "hp": 22,
+    "attack": 6,
+    "combat": {
+      "row": "front",
+      "reach": "melee"
+    },
+    "sounds": {}
+  }
+}

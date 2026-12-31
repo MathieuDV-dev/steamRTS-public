@@ -1,0 +1,13 @@
+{
+	"size": 3,
+	"town": "B2",
+	"baseSupply": 10,
+	"fertility": { "food": "hay", "perFarm": 1 },
+	"resources": [{ "id": "pierre-1", "kind": "stone", "cell": "C2", "amount": 200 }],
+	"units": {},
+	"objectives": [{ "type": "survive", "duration": 120 }],
+	"events": [],
+	"rewards": [],
+	"next": null,
+	"returnTo": "base"
+}

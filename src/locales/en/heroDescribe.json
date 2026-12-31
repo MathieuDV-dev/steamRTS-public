@@ -1,0 +1,22 @@
+{
+  "unlock": "unlocks the skill {{skill}}",
+  "damagePlus": "+{{pct, num}}% damage",
+  "damageMinus": "{{pct, num}}% damage",
+  "damageMul": "damage x{{value, num}}",
+  "forGroup": "{{what}}, for the whole group",
+  "forSupervised": "{{what}}, for the supervised activity",
+  "nodeLevel": "{{label}}, level {{rank}} of {{max}}.",
+  "nodeEffects": "{{effects}}.",
+  "nodeEffectsPerLevel": "{{effects}}, per level.",
+  "cost_one": "Cost: {{count}} point.",
+  "cost_other": "Cost: {{count}} points.",
+  "free": "free",
+  "skillLine": "{{label}}, {{cost}}.",
+  "notHero": "{{name}} is not a hero.",
+  "maxLevel": "maximum level",
+  "xp": "experience {{have}} of {{need}}",
+  "noPoints": "no skill points",
+  "points_one": "{{count}} skill point to spend",
+  "points_other": "{{count}} skill points to spend",
+  "summary": "{{name}}, level {{level}}, {{xp}}, {{points}}. Hit points {{hp, num}}, damage {{attack, num}}, stamina {{stamina}}."
+}

@@ -1,0 +1,16 @@
+{
+  "attack": "dégâts +{{value, num}}",
+  "defense": "défense +{{value, num}}",
+  "capacity": "capacité x{{value, num}}",
+  "workSpeed": "vitesse de travail x{{value, num}}",
+  "moveSpeed": "vitesse de déplacement x{{value, num}}",
+  "itemLevel": "{{label}}, niveau {{level, num}}",
+  "line": "{{head}}.",
+  "lineDescription": "{{head}}. {{description}}",
+  "summaryHead": "{{name}}, {{kind, lowercase}}",
+  "summaryAttack": "dégâts {{value, num}}",
+  "summaryDefense": "défense {{value, num}}",
+  "summaryCarry": "capacité de portage {{value, num}}",
+  "summaryCarrying": "porte {{amount}} {{label}}",
+  "summary": "{{parts}}."
+}

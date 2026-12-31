@@ -1,0 +1,10 @@
+{
+  "tromblon": {
+    "label": "Tromblon",
+    "description": "Un tir de dispersion qui touche tous les ennemis d'une même ligne, devant ou derrière."
+  },
+  "se-reposer": {
+    "label": "Se reposer",
+    "description": "Reprendre son souffle pendant un tour : récupère la moitié de l'endurance maximale."
+  }
+}

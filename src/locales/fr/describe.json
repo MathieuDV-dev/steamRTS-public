@@ -1,0 +1,51 @@
+{
+  "stock": {
+    "item": "{{label}} {{amount}}",
+    "itemMax": "{{label}} {{amount}} sur {{max}}",
+    "line": "{{items, capitalize}}."
+  },
+  "jokers": {
+    "list": "Jokers : {{items}}.",
+    "none": "Aucun joker."
+  },
+  "cell": {
+    "unknown": "{{cell}} : case inconnue",
+    "town": "campement",
+    "building": "{{n}} {{label, lowercase}} ({{n}} sur {{max}})",
+    "resource": "{{name, lowercase}} ({{amount}} {{label}})",
+    "units": "unités : {{names}}",
+    "line": "{{cell}} : {{parts}}",
+    "empty": "case vide"
+  },
+  "activity": {
+    "resourceFallback": "une ressource",
+    "gathering": "récolte ({{name, lowercase}})",
+    "toTown": "rapporte au campement",
+    "toResource": "va vers {{name, lowercase}}",
+    "build": "construit : {{label, lowercase}}",
+    "moving": "en route vers {{cell}}",
+    "idle": "au repos"
+  },
+  "unit": {
+    "at": "{{name}}, en {{cell}}",
+    "carrying": "porte {{amount}} {{label}}"
+  },
+  "look": {
+    "header": "Carte {{width}} sur {{height}}, colonnes A à {{lastColumn}}, lignes 1 à {{height}}.",
+    "unknown_one": "{{count}} case à découvrir.",
+    "unknown_other": "{{count}} cases à découvrir."
+  },
+  "units": {
+    "line": "{{name}}, en {{cell}}, {{activity}}"
+  },
+  "time": "Temps : {{duration}}.",
+  "reading": {
+    "nothing": "ne porte rien",
+    "equipped": "équipé : {{items}}",
+    "noEquipment": "aucun objet équipé",
+    "line": "{{name}}, {{carrying}}, {{equipment}}.",
+    "place": "{{label}}, en {{cell}}. {{index}} sur {{total}}.",
+    "placeHere": "{{label}}, en {{cell}}, {{name}} y est. {{index}} sur {{total}}.",
+    "placeAway": "{{label}}, en {{cell}}, à environ {{duration}} de {{name}}. {{index}} sur {{total}}."
+  }
+}

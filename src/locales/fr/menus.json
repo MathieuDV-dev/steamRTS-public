@@ -1,0 +1,68 @@
+{
+  "_comment": "Textes des menus F2, Récolter, Aller vers, Construire, Recruter, Équiper, Améliorations (U), du menu du jeu (Échap) et du chargement. Code : src/engine/menus.ts.",
+  "purse": "Or {{gold}}, bois {{wood}}.",
+  "goTo": {
+    "title": "Aller vers",
+    "none": "Aucun autre lieu.",
+    "item": "{{place}}, {{cell}}, {{duration}}"
+  },
+  "harvest": {
+    "title": "Récolter où ?",
+    "none": "Aucune ressource à récolter.",
+    "line": "{{name}}, {{cell}}, {{amount}} {{label}} restants",
+    "lineHere": "{{name}}, {{cell}}, {{amount}} {{label}} restants, sur le campement, {{rate, num}} {{label}} par minute",
+    "lineAway": "{{name}}, {{cell}}, {{amount}} {{label}} restants, à {{duration}} du campement, {{rate, num}} {{label}} par minute"
+  },
+  "build": {
+    "title": "Construire",
+    "item": "{{label}} : {{cost}}, {{duration}}, emplacement {{n}} sur {{max}}",
+    "itemEffects": "{{label}} : {{cost}}, {{duration}}, emplacement {{n}} sur {{max}}. {{effects}}"
+  },
+  "recruit": {
+    "title": "Recruter",
+    "item": "{{label}} : {{details}}",
+    "itemMods": "{{label}} : {{details}} ({{mods}})",
+    "sheets": "Lire la fiche d'une unité…",
+    "waiting_one": "{{count}} recrutement en cours.",
+    "waiting_other": "{{count}} recrutements en cours."
+  },
+  "equipUnit": {
+    "title": "Équiper un outil",
+    "cannot": "{{name}} ne peut pas utiliser d'outil.",
+    "item": "{{label}} : {{cost}} ({{effects}})"
+  },
+  "upgrades": {
+    "title": "Améliorations",
+    "item": "{{label}} : {{cost}} ({{effects}}), pour : {{who}}",
+    "owned": "Acquises : {{items}}.",
+    "none": "Aucune amélioration à acheter pour le moment.",
+    "plannerReset": "Les ordres déjà donnés restent valables, mais Z ne peut plus les annuler."
+  },
+  "actions": {
+    "noTitle": "Actions",
+    "title": "Actions de {{name}}",
+    "stopBuild": "Arrêter la construction (coût remboursé)",
+    "harvestHere": "Récolter ici : {{name}}",
+    "harvest": "Récolter…",
+    "goTo": "Aller vers…",
+    "build": "Construire…",
+    "upgrades": "Améliorations…",
+    "recruit": "Recruter…",
+    "stop": "Arrêter"
+  },
+  "game": {
+    "title": "Menu du jeu",
+    "resume": "Reprendre la partie",
+    "save": "Sauvegarder…",
+    "saveTitle": "Sauvegarder la partie",
+    "saveLabel": "Nom de la sauvegarde",
+    "load": "Charger…"
+  },
+  "load": {
+    "title": "Charger une sauvegarde",
+    "recent": "Les plus récentes d’abord.",
+    "none": "Aucune sauvegarde.",
+    "duration": "{{min}} min {{sec}} s",
+    "item": "{{name}}, {{scenario}}, {{duration}} de jeu, le {{date}}"
+  }
+}

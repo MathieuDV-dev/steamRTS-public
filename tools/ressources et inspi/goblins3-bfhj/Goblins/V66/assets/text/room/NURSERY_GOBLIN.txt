@@ -1,0 +1,44 @@
+INFO: {
+	NAME: "Goblin Nursery",
+	NAMES: "Goblin Nurseries",
+	DESC: "A place where goblin spawn are born and brought up. Each station is capable of bringing one up and needs meat to operate, else the child will starve.",
+},
+
+
+BONUS: {
+	NAME: "Goblin upbringing",
+	DESC: "Increases the rate at which goblins are produced in goblin Nurseries.",
+},
+
+STATS: [
+
+	{
+		NAME: "Cribs",
+		DESC: "Amount of Cribs",
+	},
+	{
+		
+	},
+	{
+		NAME: "Efficiency",
+		DESC: "Increases birth rate.",
+	},
+],
+
+ITEMS: [
+	{
+		NAME: "Crib",
+		DESC: "",
+	},
+	{
+		NAME: "Furnishings",
+		DESC: "Increases efficiency.",
+	},
+],
+
+WORK: {
+	TITLE: "Spawn caretaker",
+	VERB: "Tending to children.",
+},
+
+

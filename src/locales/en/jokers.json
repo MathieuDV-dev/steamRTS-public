@@ -1,0 +1,14 @@
+{
+  "viande": {
+    "label": "Meat supply",
+    "description": "Placates the wolves: avoids a wolf attack."
+  },
+  "cadeau": {
+    "label": "Diplomatic gift",
+    "description": "Calms the metropolis (mechanic to come)."
+  },
+  "contrebandier": {
+    "label": "Indebted smuggler",
+    "description": "Avoids a bandit attack (mechanic to come)."
+  }
+}

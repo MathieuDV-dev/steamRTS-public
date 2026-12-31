@@ -1,0 +1,27 @@
+{
+  "_comment": "Textes des dialogues de l'interface : flux (F), journal (J), saisie de texte. Code : src/ui/Dialogs.tsx.",
+  "close": "Fermer",
+  "nothing": "Rien à afficher.",
+  "flows": {
+    "title": "Flux de ressources",
+    "none": "Aucun flux actif.",
+    "row": "{{direction}} : {{source}}, {{quantity}}, dans {{next}}.",
+    "seeTable": "Tableau détaillé ci-dessous.",
+    "colDirection": "Sens",
+    "colSource": "Source",
+    "colQuantity": "Quantité",
+    "colFrequency": "Fréquence",
+    "colNext": "Prochaine arrivée"
+  },
+  "journal": {
+    "title": "Journal",
+    "empty": "Le journal est vide.",
+    "text_one": "{{count}} message, du plus récent au plus ancien. Dernier : {{last}}",
+    "text_other": "{{count}} messages, du plus récent au plus ancien. Dernier : {{last}}",
+    "label": "Historique des messages"
+  },
+  "text": {
+    "submit": "Valider",
+    "cancel": "Annuler"
+  }
+}

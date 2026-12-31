@@ -1,0 +1,18 @@
+{
+	"choices": {
+		"dispensaire": {
+			"options": {
+				"oui": {
+					"label": "A bonesetter heals at the camp"
+				}
+			}
+		},
+		"rebouteux-bandits": {
+			"options": {
+				"vaincus": {
+					"label": "The refugees' bandits are defeated"
+				}
+			}
+		}
+	}
+}

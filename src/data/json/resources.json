@@ -1,0 +1,30 @@
+{
+	"_comment": "resources = ressources récoltées (stock) ; gatherSeconds = secondes pour récolter UNE unité avec une vitesse de travail de 1. sounds.gather = son joué pendant la récolte de cette ressource (remplace celui de l'unité ; fichier de public/sounds). foods = types de nourriture ; la nourriture est une LIMITE d'unités (comme Warcraft), pas un stock. Les capacités de stockage sont dans town.json (campement) et buildings.json (entrepôt, trésorerie…). Les TEXTES lus par le joueur (noms, descriptions…) ne sont pas ici : ils sont dans src/locales/<langue>/resources.json.",
+	"resources": {
+		"gold": {
+			"gatherSeconds": 10,
+			"value": 1
+		},
+		"wood": {
+			"gatherSeconds": 6,
+			"value": 0.1,
+			"sounds": { "gather": "coupe_bois" }
+		},
+		"stone": {
+			"gatherSeconds": 8,
+			"value": 0.1
+		},
+		"iron": {
+			"gatherSeconds": 12,
+			"value": 2
+		},
+		"coal": {
+			"gatherSeconds": 8,
+			"value": 0.5
+		}
+	},
+	"foods": {
+		"potato": {},
+		"hay": {}
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"_comment": "« Survie - Tuto combat » (carte Arcweave). Atteint par EXPÉDITION depuis la phase 1 de la base : une carte de 2 x 2 cases, sans unité propre (celles qu'on envoie arrivent au campement A2). Un gisement de pierre en B2 ; marcher sur B1 réveille un vieil ours malade (tuile → évènement tuto-ours : 250 PV, 0 dégât, pas de joker). Terminé quand 3 pierres sont au stock ET que l'évènement de l'ours a eu sa réponse (combattre, ou « Terminer le tuto »). Fuir en plein combat met fin au combat sans perte. Tous les évènements `tuto-…` sont passés par « Passer le tutoriel ». Textes : src/locales/<langue>/scenarios.json (tuto-combat) et events.json.",
+	"size": 2,
+	"town": "A2",
+	"baseSupply": 10,
+	"fertility": { "food": "hay", "perFarm": 1 },
+	"resources": [{ "id": "pierre-tuto", "kind": "stone", "cell": "B2", "amount": 20 }],
+	"units": {},
+	"tiles": [{ "id": "case-ours", "cell": "B1", "event": "tuto-ours", "trigger": "pass", "unique": true }],
+	"objectives": [
+		{ "id": "pierre", "type": "stock", "resource": "stone", "amount": 3 },
+		{ "id": "ours", "type": "signal", "on": "event.done", "match": { "event": "tuto-ours" } }
+	],
+	"victory": "all",
+	"events": [
+		{ "id": "tuto-1", "event": "tuto-expedition", "at": 1 },
+		{ "id": "tuto-2", "event": "tuto-pierre", "on": "harvest.start", "match": { "resource": "stone" }, "after": "tuto-1" },
+		{ "id": "tuto-3", "event": "tuto-depot", "on": "harvest.deposit", "match": { "resource": "stone" }, "after": "tuto-2" }
+	],
+	"rewards": [],
+	"next": null,
+	"returnTo": "base"
+}

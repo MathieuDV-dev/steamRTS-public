@@ -1,0 +1,17 @@
+{
+  "_comment": "STRUCTURE de la documentation affichée par F1. Les TEXTES sont dans src/locales/<langue>/help.json (mêmes chemins : intro, words, noSelection, unit, general ; sections > heading et lines). conditions : pour une ligne qui ne s'affiche que dans une situation, son chemin dans help.json de la langue -> la condition (\"a+b\" = a ET b ; \"!a\" = contraire de a). Les conditions et les {variables} disponibles : src/engine/helpSchema.ts ; une faute est signalée au démarrage. Les chemins sont les mêmes dans toutes les langues : une langue garde le même nombre de lignes.",
+  "conditions": {
+    "unit.sections.0.lines.2": "building",
+    "unit.sections.0.lines.3": "harvesting",
+    "unit.sections.0.lines.4": "moving",
+    "unit.sections.0.lines.5": "idle+canHarvest+onResource",
+    "unit.sections.0.lines.6": "idle+canHarvest+!onResource",
+    "unit.sections.0.lines.7": "idle+canBuild+atTown",
+    "unit.sections.0.lines.8": "idle+canBuild+!atTown",
+    "unit.sections.0.lines.9": "idle",
+    "unit.sections.1.lines.1": "canHarvest",
+    "unit.sections.1.lines.2": "canHarvest+hasTools",
+    "unit.sections.1.lines.3": "canHarvest+!hasTools",
+    "unit.sections.1.lines.4": "toolsToBuy"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_names": "Le nom d'une statistique, lu après « vitesse de travail x1,5 » ou dans le détail de la touche V.",
+  "names": {
+    "moveSpeed": "vitesse de déplacement",
+    "workSpeed": "vitesse de travail",
+    "capacity": "capacité de portage",
+    "terrainPenalty": "pénalité de terrain",
+    "damage": "dégâts",
+    "attractiveness": "attractivité",
+    "recruitSpeed": "vitesse de recrutement"
+  },
+  "ignoresTerrain": "ignore les pénalités de terrain",
+  "amountMul": "x{{value, num}}",
+  "amountAdd": "+{{value, num}}",
+  "amountSub": "{{value, num}}",
+  "modifier": "{{stat}} {{amount}}",
+  "explainMul": "{{source}} : x{{value, num}}",
+  "explainMulFor": "{{source}} : x{{value, num}} pour {{resource}}",
+  "explainMod": "{{source}} : {{amount}}",
+  "explainModFor": "{{source}} : {{amount}} pour {{resources}}"
+}

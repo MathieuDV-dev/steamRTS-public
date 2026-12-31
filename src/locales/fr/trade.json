@@ -1,0 +1,32 @@
+{
+  "_comment": "Commerce avec les partenaires (data/json/partners.json) : menus et phrases lues par NVDA. partners : le nom de chaque partenaire, tel qu'il se dit dans une phrase (« la métropole »).",
+  "partners": {
+    "metropole": "la métropole"
+  },
+  "entry": "Commerce avec {{partner}}…",
+  "title": "Commerce avec {{partner}}",
+  "partnerText": "{{partner}}, à {{time}} d'ici. Vend : {{sells}}. Achète contre de l'or : {{buys}}.",
+  "sell": "Vendre…",
+  "buy": "Acheter…",
+  "convoys": "Convois en route ({{count}})…",
+  "convoysTitle": "Convois en route",
+  "noConvoy": "Aucun convoi en route.",
+  "convoyLine": "Convoi pour {{partner}} : {{give}} contre {{take}}. Retour dans {{time}}.",
+  "goodSell": "{{label}} : {{have}} en stock, {{price}} or l'unité",
+  "goodBuy": "{{label}} : {{have}} en stock, {{price}} or l'unité à l'achat",
+  "nothingToSell": "Vous n'avez rien à vendre.",
+  "nothingToBuy": "Ce partenaire ne vend rien.",
+  "lotsTitle": "{{label}}",
+  "lotSell": "Vendre {{amount}} {{label}} contre {{gold}} or, retour dans {{time}}",
+  "lotBuy": "Acheter {{amount}} {{label}} pour {{gold}} or, livraison dans {{time}}",
+  "lotProblem": "{{lot}}. {{problem}}",
+  "noLot": "Vous ne pouvez pas en acheter pour le moment : {{label}} coûte plus que votre or.",
+  "notBought": "{{partner}} n'achète pas : {{label}}.",
+  "notSold": "{{partner}} ne vend pas : {{label}}.",
+  "noStock": "Pas assez de {{label}} en stock.",
+  "noGold": "Il vous faut {{gold}} or.",
+  "worthless": "{{amount}} {{label}} ne rapporteraient rien : le lot est trop petit.",
+  "sold": "Convoi parti pour {{partner}} : {{amount}} {{label}} à vendre. Il revient avec {{gold}} or dans {{time}}.",
+  "bought": "Convoi parti pour {{partner}} avec {{gold}} or. Il revient avec {{amount}} {{label}} dans {{time}}.",
+  "delivered": "Le convoi de {{partner}} est de retour : {{items}}."
+}

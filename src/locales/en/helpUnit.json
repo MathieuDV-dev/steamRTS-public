@@ -1,0 +1,5 @@
+{
+  "atTown": ", at the camp",
+  "onResource": ", on: {{resource, lowercase}}",
+  "toBuyItem": "{{label}} ({{cost}}: {{effects}})"
+}

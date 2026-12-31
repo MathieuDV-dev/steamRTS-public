@@ -1,0 +1,21 @@
+{
+  "_comment": "Textes du menu d'inventaire (touche V) et de ses détails de bonus. Code : src/engine/inventoryMenu.ts. Le résumé des statistiques vient de inventory.json.",
+  "noUnitTitle": "Inventaire",
+  "title": "Inventaire de {{name}}",
+  "noItems": "Aucun objet équipé.",
+  "items_one": "{{count}} objet : flèches haut et bas pour les parcourir, Échap pour fermer.",
+  "items_other": "{{count}} objets : flèches haut et bas pour les parcourir, Échap pour fermer.",
+  "hint": "Détail des bonus en fin de liste.",
+  "noBonus": "Aucun bonus : valeur de base.",
+  "detail": {
+    "speed": "Détail de la vitesse de déplacement",
+    "speedTitle": "Vitesse de déplacement",
+    "speedText": "{{name}} : vitesse x{{value, num}}. D'où elle vient :",
+    "terrain": "Terrain, {{line}}",
+    "work": "Détail du travail et du portage",
+    "workTitle": "Travail et portage",
+    "workText": "{{name}} : d'où viennent les bonus de travail.",
+    "workLine": "Travail, {{line}}",
+    "carryLine": "Portage, {{line}}"
+  }
+}

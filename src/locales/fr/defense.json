@@ -1,0 +1,13 @@
+{
+  "option": "{{group}}, {{units}}",
+  "optionAt": "{{group}}, {{units}}, en {{cell}}",
+  "goes": "{{group}} part au combat.",
+  "whichTitle": "Quel groupe défend ?",
+  "whichAt": "Plusieurs groupes sont en {{cell}}. Choisissez celui qui se bat.",
+  "whichMap": "Choisissez le groupe qui défend la carte.",
+  "downTitle": "Hors de combat",
+  "downGroup": "{{group}} est hors de combat. {{extra}} Envoyer un autre groupe ?",
+  "downUnits": "Vos unités sont hors de combat. {{extra}} Envoyer un autre groupe ?",
+  "send": "Envoyer : {{option}}",
+  "giveUp": "Abandonner"
+}

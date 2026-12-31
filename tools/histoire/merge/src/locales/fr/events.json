@@ -1,0 +1,67 @@
+{
+	"tuto-expedition": {
+		"title": "Une expédition",
+		"text": "Vous êtes en expédition : une petite carte de 2 cases sur 2, à part de la base. Les unités que vous avez envoyées sont sur le campement, case A2. De la pierre se trouve en B2 : envoyez-y un ouvrier ({key:select-next} choisit l'unité suivante, {key:F2} ouvre le menu de ses actions). En B1, quelque chose bouge : allez voir avec une autre unité. L'expédition se termine quand 3 pierres sont au stock et que vous avez rencontré ce qui rôde. Tout le monde rentre alors à la base, pierres comprises.",
+		"options": [
+			{
+				"label": "Continuer"
+			},
+			{
+				"label": "Passer le tutoriel",
+				"result": "Tutoriel passé."
+			}
+		]
+	},
+	"tuto-pierre": {
+		"text": "L'ouvrier récolte, puis rapporte la pierre au campement. Il en faut 3."
+	},
+	"tuto-depot": {
+		"text": "Une pierre est arrivée au campement. Pensez aussi à explorer la case B1."
+	},
+	"tuto-ours": {
+		"title": "Un ours !",
+		"text": "Un vieil ours malade se dresse sur le sentier. Il est lent et ne peut presque pas vous toucher, mais il est costaud : un bon adversaire pour apprendre. Pendant le combat : Attaquer, Défendre, ou Fuir, qui met fin au combat sans aucune perte.",
+		"options": [
+			{
+				"label": "Le combattre"
+			},
+			{
+				"label": "Terminer le tuto",
+				"result": "Tutoriel terminé : vous laissez l'ours en paix."
+			}
+		]
+	},
+	"tuto-combat-ours": {
+		"title": "L'ours attaque !",
+		"text": "{count} vieil ours malade se jette sur vous."
+	},
+	"fumee-au-loin": {
+		"text": "Une fumée s'élève au sud, au-delà de la vapeur. Des réfugiés, peut-être."
+	},
+	"rebouteux-intro": {
+		"title": "Des réfugiés",
+		"text": "Une poignée de civils affamés a fui son village pour échapper à des bandits. Ils campent là, sans vivres. On dit qu'un rebouteux se trouve parmi eux. Mais les bandits ne doivent pas être loin."
+	},
+	"rebouteux-bandits": {
+		"title": "Des bandits !",
+		"text": "{count} bandits surgissent, attirés par les réfugiés."
+	},
+	"rebouteux-traces": {
+		"title": "Des traces au sud",
+		"text": "Les bandits ne reviendront pas de sitôt. Dans la boue, des traces de pas bien nettes descendent vers le sud : quelqu'un s'est caché là. Envoyez une unité en B2 pour les suivre.",
+		"options": [
+			{
+				"label": "Suivre les traces"
+			}
+		]
+	},
+	"rebouteux-trouve": {
+		"title": "Le rebouteux",
+		"text": "Dans une cabane de planches, un vieil homme panse un enfant avec des herbes et des bandes de toile. C'est le rebouteux. Il accepte de vous suivre à la base, à condition qu'on lui donne de quoi soigner : un dispensaire.",
+		"options": [
+			{
+				"label": "Le ramener à la base"
+			}
+		]
+	}
+}

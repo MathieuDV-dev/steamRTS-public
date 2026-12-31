@@ -1,0 +1,28 @@
+{
+  "title": "Sheet: {{label}}",
+  "hp_one": "{{count}} hit point",
+  "hp_other": "{{count}} hit points",
+  "unit": {
+    "recruit": "Recruit",
+    "text": "{{label}}. {{hp}}, {{attack}} base damage. In combat: {{place}}. Price: {{cost}}. Population: {{food}}.",
+    "textTime": "{{label}}. {{hp}}, {{attack}} base damage. In combat: {{place}}. Price: {{cost}}, recruited in {{duration}}. Population: {{food}}."
+  },
+  "units": {
+    "title": "Unit sheets",
+    "text": "Enter opens the sheet: stats and story.",
+    "none": "No unit to recruit."
+  },
+  "building": {
+    "text": "{{label}}. {{built}} built out of {{max}}. Cost: {{cost}}, built in {{duration}}."
+  },
+  "buildings": {
+    "title": "Buildings",
+    "text": "Enter opens the sheet: cost, effects and story.",
+    "none": "No building on this map.",
+    "item": "{{label}}, {{built}} of {{max}}"
+  },
+  "selected": {
+    "title": "Sheet",
+    "none": "No unit selected. Alt + right or left arrow to choose one, or E for the list."
+  }
+}

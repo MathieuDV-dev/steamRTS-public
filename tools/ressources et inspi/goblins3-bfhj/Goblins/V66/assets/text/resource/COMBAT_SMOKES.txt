@@ -1,0 +1,3 @@
+NAME: "Combat smokes",
+NAMES: "Combat smokes",
+DESC: "A stimulant used by soldiers to give them a boost in combat, as well as ease the mind as well, making them more confident in battle.",

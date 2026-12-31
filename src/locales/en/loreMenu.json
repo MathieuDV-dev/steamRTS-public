@@ -1,0 +1,7 @@
+{
+  "title": "Story: {{title}}",
+  "text_one": "{{count}} paragraph. Up and down arrows to read, Escape to close.",
+  "text_other": "{{count}} paragraphs. Up and down arrows to read, Escape to close.",
+  "none": "No story written yet for this one.",
+  "item": "Story…"
+}

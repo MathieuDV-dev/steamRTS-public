@@ -1,0 +1,13 @@
+{
+  "_comment": "Textes de l'expérience et des niveaux des héros. Code : src/engine/systems/heroes/xp.ts.",
+  "gainHp_one": "+{{count}} point de vie",
+  "gainHp_other": "+{{count}} points de vie",
+  "gainAttack_one": "+{{count}} dégât",
+  "gainAttack_other": "+{{count}} dégâts",
+  "levelUp": "{{name}} passe au niveau {{level}} ! {{gains}}.",
+  "levelUpBare": "{{name}} passe au niveau {{level}} !",
+  "gained": "{{name}} gagne {{amount}} d'expérience.",
+  "gainedProgress": "{{name}} gagne {{amount}} d'expérience, {{xp}} sur {{next}}.",
+  "toSpend_one": "{{count}} point de compétence à dépenser, dans F2 puis H.",
+  "toSpend_other": "{{count}} points de compétence à dépenser, dans F2 puis H."
+}

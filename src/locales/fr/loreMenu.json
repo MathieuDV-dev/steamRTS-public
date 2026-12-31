@@ -1,0 +1,8 @@
+{
+  "_comment": "Textes du menu d'histoire (touche H dans une fiche). Code : src/engine/loreMenu.ts.",
+  "title": "Histoire : {{title}}",
+  "text_one": "{{count}} paragraphe. Flèches haut et bas pour lire, Échap pour fermer.",
+  "text_other": "{{count}} paragraphes. Flèches haut et bas pour lire, Échap pour fermer.",
+  "none": "Pas encore d'histoire écrite pour celui-ci.",
+  "item": "Histoire…"
+}

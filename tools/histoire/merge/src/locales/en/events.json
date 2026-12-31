@@ -1,0 +1,67 @@
+{
+	"tuto-expedition": {
+		"title": "An expedition",
+		"text": "You are on an expedition: a small 2 by 2 map, apart from the base. The units you sent are at the camp, cell A2. There is stone in B2: send a worker there ({key:select-next} selects the next unit, {key:F2} opens its actions menu). Something is moving in B1: go and look with another unit. The expedition ends when 3 stones are in stock and you have met whatever lurks there. Everyone then returns to the base, stones included.",
+		"options": [
+			{
+				"label": "Continue"
+			},
+			{
+				"label": "Skip the tutorial",
+				"result": "Tutorial skipped."
+			}
+		]
+	},
+	"tuto-pierre": {
+		"text": "The worker gathers, then brings the stone back to the camp. You need 3."
+	},
+	"tuto-depot": {
+		"text": "A stone has reached the camp. Remember to explore cell B1 too."
+	},
+	"tuto-ours": {
+		"title": "A bear!",
+		"text": "An old, sick bear stands on the path. It is slow and can hardly touch you, but it is sturdy: a good opponent to learn on. During the fight: Attack, Defend, or Flee, which ends the fight with no losses at all.",
+		"options": [
+			{
+				"label": "Fight it"
+			},
+			{
+				"label": "End the tutorial",
+				"result": "Tutorial over: you leave the bear in peace."
+			}
+		]
+	},
+	"tuto-combat-ours": {
+		"title": "The bear attacks!",
+		"text": "{count} old sick bear leaps at you."
+	},
+	"fumee-au-loin": {
+		"text": "Smoke rises to the south, beyond the steam. Refugees, perhaps."
+	},
+	"rebouteux-intro": {
+		"title": "Refugees",
+		"text": "A handful of starving civilians fled their village to escape bandits. They are camping here, without food. They say a bonesetter is among them. But the bandits cannot be far."
+	},
+	"rebouteux-bandits": {
+		"title": "Bandits!",
+		"text": "{count} bandits burst out, drawn by the refugees."
+	},
+	"rebouteux-traces": {
+		"title": "Tracks to the south",
+		"text": "The bandits will not be back any time soon. In the mud, clear footprints lead south: someone hid there. Send a unit to B2 to follow them.",
+		"options": [
+			{
+				"label": "Follow the tracks"
+			}
+		]
+	},
+	"rebouteux-trouve": {
+		"title": "The bonesetter",
+		"text": "In a plank hut, an old man is dressing a child's wound with herbs and strips of cloth. This is the bonesetter. He agrees to follow you to the base, provided he is given the means to heal: a dispensary.",
+		"options": [
+			{
+				"label": "Bring him back to the base"
+			}
+		]
+	}
+}

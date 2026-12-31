@@ -1,0 +1,22 @@
+{
+  "expedition": "permet de lancer des expéditions",
+  "reopen": "rouvre le gisement épuisé qui se trouve sur place : {{amount}} à récolter",
+  "storageItem": "+{{n}} {{label}}",
+  "storageOthers": "+{{n}} pour chacune des autres ressources",
+  "storageOthersExcept": "+{{n}} pour chacune des autres ressources, sauf {{except}}",
+  "storageAll": "+{{n}} pour chaque ressource",
+  "storageAllExcept": "+{{n}} pour chaque ressource, sauf {{except}}",
+  "storage": "stockage {{parts}}",
+  "recruit": "permet de recruter : {{units}}",
+  "modifier": "{{effect}}",
+  "modifierResources": "{{effect}} pour {{resources}}",
+  "modifierUnits": "{{effect}} ({{units}})",
+  "modifierBoth": "{{effect}} pour {{resources}} ({{units}})",
+  "sentence": "{{text, capitalize}}.",
+  "heal": "rend des points de vie aux blessés : {{amount}} toutes les {{every}}",
+  "scope": {
+    "local": "{{text}}, pour les unités qui sont sur sa case",
+    "region": "{{text}}, sur toute la carte",
+    "global": "{{text}}, sur toutes les cartes"
+  }
+}

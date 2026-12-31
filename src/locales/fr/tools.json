@@ -1,0 +1,50 @@
+{
+  "fusil-long-canon": {
+    "label": "Fusil à long canon",
+    "description": "L'arme de Garreth : canon rayé, crosse de laiton, longue portée."
+  },
+  "sac": {
+    "label": "Sac",
+    "description": "Permet de porter deux fois plus à chaque voyage."
+  },
+  "hache": {
+    "label": "Hache",
+    "description": "Outil de bûcheron.",
+    "effectText": "bois récolté à vitesse normale"
+  },
+  "pioche": {
+    "label": "Pioche",
+    "description": "Outil de mineur.",
+    "effectText": "or récolté à vitesse normale"
+  },
+  "hache-acier": {
+    "label": "Hache en acier",
+    "description": "Remplace la hache : le bois se récolte deux fois plus vite.",
+    "effectText": "bois récolté x2"
+  },
+  "pioche-acier": {
+    "label": "Pioche en acier",
+    "description": "Remplace la pioche : l'or se récolte deux fois plus vite.",
+    "effectText": "or récolté x2"
+  },
+  "bottes": {
+    "label": "Bottes",
+    "description": "Marcher plus vite."
+  },
+  "epee": {
+    "label": "Épée"
+  },
+  "armure-cuir": {
+    "label": "Armure en cuir"
+  },
+  "bouclier": {
+    "label": "Bouclier"
+  },
+  "fusil": {
+    "label": "Fusil"
+  },
+  "moto-vapeur": {
+    "label": "Moto à vapeur",
+    "description": "Une moto à vapeur propre aux perce-brume : elle accélère encore leurs déplacements, ne se retire pas et ne se donne pas."
+  }
+}

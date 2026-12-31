@@ -1,0 +1,50 @@
+NAME: "Goblins",
+NAMES: "Goblins",
+POSSESSIVE: "Goblin",
+DESC: 
+"Goblins, a small, chaotic creed of creatures said to be the corrupted forms of humans that had sworn fealty to the chaos Lord. Excels at herding and mob tactics, but are generally considered unpleasant to be around."
+",
+DESC_LONG:
+"The Descendants of humans who swore fealty to the Dark gods, they have been reduced in both size and intellect. they are however still a cunning creed of beasts, lurking across the world in hill and dale, having the greatest of love for forestry plains with access to rivers. They come in great hordes to ravage the lands, taking slaves for menial work or as a food source.
+The goblins are still rather devout to  the Chaos lords, having a preference for large shrines and temples. They have a love for meat and fruit, and a personal love of Dondorian and Cantor flesh. Their eyes are rather poor in daylight, and as such, they tend to prefer more darker streets. They are also rather competent at the art of farming fruit and herding wildlife, as well as crafting objects, though they are poor at manipulating metals. They are also poor miners as well, usually using slaves to mine as well as to forge tools for them.
+",
+
+ARMY_NAMES: [
+	"Shields of Vengeance",
+	"Host of Chaos",
+	"Legends of Lake Hoth",
+	"Chosen of Aminion",
+	"The Boyz",
+	"The Moster Hunters",
+	"The Unbreakables",
+	"The Vengence of Aminion",
+	"The Red Raiders",
+	"The Bane of Cantors", 
+	"The Dwarf Eaters",
+	"The Slayers of Children",
+	"The Deathbringers",
+	"The Mob",
+	"The Horde of Aminion",
+	"The Horde of Gnosh",
+	"The Conquerors of the Ethen Hills",
+	"The Whips of Aminion",
+
+],
+
+CHALLENGE: "Medium",
+
+PROS: [
+	"Rapid breeders",
+	"Decent fruit farmers",
+	"decent herders",
+	"fast soldier training",
+	"Decent crafters",
+],
+
+CONS: [
+	"relies of numbers in battle",
+	"Slavers",
+	"Wants large, grant shrines and temples.",
+	"poor miners and smiths",
+	"hates Dondorians, Tilapi, and Cantors",
+],

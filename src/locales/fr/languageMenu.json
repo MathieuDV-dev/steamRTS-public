@@ -1,0 +1,8 @@
+{
+  "_comment": "Le menu Échap > Langue…. Le nom de chaque langue vient de meta.json (écrit dans sa propre langue). Code : src/engine/languageMenu.ts.",
+  "entry": "Langue…",
+  "title": "Langue",
+  "text": "Choisissez la langue du jeu. Elle est mémorisée pour la prochaine fois.",
+  "item": "{{name}}",
+  "current": "{{name}}, langue actuelle"
+}

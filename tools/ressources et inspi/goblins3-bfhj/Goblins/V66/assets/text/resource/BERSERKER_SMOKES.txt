@@ -1,0 +1,3 @@
+NAME: "Berserker smokes",
+NAMES: "Berserker smokes",
+DESC: " A far more potent drug made by shamans, the drug making one a frightening form on the battlefield, numbing pain and making one more focused in combat. Makes one generally easier to hit in general however...",

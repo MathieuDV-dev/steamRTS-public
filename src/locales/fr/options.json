@@ -1,0 +1,22 @@
+{
+  "_comment": "Le panneau Échap > Options… (langue et volumes). channels : le nom de chaque canal de volume, lu après « Volume » (voir options/options.ts > VOLUME_CHANNELS). Code : src/engine/optionsMenu.ts et src/ui/OptionsDialog.tsx.",
+  "entry": "Options…",
+  "title": "Options",
+  "text": "Tab : passer d’une option à l’autre. Flèches haut et bas : parcourir le titre, l’explication et les options. Flèches gauche et droite : modifier une option. Échap : revenir au menu.",
+  "channels": {
+    "movement": "des pas",
+    "work": "du travail",
+    "effects": "des effets",
+    "cues": "des signaux sonores",
+    "ambience": "de l'ambiance",
+    "music": "de la musique"
+  },
+  "language": {
+    "label": "Langue"
+  },
+  "volume": {
+    "label": "Volume {{channel}}",
+    "off": "désactivé",
+    "level": "{{level}} sur {{max}}"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_comment": "Trading with partners (data/json/partners.json): menus and sentences read by NVDA. partners: each partner's name as it reads in a sentence (\"the metropolis\").",
+  "partners": {
+    "metropole": "the metropolis"
+  },
+  "entry": "Trade with {{partner}}…",
+  "title": "Trade with {{partner}}",
+  "partnerText": "{{partner}}, {{time}} away. Sells: {{sells}}. Buys for gold: {{buys}}.",
+  "sell": "Sell…",
+  "buy": "Buy…",
+  "convoys": "Convoys on the road ({{count}})…",
+  "convoysTitle": "Convoys on the road",
+  "noConvoy": "No convoy on the road.",
+  "convoyLine": "Convoy for {{partner}}: {{give}} for {{take}}. Back in {{time}}.",
+  "goodSell": "{{label}}: {{have}} in stock, {{price}} gold each",
+  "goodBuy": "{{label}}: {{have}} in stock, {{price}} gold each to buy",
+  "nothingToSell": "You have nothing to sell.",
+  "nothingToBuy": "This partner sells nothing.",
+  "lotsTitle": "{{label}}",
+  "lotSell": "Sell {{amount}} {{label}} for {{gold}} gold, back in {{time}}",
+  "lotBuy": "Buy {{amount}} {{label}} for {{gold}} gold, delivered in {{time}}",
+  "lotProblem": "{{lot}}. {{problem}}",
+  "noLot": "You cannot buy any right now: {{label}} costs more than your gold.",
+  "notBought": "{{partner}} does not buy {{label}}.",
+  "notSold": "{{partner}} does not sell {{label}}.",
+  "noStock": "Not enough {{label}} in stock.",
+  "noGold": "You need {{gold}} gold.",
+  "worthless": "{{amount}} {{label}} would earn nothing: the lot is too small.",
+  "sold": "Convoy left for {{partner}}: {{amount}} {{label}} to sell. It returns with {{gold}} gold in {{time}}.",
+  "bought": "Convoy left for {{partner}} with {{gold}} gold. It returns with {{amount}} {{label}} in {{time}}.",
+  "delivered": "The convoy from {{partner}} is back: {{items}}."
+}

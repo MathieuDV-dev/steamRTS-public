@@ -1,0 +1,27 @@
+{
+	"alwaysReturn": ["percebrume"],
+	"kinds": {
+		"histoire": { "mode": "scenario", "distance": [2, 2], "onWin": "returnAll", "cargo": ["units", "resources", "buildings"], "units": "any" },
+		"gisement": {
+			"mode": "deposit", "distance": [2, 6], "perWorker": 10,
+			"cargo": ["units"], "units": "workers",
+			"odds": { "start": 100, "success": -30, "failure": 10, "min": 5 }
+		},
+		"mission": {
+			"mode": "scenario", "distance": [3, 8], "onWin": "garrison",
+			"cargo": ["units", "resources", "buildings"], "units": "any",
+			"odds": { "start": 100, "success": -30, "failure": 10, "min": 5 }
+		},
+		"raid": {
+			"mode": "scenario", "distance": [2, 5], "onWin": "returnAll",
+			"cargo": ["units"], "units": "military", "requires": { "phase": 3 },
+			"odds": { "start": 100, "success": -30, "failure": 10, "min": 5 }
+		}
+	},
+	"searches": {
+		"histoire": { "kind": "histoire", "story": true, "seconds": 30 },
+		"pierre-petit": { "kind": "gisement", "resource": "stone", "amount": [80, 150], "seconds": 15 },
+		"pierre-grand": { "kind": "mission", "scenario": "carriere", "seconds": 25 },
+		"convoi": { "kind": "raid", "scenario": "convoi", "seconds": 25 }
+	}
+}

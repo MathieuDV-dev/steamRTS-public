@@ -1,0 +1,72 @@
+{
+  "seats": "{{n}} of {{max}}",
+  "hp_one": "{{count}} hit point",
+  "hp_other": "{{count}} hit points",
+  "hpOf_one": "{{count}} hit point out of {{max}}",
+  "hpOf_other": "{{count}} hit points out of {{max}}",
+  "nameLabel": "Group name (empty: default name)",
+  "row": {
+    "front": "front row",
+    "back": "back row"
+  },
+  "reach": {
+    "melee": "melee",
+    "ranged": "ranged",
+    "flying": "flying"
+  },
+  "combatPlace": "{{row}}, {{reach}}",
+  "join": {
+    "title": "Join which group?",
+    "none": "No other group to join.",
+    "item": "{{group}}, in {{cell}}, {{seats}}"
+  },
+  "swap": {
+    "title": "Swap {{name}} with whom?",
+    "text": "{{group}} is full.",
+    "item": "{{name}}, {{activity}}"
+  },
+  "destination": {
+    "title": "Where to send {{name}}?",
+    "none": "No group on this cell.",
+    "full": "{{group}}, full: swap with…",
+    "item": "{{group}}, {{seats}}",
+    "new": "New group"
+  },
+  "transfer": {
+    "title": "Transfer which unit?"
+  },
+  "rename": {
+    "title": "Rename the group"
+  },
+  "sheet": {
+    "title": "Sheet of {{name}}",
+    "selectGroup": "Select {{group}}",
+    "selectUnit": "Select this unit",
+    "objects_one": "{{count}} item: up and down arrows to browse.",
+    "objects_other": "{{count}} items: up and down arrows to browse.",
+    "noObjects": "No equipped item.",
+    "text": "{{name}}, in {{cell}}, {{activity}}. {{hp}}. In combat: {{place}}. {{summary}} {{objects}}",
+    "textGroup": "{{name}}, in {{group}}, in {{cell}}, {{activity}}. {{hp}}. In combat: {{place}}. {{summary}} {{objects}}"
+  },
+  "detail": {
+    "member": "{{name}}, {{place}}, {{hp}}",
+    "memberGear": "{{name}}, {{place}}, {{hp}}, equipped: {{gear}}",
+    "text": "{{parts}}. Enter on a unit: its sheet."
+  },
+  "actions": {
+    "join": "Join another group…",
+    "transfer": "Transfer a unit…",
+    "members": "See members…",
+    "rename": "Rename…",
+    "text": "{{units}}: {{names}}."
+  },
+  "units": {
+    "title": "My units",
+    "groups_one": "{{count}} group",
+    "groups_other": "{{count}} groups",
+    "singles_one": "{{count}} single unit",
+    "singles_other": "{{count}} single units",
+    "text": "{{groups}}, {{singles}}. Enter opens the line.",
+    "group": "{{parts}}. {{names}}."
+  }
+}

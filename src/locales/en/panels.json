@@ -1,0 +1,8 @@
+{
+  "time": "{{n}} s",
+  "paused": "PAUSED",
+  "noUnit": "No unit selected",
+  "buildings": "{{n}} bldg.",
+  "terrain": "{{letter}} {{label, lowercase}}",
+  "legend": "H camp · {{terrains}} · other letter = resource · digit + initial = units · frame = selected unit · dotted empty cell = unknown"
+}

@@ -1,0 +1,20 @@
+{
+  "names": {
+    "moveSpeed": "movement speed",
+    "workSpeed": "work speed",
+    "capacity": "carrying capacity",
+    "terrainPenalty": "terrain penalty",
+    "damage": "damage",
+    "attractiveness": "attractiveness",
+    "recruitSpeed": "recruitment speed"
+  },
+  "ignoresTerrain": "ignores terrain penalties",
+  "amountMul": "x{{value, num}}",
+  "amountAdd": "+{{value, num}}",
+  "amountSub": "{{value, num}}",
+  "modifier": "{{stat}} {{amount}}",
+  "explainMul": "{{source}}: x{{value, num}}",
+  "explainMulFor": "{{source}}: x{{value, num}} for {{resource}}",
+  "explainMod": "{{source}}: {{amount}}",
+  "explainModFor": "{{source}}: {{amount}} for {{resources}}"
+}

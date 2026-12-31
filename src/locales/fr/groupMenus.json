@@ -1,0 +1,73 @@
+{
+  "_comment": "Textes des menus des groupes : F2 sur un groupe, liste des unités (E), fiche d'une unité, groupe ouvert. Code : src/engine/groupMenus.ts. « Aller vers » et « Arrêter » viennent de menus.json.",
+  "seats": "{{n}} sur {{max}}",
+  "hp_one": "{{count}} point de vie",
+  "hp_other": "{{count}} points de vie",
+  "hpOf_one": "{{count}} point de vie sur {{max}}",
+  "hpOf_other": "{{count}} points de vie sur {{max}}",
+  "nameLabel": "Nom du groupe (vide : nom par défaut)",
+  "row": {
+    "front": "première ligne",
+    "back": "arrière"
+  },
+  "reach": {
+    "melee": "corps à corps",
+    "ranged": "à distance",
+    "flying": "volant"
+  },
+  "combatPlace": "{{row}}, {{reach}}",
+  "join": {
+    "title": "Rejoindre quel groupe ?",
+    "none": "Aucun autre groupe à rejoindre.",
+    "item": "{{group}}, en {{cell}}, {{seats}}"
+  },
+  "swap": {
+    "title": "Échanger {{name}} avec qui ?",
+    "text": "{{group}} est plein.",
+    "item": "{{name}}, {{activity}}"
+  },
+  "destination": {
+    "title": "Où envoyer {{name}} ?",
+    "none": "Aucun groupe sur cette case.",
+    "full": "{{group}}, plein : échanger avec…",
+    "item": "{{group}}, {{seats}}",
+    "new": "Nouveau groupe"
+  },
+  "transfer": {
+    "title": "Transférer quelle unité ?"
+  },
+  "rename": {
+    "title": "Renommer le groupe"
+  },
+  "sheet": {
+    "title": "Fiche de {{name}}",
+    "selectGroup": "Sélectionner {{group}}",
+    "selectUnit": "Sélectionner cette unité",
+    "objects_one": "{{count}} objet : flèches haut et bas pour les parcourir.",
+    "objects_other": "{{count}} objets : flèches haut et bas pour les parcourir.",
+    "noObjects": "Aucun objet équipé.",
+    "text": "{{name}}, en {{cell}}, {{activity}}. {{hp}}. Au combat : {{place}}. {{summary}} {{objects}}",
+    "textGroup": "{{name}}, dans {{group}}, en {{cell}}, {{activity}}. {{hp}}. Au combat : {{place}}. {{summary}} {{objects}}"
+  },
+  "detail": {
+    "member": "{{name}}, {{place}}, {{hp}}",
+    "memberGear": "{{name}}, {{place}}, {{hp}}, équipé : {{gear}}",
+    "text": "{{parts}}. Entrée sur une unité : sa fiche."
+  },
+  "actions": {
+    "join": "Rejoindre un autre groupe…",
+    "transfer": "Transférer une unité…",
+    "members": "Voir les membres…",
+    "rename": "Renommer…",
+    "text": "{{units}} : {{names}}."
+  },
+  "units": {
+    "title": "Mes unités",
+    "groups_one": "{{count}} groupe",
+    "groups_other": "{{count}} groupes",
+    "singles_one": "{{count}} unité seule",
+    "singles_other": "{{count}} unités seules",
+    "text": "{{groups}}, {{singles}}. Entrée ouvre la ligne.",
+    "group": "{{parts}}. {{names}}."
+  }
+}

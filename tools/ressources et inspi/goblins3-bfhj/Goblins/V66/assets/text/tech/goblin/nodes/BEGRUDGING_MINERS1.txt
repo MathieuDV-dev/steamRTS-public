@@ -1,0 +1,2 @@
+NAME: "Begrudging miners I",
+DESC: "Goblins aren't fans of mining to gain the planet's riches. Though lacking slaves to do the mining, the goblins (quite begrudgingly) learn how to more properly mine out the riches of the world.",

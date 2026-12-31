@@ -1,0 +1,298 @@
+ICON: 32->WITCH->1,
+RESOURCES: [WOOD,FURNITURE,LEATHER,],
+AREA_COSTS: [0.2,0,0,],
+FLOOR: DIRT,
+MINI_COLOR: 120_220_120,
+ITEMS: [
+	{
+		COSTS: [1,1,1,],
+		STATS: [0,0,0,],
+	},
+	{
+		COSTS: [3,4,8,],
+		STATS: [2.0,0,1,],
+	},
+	{
+		COSTS: [1,2,3,],
+		STATS: [1.0,3,0,],
+	},
+],
+WORK: {
+	SHIFT_OFFSET: 0.225,
+	SOUND: work->Machine*,
+	ACCIDENTS_PER_YEAR: 0.0025,
+	FULFILLMENT: 1.0,
+},
+INDUSTRIES: [
+	{
+		INDUSTRY: {
+			IN: {
+				WOOD: 2.0,
+				LEATHER: 1,
+			},
+			OUT: {
+				ARMOUR_WOOD_MASK: 1.0,
+			},
+		},
+	},
+
+	{
+		INDUSTRY: {
+			IN: {
+				METAL: 2.0,
+				LEATHER: 3.0,
+			},
+			OUT: {
+				ARMOUR_METAL_MASK: 0.5,	
+			},
+		},
+	},
+
+	{
+		INDUSTRY: {
+			IN: {
+				OPIATES: 2.0,
+			},
+			OUT: {
+				COMBAT_SMOKES: 1.0,
+			},
+		},
+	},
+
+	{
+		INDUSTRY: {
+			IN: {
+				COMBAT_SMOKES: 1.0,
+				OPIATES: 3.0,
+			},
+			OUT: {
+				BERSERKER_SMOKES: 0.5,
+			},
+		},
+	},
+
+	{
+		INDUSTRY: {
+			IN: {
+				FRUIT: 5.0,
+				WOOD: 0.5,
+			},
+			OUT: {
+				ARMOUR_WAR_PAINT: 1.0,
+			},
+		},
+	},
+],
+ENVIROMENT_EMIT: {
+	DREAD: {
+		VALUE: 0.4,
+		RADIUS: 2.0,
+	},
+},
+SPRITES: {
+	MAIN_MACHINE_COMBO: [
+		{
+			SHADOW_LENGTH: 12,
+			FRAMES: [
+				REFINER: 6,
+			],
+		},
+		{
+			SHADOW_LENGTH: 12,
+			FRAMES: [
+				REFINER: 6,
+			],
+		},
+		{
+			SHADOW_LENGTH: 12,
+			COLOR: [
+				247_208_158,
+			],
+			FRAMES: [
+				REFINER: 3,
+			],
+		},
+	],
+	MAIN_MACHINE_COMBO_TOP: [
+		{
+			FRAMES: [
+				
+			],
+		},
+		{
+			FRAMES: [
+				REFINER: 7,
+			],
+		},
+	],
+	MAIN_MACHINE_COMBO_TOP_MACHINE: [
+		{
+			FRAMES: [],
+		},
+		{
+			FRAMES: [],
+		},
+		{
+			SHADOW_LENGTH: 1,
+			FPS: 10,
+			FRAMES: [
+				MECH2: 0,
+				MECH2: 1,
+				MECH2: 2,
+				MECH2: 3,
+				MECH2: 4,
+				MECH2: 5,
+			],
+		},
+	],
+	STORAGE_1X1: [
+		{
+			SHADOW_LENGTH: 1,
+			ROTATES: true,
+			FRAMES:[
+				STORAGEx3: 1,
+			],
+		},
+		{
+			SHADOW_LENGTH: 1,
+			ROTATES: true,
+			FRAMES:[
+				STORAGEx3: 4,
+			],
+		},
+		{
+			SHADOW_LENGTH: 1,
+			ROTATES: true,
+			FRAMES:[
+				STORAGEx3: 7,
+			],
+		},
+	],
+	MACHINE_1X1: [
+		{
+			SHADOW_LENGTH: 4,
+			ROTATES: true,
+			FRAMES: [
+				STORAGE: 1,
+				STORAGE: 5,
+				STORAGE: 10,
+			],
+		},
+		{
+			SHADOW_LENGTH: 4,
+			ROTATES: true,
+			FRAMES: [
+				STORAGE: 1,
+				STORAGE: 5,
+				STORAGE: 10,
+			],
+		},
+		{
+			SHADOW_LENGTH: 4,
+			ROTATES: true,
+			FPS: 12,
+			FRAMES: [
+				MECH_WORK: 8,
+				MECH_WORK: 9,
+			],
+		},
+	],
+
+	WORK_1X1: [
+		{
+			SHADOW_HEIGHT: 5,
+			ROTATES: true,
+			FPS: 8,
+			CIRCULAR: true,
+			FRAMES:[
+				MECH_WORK: 0,
+				MECH_WORK: 1,
+				MECH_WORK: 2,
+				MECH_WORK: 3,
+			],
+		},
+	],
+	CONVEYOR_1X1: [
+		{
+			SHADOW_LENGTH: 5,
+			ROTATES: true,
+			FPS: 12,
+			FRAMES:[
+				MECH_CONVEYOR: 3,
+			],
+		},
+	],
+	MISC_BELOW_1X1: [
+		{
+			SHADOW_LENGTH: 1,
+			TINT: true,
+			ROTATES: false,
+			FRAMES: [
+				STORAGE: 5,
+				STORAGE: 6,
+				STORAGE: 8,
+			],
+		},
+	],
+	MISC_ABOVE_1X1: [
+		{
+			SHADOW_LENGTH: 5,
+			TINT: true,
+			ROTATES: false,
+			FRAMES: [
+				WORK: 28,
+				WORK: 29,
+				STORAGE: 0,
+				STORAGE: 1,
+				STORAGE: 2,
+				STORAGE: 10,
+			],
+		},
+	],
+
+	TABLE_COMBO: {
+		SHADOW_LENGTH: 0,
+		SHADOW_HEIGHT: 5,
+		FRAMES: [
+			COMBO_TABLES:1,
+			COMBO_TABLES:8,
+		],
+	
+	},
+	STORAGE_IN_1X1: {
+		SHADOW_LENGTH: 3,
+		SHADOW_HEIGHT: 0,
+		FRAMES: [
+			STORAGE:1,
+			STORAGE:5,
+		],
+	},
+	NICKNACK_TOP_1X1: [
+		{
+			FRAMES:[
+				
+			],
+		},
+		{
+			FRAMES:[
+				
+			],
+		},
+		{
+			FRAMES:[
+				
+			],
+		},
+	],
+	NICKNACK_BOTTOM_1X1: {
+		ROTATES: false,
+		SHADOW_LENGTH: 3,
+		SHADOW_HEIGHT: 0,
+		FRAMES: [
+			TOP: 0,
+			TOP: 1,
+			ANIMAL: 0,
+			ANIMAL: 1,
+		],
+	},
+},

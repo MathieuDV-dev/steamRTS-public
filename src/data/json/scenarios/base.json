@@ -1,0 +1,109 @@
+{
+	"_comment": "L'id du scénario est le nom du fichier. Cases : lettre = colonne, chiffre = ligne (C3). Carte A1-C8 (width x height). discovered : cases CONNUES au départ (zones \"A1:C5\" ou cases \"C3\") ; toutes les autres sont inconnues et se découvrent quand une unité y entre. veils : vapeur des cases inconnues (types dans data/json/veils.json) ; defaultVeil : vapeur des autres cases inconnues. exploration.radius : cases autour qui se découvrent aussi (0 = seulement celle où l'unité entre). terrain : zones posées sur la carte (types dans data/json/terrains.json) : rivière A1-A2, champ fertile A3 (les fermes s'y construisent), forêt C1-C3, rivière C7 (cachée sous la vapeur). fertility : ce que donne chaque ferme sur CETTE carte. objectives : la liste des objectifs (types : build, survive, stock, recruit, defeat, reach, signal ; voir ../../docs/OBJECTIFS.md) et victory : \"all\" = il faut tous les accomplir, \"any\" = un seul suffit. rewards : appliquées quand les objectifs sont atteints (types : income, joker). next : scénario suivant ; sinon retour à returnTo. Les TEXTES lus par le joueur (noms, descriptions…) ne sont pas ici : ils sont dans src/locales/<langue>/scenarios.json.",
+	"width": 3,
+	"height": 5,
+	"town": "C3",
+	"discovered": [
+		"A1:C5"
+	],
+	"veils": [
+		{
+			"kind": "vapeur-epaisse",
+			"cells": [
+				"C5"
+			]
+		}
+	],
+	"defaultVeil": "vapeur-legere",
+	"exploration": {
+		"radius": 0
+	},
+	"fertility": {
+		"food": "potato",
+		"perFarm": 1
+	},
+	"terrain": [
+		{
+			"id": "riviere",
+			"kind": "riviere",
+			"name": "Rivière",
+			"cells": [
+				"A1",
+				"A2"
+			]
+		},
+		{
+			"id": "champ",
+			"kind": "champ",
+			"name": "Champ fertile",
+			"cells": [
+				"A3"
+			]
+		}
+	],
+	"tiles": [
+		{
+			"id": "mine",
+			"cell": "B2"
+		},
+		{
+			"id": "embuscade-1",
+			"cell": "C4",
+			"event": "attaque-loups",
+			"trigger": "pass",
+			"always": true,
+			"unique": false,
+			"chance": 100
+		},
+		{
+			"id": "x",
+			"cell": "C5",
+			"event": "first-vapeur-epaisse",
+			"unique": true
+		}
+	],
+	"resources": [
+		{
+			"id": "mine-or",
+			"kind": "gold",
+			"cell": "B2",
+			"amount": 100
+		},
+		{
+			"id": "bois",
+			"kind": "wood",
+			"cell": "C2",
+			"amount": 100
+		}
+	],
+	"units": {
+		"ouvrier": 2,
+		"fantassin": 2,
+		"garreth": 1,
+		"percebrume": 1
+	},
+	"objectives": [
+		{
+			"type": "build",
+			"building": "ferme",
+			"count": 1
+		},
+		{
+			"type": "build",
+			"building": "guilde-explorateurs",
+			"count": 1
+		}
+	],
+	"victory": "all",
+	"events": [
+		{
+			"id": "loups-1",
+			"event": "attaque-loups",
+			"at": 999999930
+		}
+	],
+	"rewards": [],
+	"next": "tuto-combat",
+	"nextBy": "expedition",
+	"returnTo": "base"
+}

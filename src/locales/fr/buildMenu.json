@@ -1,0 +1,20 @@
+{
+  "_comment": "Menu Construire (touche B) : catégories puis bâtiments ; chaque catégorie ouvre un sous-menu. Code : src/engine/buildMenu.ts et src/engine/systems/construction.ts.",
+  "title": "{{name}} construit",
+  "text": "Choisir une catégorie. Entrée ou flèche droite : ouvrir. Échap ou flèche gauche : revenir.",
+  "categoryText": "Choisir un bâtiment. Entrée : construire. Échap ou flèche gauche : revenir.",
+  "item": "{{label}}, {{cost}}",
+  "problem": "{{label}}. {{problem}}",
+  "missing": "Il manque {{items}}.",
+  "noSlot": "Limite maximum atteinte pour la taille de ce campement.",
+  "noSite": "Aucun lieu accessible pour construire : {{building, lowercase}}. Il faut : {{sites}}.",
+  "start": "{{name}} part construire : {{label, lowercase}}, {{used}} sur {{limit}}. Trajet : {{travel}}, puis {{duration}} de travail.",
+  "started": "{{name}} commence à construire : {{label, lowercase}}.",
+  "activityWalking": "va construire : {{label, lowercase}}",
+  "categories": {
+    "ressources": "Ressources",
+    "militaire": "Militaire",
+    "other": "Autres",
+    "soins": "Soins"
+  }
+}

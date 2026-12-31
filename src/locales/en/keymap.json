@@ -1,0 +1,166 @@
+{
+  "title": "Keyboard shortcuts",
+  "text_one": "{{count}} shortcut. Up and down arrows to browse them, Escape to close.",
+  "text_other": "{{count}} shortcuts. Up and down arrows to browse them, Escape to close.",
+  "line": "{{shown}}: {{label}}",
+  "bindings": {
+    "move-8": {
+      "shown": "Up arrow or 8",
+      "label": "move the unit one cell to the north"
+    },
+    "move-2": {
+      "shown": "Down arrow or 2",
+      "label": "move the unit one cell to the south"
+    },
+    "move-4": {
+      "shown": "Left arrow or 4",
+      "label": "move the unit one cell to the west"
+    },
+    "move-6": {
+      "shown": "Right arrow or 6",
+      "label": "move the unit one cell to the east"
+    },
+    "move-7": {
+      "shown": "7 on the numeric keypad",
+      "label": "move the unit one cell to the northwest"
+    },
+    "move-9": {
+      "shown": "9 on the numeric keypad",
+      "label": "move the unit one cell to the northeast"
+    },
+    "move-1": {
+      "shown": "1 on the numeric keypad",
+      "label": "move the unit one cell to the southwest"
+    },
+    "move-3": {
+      "shown": "3 on the numeric keypad",
+      "label": "move the unit one cell to the southeast"
+    },
+    "cell": {
+      "shown": "5 on the numeric keypad",
+      "label": "describe the selected unit's cell"
+    },
+    "select-prev": {
+      "shown": "Alt + left arrow",
+      "label": "select the previous unit"
+    },
+    "select-next": {
+      "shown": "Alt + right arrow",
+      "label": "select the next unit"
+    },
+    "place-prev": {
+      "shown": "Alt + up arrow",
+      "label": "read the previous place: camp, resources, fertile field (G to send the unit there)"
+    },
+    "place-next": {
+      "shown": "Alt + down arrow",
+      "label": "read the next place: camp, resources, fertile field (G to send the unit there)"
+    },
+    "cursor": {
+      "shown": "Alt + P",
+      "label": "cursor mode: browse the map cell by cell, even when paused (arrows to move, 5 for details, Escape to leave)"
+    },
+    "deselect": {
+      "shown": "Backspace",
+      "label": "deselect the unit"
+    },
+    "harvest": {
+      "shown": "R",
+      "label": "gather: here if the unit is on a resource, otherwise choose which one"
+    },
+    "goto": {
+      "shown": "G",
+      "label": "go to a place: camp, resources, fertile field"
+    },
+    "build": {
+      "shown": "B",
+      "label": "build (at the camp, or at the fertile field for a farm)"
+    },
+    "equip": {
+      "shown": "U",
+      "label": "upgrades: a purchase equips every unit of the type, present and future"
+    },
+    "stop": {
+      "shown": "S",
+      "label": "stop the unit"
+    },
+    "recruit": {
+      "shown": "N",
+      "label": "recruit a unit at the camp (a worker for example), without having to select a unit"
+    },
+    "stock": {
+      "shown": "I",
+      "label": "resources, population and jokers"
+    },
+    "inventory": {
+      "shown": "V",
+      "label": "inventory of the selected unit: items, levels, damage, defense"
+    },
+    "sheet": {
+      "shown": "C",
+      "label": "sheet of the selected unit or group: health, equipment, story"
+    },
+    "buildings": {
+      "shown": "M",
+      "label": "list of buildings: how many are built, and the sheet of each"
+    },
+    "quick-inventory": {
+      "shown": "X",
+      "label": "quickly read the selected unit's inventory: what it carries and its equipment"
+    },
+    "objective": {
+      "shown": "O",
+      "label": "objective of the map"
+    },
+    "look": {
+      "shown": "L",
+      "label": "read the map: points of interest and terrain"
+    },
+    "units": {
+      "shown": "E",
+      "label": "list of my units"
+    },
+    "time": {
+      "shown": "T",
+      "label": "elapsed time"
+    },
+    "flows": {
+      "shown": "F",
+      "label": "resource flows"
+    },
+    "journal": {
+      "shown": "J",
+      "label": "message log"
+    },
+    "keys": {
+      "shown": "H",
+      "label": "this list of keys"
+    },
+    "pause": {
+      "shown": "Space",
+      "label": "pause or resume: during the pause, you can give orders"
+    },
+    "plan": {
+      "shown": "P",
+      "label": "pending orders (those given during the pause)"
+    },
+    "undo": {
+      "shown": "Z",
+      "label": "undo the last order given during the pause"
+    }
+  },
+  "global": {
+    "F1": {
+      "shown": "F1",
+      "label": "help depending on the situation (press again to close)"
+    },
+    "F2": {
+      "shown": "F2",
+      "label": "action menu of the selected unit"
+    },
+    "Escape": {
+      "shown": "Escape",
+      "label": "close the open window, otherwise leave cursor mode, otherwise the game menu: save, load"
+    }
+  }
+}

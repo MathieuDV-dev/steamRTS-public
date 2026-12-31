@@ -1,0 +1,83 @@
+{
+  "intro": "Prototype jouable au clavier. Aucune unité n'est sélectionnée : Alt + flèche droite pour en choisir une. F1 : aide. F2 : menu des actions. Échap : menu du jeu.",
+  "words": {
+    "front": "première ligne",
+    "back": "arrière",
+    "melee": "corps à corps (ne vise que la première ligne ennemie)",
+    "ranged": "à distance (vise toutes les lignes ennemies)",
+    "flying": "volant (vise toutes les lignes ennemies)"
+  },
+  "noSelection": {
+    "title": "Aide : aucune unité sélectionnée",
+    "sections": [
+      {
+        "heading": "Situation",
+        "lines": [
+          "Aucune unité n'est sélectionnée.",
+          "Alt + flèche droite ou gauche : sélectionner l'unité suivante ou précédente.",
+          "E : lister toutes vos unités et ce qu’elles font.",
+          "F2 : menu des actions (il faut d’abord sélectionner une unité)."
+        ]
+      }
+    ]
+  },
+  "unit": {
+    "title": "Aide : {unit}",
+    "sections": [
+      {
+        "heading": "Cette unité : {unitLabel}",
+        "lines": [
+          "{unitHelp}",
+          "{unit} est en {cell}{where}.",
+          "{Il} construit : {il} ne peut rien faire d’autre. S arrête la construction et rembourse son coût.",
+          "{Il} récolte en allers-retours. S l’arrête.",
+          "{Il} est en déplacement. S l’arrête après son pas en cours.",
+          "R : récolter ici, avec des allers-retours au campement.",
+          "R : choisir une ressource à récolter.",
+          "B : construire ({il} est sur le campement), ou F2 puis C.",
+          "B : choisir un bâtiment à construire : {il} ira tout seul sur place.",
+          "G : aller vers le campement, la mine, le bois…"
+        ]
+      },
+      {
+        "heading": "Caractéristiques",
+        "lines": [
+          "Au combat : {row}, {reach}.",
+          "Capacité de portage : {capacity}. Vitesse de travail : x{speed}.",
+          "Équipé : {tools}.",
+          "Aucun outil équipé.",
+          "Améliorations possibles : {toolsToBuy}. U : les acheter, pour toutes les unités de ce type."
+        ]
+      },
+      {
+        "heading": "Menu des actions",
+        "lines": [
+          "F2 : ouvre le menu qui ne propose que les actions possibles maintenant. Flèches haut et bas pour lire, Entrée pour valider.",
+          "Dans ce menu, une lettre lance l’action directement : F2 puis R, A, C, E ou S."
+        ]
+      }
+    ]
+  },
+  "general": {
+    "sections": [
+      {
+        "heading": "Touches générales",
+        "lines": [
+          "F1 : cette aide. F2 : menu d’actions de l’unité. Échap : ferme la fenêtre ouverte, ou ouvre le menu du jeu (sauvegarder, charger).",
+          "Alt + flèche droite ou gauche : changer d’unité. Alt + flèche haut ou bas : lire les lieux (campement, ressources, champ fertile). Retour arrière : désélectionner.",
+          "Pavé numérique ou flèches : se déplacer d’une case (8 nord, 2 sud, 4 ouest, 6 est ; diagonales : 7, 9, 1, 3). 5 : décrire la case.",
+          "I : ressources, population et jokers. O : objectif. L : lire la carte. E : unités. T : temps.",
+          "V : inventaire de l’unité (menu). X : lecture rapide de ce qu’elle porte et de son équipement. H : liste de toutes les touches.",
+          "U : améliorations (un achat équipe toutes les unités du type). N : recruter une unité au campement. C : fiche de l’unité (vie, équipement, histoire). M : liste des bâtiments et leurs fiches. F : tableau des flux de ressources. J : historique du journal. Espace : pause."
+        ]
+      },
+      {
+        "heading": "Pendant un combat",
+        "lines": [
+          "Attaquer ou Défendre, puis choisir la cible si plusieurs sont à portée.",
+          "J : journal du combat, ligne par ligne, le plus récent d’abord. E : liste des ennemis. A : liste de vos troupes. Échap : revenir au combat."
+        ]
+      }
+    ]
+  }
+}

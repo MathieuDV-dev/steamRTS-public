@@ -1,0 +1,80 @@
+{
+	"_comment": "MÉMOIRE DE L'HISTOIRE. choices : des choix à plusieurs options (une loi, un fork d'histoire). default : l'option retenue tant que rien n'est choisi (une loi « non » au départ). locked : true = une fois fait, le choix ne se réécrit plus. Une option peut avoir des modifiers { stat, op, value, units?, resources? } (les mêmes que pour un objet ou un bâtiment, voir engine/systems/stats.ts) : ils sont actifs tant que l'option est retenue. Une statistique sans « units » vaut pour tout le monde ; « attractiveness » et « recruitSpeed » ne dépendent d'aucune unité. scores : des jauges qui dérivent (start, min, max facultatifs). On les change avec les effets { type: setChoice } et { type: addScore } (choix d'un dialogue, récompense) et on les lit avec une condition `if` (voir engine/systems/conditions.ts). Les TEXTES lus par le joueur sont dans src/locales/<langue>/story.json. Voir ../docs/HISTOIRE.md.",
+	"choices": {
+		"heures-sup": {
+			"default": "non",
+			"options": {
+				"non": {},
+				"oui": {
+					"modifiers": [
+						{
+							"stat": "workSpeed",
+							"op": "mul",
+							"value": 1.25,
+							"units": [
+								"ouvrier"
+							]
+						},
+						{
+							"stat": "attractiveness",
+							"op": "add",
+							"value": -0.5
+						}
+					]
+				}
+			}
+		},
+		"levee-en-masse": {
+			"default": "non",
+			"options": {
+				"non": {},
+				"oui": {
+					"modifiers": [
+						{
+							"stat": "recruitSpeed",
+							"op": "mul",
+							"value": 2
+						},
+						{
+							"stat": "attractiveness",
+							"op": "add",
+							"value": -1
+						}
+					]
+				}
+			}
+		},
+		"garreth": {
+			"locked": true,
+			"options": {
+				"daemon": {},
+				"robot": {}
+			}
+		},
+		"percebrume-demasque": {
+			"options": {
+				"oui": {}
+			}
+		},
+		"dispensaire": {
+			"options": {
+				"oui": {}
+			}
+		},
+		"rebouteux-bandits": {
+			"options": {
+				"vaincus": {}
+			}
+		}
+	},
+	"scores": {
+		"demon": {
+			"start": 0,
+			"min": 0
+		},
+		"tech": {
+			"start": 0,
+			"min": 0
+		}
+	}
+}

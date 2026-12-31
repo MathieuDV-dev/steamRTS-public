@@ -1,0 +1,2 @@
+NAME: " Slavery 1",
+DESC: "Using the ol' beating and sword technique seems to not have the best results. Perhaps using that 'carrot and stick' method the garthini use may be more useful? Increases submission.",

@@ -1,0 +1,3 @@
+NAME: "Metal mask",
+NAMES: "Metal masks",
+DESC: "A Sturdy sheet of metal, forged and etched by Shamans to be worn by elite goblin berserkers. Not only does it provide better face protection than a wooden mask, it also fills one with boosted confidence as well. It also makes one less likely to take a arrow straight to the eye as well.",

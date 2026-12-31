@@ -1,0 +1,19 @@
+{
+  "_comment": "Réglages généraux. Toute clé qui commence par _ est ignorée (JSON n'a pas de commentaires). audio.sampleEnvironments : environnements (local, preprod, prod : voir src/environment.ts) où les sons venant de fichiers audio sont joués ; les bips synthétisés jouent partout.",
+  "cheats": true,
+  "startScenario": "base",
+  "startStock": { "gold": 200, "wood": 200 },
+  "startJokers": { "viande": 5, "cadeau": 1, "contrebandier": 1 },
+  "tickMs": 200,
+  "timeScale": 1,
+  "_time": "Échelle de temps : hoursPerSecond = heures de jeu par seconde réelle (3 : 1 jour = 8 s) ; daysPerDistance = jours de trajet pour 1 de distance (1 : distance 2 = 2 jours = 16 s). Voir engine/systems/distance.ts et docs/PASSAGE DU TEMPS.md.",
+  "time": { "hoursPerSecond": 3, "daysPerDistance": 1 },
+  "pauseWhileMenuOpen": true,
+  "moveSeconds": 2,
+  "_permadeath": "true : une unité ordinaire tombée à 0 point de vie meurt. false : elle se relève à 1. Un héros se relève toujours à 1.",
+  "combat": { "variance": 0.25, "defendFactor": 0.5, "rows": { "front": 3, "back": 2 }, "permadeath": true },
+  "autosave": { "everySeconds": 120, "slots": 3 },
+  "logMax": 500,
+  "audio": { "enabled": true, "volume": 0.15, "sampleVolume": 0.6, "hearOnlySelected": false, "hearRange": 4, "musicVolume": 0.4, "sampleEnvironments": ["preprod", "prod"] },
+  "speak": { "arrive": false, "gathered": false, "deposit": false, "depleted": false, "built": false, "income": false, "save": false }
+}

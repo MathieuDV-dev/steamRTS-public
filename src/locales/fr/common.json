@@ -1,0 +1,17 @@
+{
+  "listSeparator": ", ",
+  "and": "{{items, list}}",
+  "or": "{{items, list(type: disjunction)}}",
+  "amountOf": "{{amount}} {{label}}",
+  "amountOfLower": "{{amount}} {{label, lowercase}}",
+  "missing": "{{label}} : il manque {{items}}.",
+  "continue": "Continuer",
+  "seconds_one": "{{count}} seconde",
+  "seconds_other": "{{count}} secondes",
+  "noUnits": "Vous n'avez aucune unité.",
+  "noUnitSelected": "Aucune unité sélectionnée.",
+  "noUnitSelectedHint": "Aucune unité sélectionnée. Alt + flèche droite ou gauche pour en choisir une.",
+  "mapEdge": "Bord de la carte.",
+  "unknownCells_one": "{{count}} case inconnue",
+  "unknownCells_other": "{{count}} cases inconnues"
+}

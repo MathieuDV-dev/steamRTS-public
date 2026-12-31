@@ -1,0 +1,12 @@
+{
+  "riviere": {
+    "label": "Rivière",
+    "blockedText": "La rivière est infranchissable à pied. Il faudra un pont."
+  },
+  "champ": {
+    "label": "Champ fertile"
+  },
+  "foret": {
+    "label": "Forêt"
+  }
+}

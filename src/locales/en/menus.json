@@ -1,0 +1,67 @@
+{
+  "purse": "Gold {{gold}}, wood {{wood}}.",
+  "goTo": {
+    "title": "Go to",
+    "none": "No other place.",
+    "item": "{{place}}, {{cell}}, {{duration}}"
+  },
+  "harvest": {
+    "title": "Gather where?",
+    "none": "No resource to gather.",
+    "line": "{{name}}, {{cell}}, {{amount}} {{label}} left",
+    "lineHere": "{{name}}, {{cell}}, {{amount}} {{label}} left, at the camp, {{rate, num}} {{label}} per minute",
+    "lineAway": "{{name}}, {{cell}}, {{amount}} {{label}} left, {{duration}} from the camp, {{rate, num}} {{label}} per minute"
+  },
+  "build": {
+    "title": "Build",
+    "item": "{{label}}: {{cost}}, {{duration}}, slot {{n}} of {{max}}",
+    "itemEffects": "{{label}}: {{cost}}, {{duration}}, slot {{n}} of {{max}}. {{effects}}"
+  },
+  "recruit": {
+    "title": "Recruit",
+    "item": "{{label}}: {{details}}",
+    "itemMods": "{{label}}: {{details}} ({{mods}})",
+    "sheets": "Read a unit sheet…",
+    "waiting_one": "{{count}} recruit in progress.",
+    "waiting_other": "{{count}} recruits in progress."
+  },
+  "equipUnit": {
+    "title": "Equip a tool",
+    "cannot": "{{name}} cannot use tools.",
+    "item": "{{label}}: {{cost}} ({{effects}})"
+  },
+  "upgrades": {
+    "title": "Upgrades",
+    "item": "{{label}}: {{cost}} ({{effects}}), for: {{who}}",
+    "owned": "Acquired: {{items}}.",
+    "none": "No upgrade to buy for now.",
+    "plannerReset": "Orders already given remain valid, but Z can no longer undo them."
+  },
+  "actions": {
+    "noTitle": "Actions",
+    "title": "Actions of {{name}}",
+    "stopBuild": "Stop building (cost refunded)",
+    "harvestHere": "Gather here: {{name}}",
+    "harvest": "Gather…",
+    "goTo": "Go to…",
+    "build": "Build…",
+    "upgrades": "Upgrades…",
+    "recruit": "Recruit…",
+    "stop": "Stop"
+  },
+  "game": {
+    "title": "Game menu",
+    "resume": "Resume game",
+    "save": "Save…",
+    "saveTitle": "Save the game",
+    "saveLabel": "Save name",
+    "load": "Load…"
+  },
+  "load": {
+    "title": "Load a save",
+    "recent": "Most recent first.",
+    "none": "No saves.",
+    "duration": "{{min}} min {{sec}} s",
+    "item": "{{name}}, {{scenario}}, {{duration}} of play, on {{date}}"
+  }
+}

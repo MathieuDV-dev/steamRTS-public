@@ -1,0 +1,2 @@
+NAME: "Farming gobbos I",
+DESC: "Goblins are generally good at farming fruits from both trees and from fields. They can however be improved upon, and perhaps a number of the techniques can be done to other forms of edible plants too.",

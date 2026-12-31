@@ -1,0 +1,11 @@
+{
+  "vapeur-legere": {
+    "label": "light steam",
+    "announce": "unknown cell"
+  },
+  "vapeur-epaisse": {
+    "label": "thick steam",
+    "announce": "thick steam",
+    "blockedText": "Thick steam blocks the way."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "direction": {
+    "n": "to the north",
+    "ne": "to the northeast",
+    "e": "to the east",
+    "se": "to the southeast",
+    "s": "to the south",
+    "sw": "to the southwest",
+    "w": "to the west",
+    "nw": "to the northwest"
+  },
+  "unknownCell": "unknown cell",
+  "attention": "Warning, {{groups}}.",
+  "unknownWhere": "{{what}} {{directions}}",
+  "dissipate": {
+    "more_one": "{{list}} and {{count}} other",
+    "more_other": "{{list}} and {{count}} others",
+    "many": "over {{n}} cells: {{list}}",
+    "one": "in {{list}}",
+    "what": "the {{label}}",
+    "fallbackLabel": "steam",
+    "line": "{{what, capitalize}} dissipates {{where}}."
+  },
+  "veilBlocked": "{{cell}}: {{label}}, the way is blocked.",
+  "blocked": "{{cell}} is impassable.",
+  "hiddenFound": "Cell {{cell}} discovered: {{terrain, lowercase}}. {{text}}",
+  "noRoute": "No path leads to {{cell}}.",
+  "newCell": "New cell discovered. {{cell}}.",
+  "around_one": "{{count}} surrounding cell is also discovered.",
+  "around_other": "{{count}} surrounding cells are also discovered.",
+  "arrive": "{{name}} arrives in {{cell}}."
+}

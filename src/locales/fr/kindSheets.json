@@ -1,0 +1,29 @@
+{
+  "_comment": "Textes des fiches d'un TYPE d'unité (menu Recruter) et d'un bâtiment (touche M), et de la touche C. Code : src/engine/kindSheets.ts. La place au combat vient de help.json > words.",
+  "title": "Fiche : {{label}}",
+  "hp_one": "{{count}} point de vie",
+  "hp_other": "{{count}} points de vie",
+  "unit": {
+    "recruit": "Recruter",
+    "text": "{{label}}. {{hp}}, {{attack}} de dégâts de base. Au combat : {{place}}. Prix : {{cost}}. Population : {{food}}.",
+    "textTime": "{{label}}. {{hp}}, {{attack}} de dégâts de base. Au combat : {{place}}. Prix : {{cost}}, recrutement en {{duration}}. Population : {{food}}."
+  },
+  "units": {
+    "title": "Fiches des unités",
+    "text": "Entrée ouvre la fiche : caractéristiques et histoire.",
+    "none": "Aucune unité à recruter."
+  },
+  "building": {
+    "text": "{{label}}. {{built}} construit sur {{max}}. Coût : {{cost}}, construction en {{duration}}."
+  },
+  "buildings": {
+    "title": "Bâtiments",
+    "text": "Entrée ouvre la fiche : coût, effets et histoire.",
+    "none": "Aucun bâtiment sur cette carte.",
+    "item": "{{label}}, {{built}} sur {{max}}"
+  },
+  "selected": {
+    "title": "Fiche",
+    "none": "Aucune unité sélectionnée. Alt + flèche droite ou gauche pour en choisir une, ou E pour la liste."
+  }
+}

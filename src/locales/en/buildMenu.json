@@ -1,0 +1,20 @@
+{
+  "_comment": "Build menu (B key): categories then buildings; each category opens a submenu. Code: src/engine/buildMenu.ts and src/engine/systems/construction.ts.",
+  "title": "{{name}} is building",
+  "text": "Choose a category. Enter or right arrow: open. Escape or left arrow: go back.",
+  "categoryText": "Choose a building. Enter: build. Escape or left arrow: go back.",
+  "item": "{{label}}, {{cost}}",
+  "problem": "{{label}}. {{problem}}",
+  "missing": "Missing {{items}}.",
+  "noSlot": "Maximum reached for the size of this camp.",
+  "noSite": "No reachable place to build: {{building, lowercase}}. It needs: {{sites}}.",
+  "start": "{{name}} heads out to build: {{label, lowercase}}, {{used}} of {{limit}}. Trip: {{travel}}, then {{duration}} of work.",
+  "started": "{{name}} starts building: {{label, lowercase}}.",
+  "activityWalking": "is going to build: {{label, lowercase}}",
+  "categories": {
+    "ressources": "Resources",
+    "militaire": "Military",
+    "other": "Other",
+    "soins": "Care"
+  }
+}

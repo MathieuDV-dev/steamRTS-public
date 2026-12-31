@@ -1,0 +1,2 @@
+NAME: "Farming Gobbos III",
+DESC: "Taking the knowledge from farming and animal herding, goblins have used such notions to not only make herding the grubs easier and better opiate and cotton yield more crops, but also make the foods made to feed the population be healthier as well. Who knew dirt was apposed to be WASHED off before preparing the meal?",

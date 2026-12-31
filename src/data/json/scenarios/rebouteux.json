@@ -1,0 +1,22 @@
+{
+	"_comment": "« Le rebouteux » (carte Arcweave). Atteint par EXPÉDITION depuis la phase 2 de la base : 2 x 2 cases, sans unité propre (celles qu'on envoie arrivent au campement A1). Un groupe de civils affamés a fui des bandits. Déroulé : intro (1 s) → attaque de bandits (10 s ; joker « contrebandier » possible) → si on gagne, par le combat OU par le joker, le choix `rebouteux-bandits` passe à « vaincus » et l'évènement `rebouteux-traces` annonce des traces au sud → une unité qui arrive en B2 trouve le rebouteux → victoire. Si on fuit ou si on perd, les bandits reviennent toutes les 60 s (3 fois) tant qu'ils ne sont pas vaincus : on n'est jamais bloqué. Récompense : le choix `dispensaire` (story.json) devient « oui » : le dispensaire est alors proposé dans le menu Construire (buildings.json > dispensaire > requires.if). Textes : src/locales/<langue>/scenarios.json (rebouteux) et events.json.",
+	"size": 2,
+	"town": "A1",
+	"baseSupply": 10,
+	"fertility": { "food": "hay", "perFarm": 1 },
+	"resources": [],
+	"units": {},
+	"objectives": [{ "id": "rebouteux", "type": "signal", "on": "event.done", "match": { "event": "rebouteux-trouve" } }],
+	"victory": "all",
+	"events": [
+		{ "id": "intro", "event": "rebouteux-intro", "at": 1 },
+		{ "id": "bandits-1", "event": "rebouteux-bandits", "at": 10 },
+		{ "id": "bandits-2", "event": "rebouteux-bandits", "at": 70, "if": { "not": { "choice": "rebouteux-bandits" } } },
+		{ "id": "bandits-3", "event": "rebouteux-bandits", "at": 130, "if": { "not": { "choice": "rebouteux-bandits" } } },
+		{ "id": "bandits-4", "event": "rebouteux-bandits", "at": 190, "if": { "not": { "choice": "rebouteux-bandits" } } },
+		{ "id": "trouve", "event": "rebouteux-trouve", "on": "arrive", "match": { "cell": "B2" }, "if": { "choice": "rebouteux-bandits" } }
+	],
+	"rewards": [{ "type": "setChoice", "choice": "dispensaire", "option": "oui" }],
+	"next": null,
+	"returnTo": "base"
+}

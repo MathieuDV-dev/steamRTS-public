@@ -1,0 +1,51 @@
+{
+  "stock": {
+    "item": "{{label}} {{amount}}",
+    "itemMax": "{{label}} {{amount}} of {{max}}",
+    "line": "{{items, capitalize}}."
+  },
+  "jokers": {
+    "list": "Jokers: {{items}}.",
+    "none": "No jokers."
+  },
+  "cell": {
+    "unknown": "{{cell}}: unknown cell",
+    "town": "camp",
+    "building": "{{n}} {{label, lowercase}} ({{n}} of {{max}})",
+    "resource": "{{name, lowercase}} ({{amount}} {{label}})",
+    "units": "units: {{names}}",
+    "line": "{{cell}}: {{parts}}",
+    "empty": "empty cell"
+  },
+  "activity": {
+    "resourceFallback": "a resource",
+    "gathering": "gathering ({{name, lowercase}})",
+    "toTown": "bringing it back to the camp",
+    "toResource": "heading to {{name, lowercase}}",
+    "build": "building: {{label, lowercase}}",
+    "moving": "heading to {{cell}}",
+    "idle": "idle"
+  },
+  "unit": {
+    "at": "{{name}}, in {{cell}}",
+    "carrying": "carrying {{amount}} {{label}}"
+  },
+  "look": {
+    "header": "Map {{width}} by {{height}}, columns A to {{lastColumn}}, rows 1 to {{height}}.",
+    "unknown_one": "{{count}} cell to discover.",
+    "unknown_other": "{{count}} cells to discover."
+  },
+  "units": {
+    "line": "{{name}}, in {{cell}}, {{activity}}"
+  },
+  "time": "Time: {{duration}}.",
+  "reading": {
+    "nothing": "carrying nothing",
+    "equipped": "equipped: {{items}}",
+    "noEquipment": "no equipped item",
+    "line": "{{name}}, {{carrying}}, {{equipment}}.",
+    "place": "{{label}}, in {{cell}}. {{index}} of {{total}}.",
+    "placeHere": "{{label}}, in {{cell}}, {{name}} is there. {{index}} of {{total}}.",
+    "placeAway": "{{label}}, in {{cell}}, about {{duration}} from {{name}}. {{index}} of {{total}}."
+  }
+}

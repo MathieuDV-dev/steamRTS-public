@@ -1,0 +1,167 @@
+{
+  "_comment": "Textes de la table des touches (touche H) : le nom de chaque touche (shown, lu par NVDA) et ce qu'elle fait (label). Les identifiants sont les actions de src/input/keymap.ts. bindings : touches du jeu ; global : F1, F2 et Échap, gérées ailleurs. Code : src/input/keymap.ts.",
+  "title": "Raccourcis clavier",
+  "text_one": "{{count}} raccourci. Flèches haut et bas pour les parcourir, Échap pour fermer.",
+  "text_other": "{{count}} raccourcis. Flèches haut et bas pour les parcourir, Échap pour fermer.",
+  "line": "{{shown}} : {{label}}",
+  "bindings": {
+    "move-8": {
+      "shown": "Flèche haut ou 8",
+      "label": "déplacer l'unité d'une case vers le nord"
+    },
+    "move-2": {
+      "shown": "Flèche bas ou 2",
+      "label": "déplacer l'unité d'une case vers le sud"
+    },
+    "move-4": {
+      "shown": "Flèche gauche ou 4",
+      "label": "déplacer l'unité d'une case vers l'ouest"
+    },
+    "move-6": {
+      "shown": "Flèche droite ou 6",
+      "label": "déplacer l'unité d'une case vers l'est"
+    },
+    "move-7": {
+      "shown": "7 du pavé numérique",
+      "label": "déplacer l'unité d'une case vers le nord-ouest"
+    },
+    "move-9": {
+      "shown": "9 du pavé numérique",
+      "label": "déplacer l'unité d'une case vers le nord-est"
+    },
+    "move-1": {
+      "shown": "1 du pavé numérique",
+      "label": "déplacer l'unité d'une case vers le sud-ouest"
+    },
+    "move-3": {
+      "shown": "3 du pavé numérique",
+      "label": "déplacer l'unité d'une case vers le sud-est"
+    },
+    "cell": {
+      "shown": "5 du pavé numérique",
+      "label": "décrire la case de l'unité sélectionnée"
+    },
+    "select-prev": {
+      "shown": "Alt + flèche gauche",
+      "label": "sélectionner l'unité précédente"
+    },
+    "select-next": {
+      "shown": "Alt + flèche droite",
+      "label": "sélectionner l'unité suivante"
+    },
+    "place-prev": {
+      "shown": "Alt + flèche haut",
+      "label": "lire le lieu précédent : campement, ressources, champ fertile (G pour y envoyer l'unité)"
+    },
+    "place-next": {
+      "shown": "Alt + flèche bas",
+      "label": "lire le lieu suivant : campement, ressources, champ fertile (G pour y envoyer l'unité)"
+    },
+    "cursor": {
+      "shown": "Alt + P",
+      "label": "mode curseur : parcourir la carte case par case, même en pause (flèches pour se déplacer, 5 pour le détail, Échap pour quitter)"
+    },
+    "deselect": {
+      "shown": "Retour arrière",
+      "label": "désélectionner l'unité"
+    },
+    "harvest": {
+      "shown": "R",
+      "label": "récolter : ici si l'unité est sur une ressource, sinon choisir laquelle"
+    },
+    "goto": {
+      "shown": "G",
+      "label": "aller vers un lieu : campement, ressources, champ fertile"
+    },
+    "build": {
+      "shown": "B",
+      "label": "construire : choisir un bâtiment dans la liste, l'ouvrier va tout seul sur place"
+    },
+    "equip": {
+      "shown": "U",
+      "label": "améliorations : un achat équipe toutes les unités du type, présentes et futures"
+    },
+    "stop": {
+      "shown": "S",
+      "label": "arrêter l'unité"
+    },
+    "recruit": {
+      "shown": "N",
+      "label": "recruter une unité au campement (un ouvrier par exemple), sans avoir à sélectionner d'unité"
+    },
+    "stock": {
+      "shown": "I",
+      "label": "ressources, population et jokers"
+    },
+    "inventory": {
+      "shown": "V",
+      "label": "inventaire de l'unité sélectionnée : objets, niveaux, dégâts, défense"
+    },
+    "sheet": {
+      "shown": "C",
+      "label": "fiche de l'unité ou du groupe sélectionné : vie, équipement, histoire"
+    },
+    "buildings": {
+      "shown": "M",
+      "label": "liste des bâtiments : combien sont construits, et la fiche de chacun"
+    },
+    "quick-inventory": {
+      "shown": "X",
+      "label": "lire rapidement l'inventaire de l'unité sélectionnée : ce qu'elle porte et son équipement"
+    },
+    "objective": {
+      "shown": "O",
+      "label": "objectif de la carte"
+    },
+    "look": {
+      "shown": "L",
+      "label": "lire la carte : cases intéressantes et terrains"
+    },
+    "units": {
+      "shown": "E",
+      "label": "liste de mes unités"
+    },
+    "time": {
+      "shown": "T",
+      "label": "temps écoulé"
+    },
+    "flows": {
+      "shown": "F",
+      "label": "flux de ressources"
+    },
+    "journal": {
+      "shown": "J",
+      "label": "journal des messages"
+    },
+    "keys": {
+      "shown": "H",
+      "label": "cette liste des touches"
+    },
+    "pause": {
+      "shown": "Espace",
+      "label": "pause ou reprise : pendant la pause, on peut donner des ordres"
+    },
+    "plan": {
+      "shown": "P",
+      "label": "ordres en attente (ceux donnés pendant la pause)"
+    },
+    "undo": {
+      "shown": "Z",
+      "label": "annuler le dernier ordre donné pendant la pause"
+    }
+  },
+  "global": {
+    "F1": {
+      "shown": "F1",
+      "label": "aide selon la situation (touche pressée à nouveau : fermer)"
+    },
+    "F2": {
+      "shown": "F2",
+      "label": "menu des actions de l'unité sélectionnée"
+    },
+    "Escape": {
+      "shown": "Échap",
+      "label": "fermer la fenêtre ouverte, sinon quitter le mode curseur, sinon menu du jeu : sauvegarder, charger"
+    }
+  }
+}

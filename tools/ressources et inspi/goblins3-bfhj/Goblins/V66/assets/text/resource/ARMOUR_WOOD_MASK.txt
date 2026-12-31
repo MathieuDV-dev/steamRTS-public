@@ -1,0 +1,3 @@
+NAME: "Wood mask",
+NAMES: "Wood masks",
+DESC: "A relatively sturdy wooden mask, crafted and painted by shamans. It gives a good amount of protection as well as the painted runes on it giving the wearer a boost in confidence.",

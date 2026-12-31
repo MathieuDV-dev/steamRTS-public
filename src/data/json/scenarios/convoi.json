@@ -1,0 +1,15 @@
+{
+	"size": 3,
+	"town": "B2",
+	"baseSupply": 10,
+	"fertility": { "food": "hay", "perFarm": 1 },
+	"resources": [],
+	"units": {},
+	"objectives": [{ "type": "defeat", "enemy": "loup", "count": 1 }],
+	"events": [{ "id": "convoi-1", "event": "attaque-loups", "at": 5 }],
+	"rewards": [],
+	"timeLimit": 180,
+	"loot": { "gold": 40 },
+	"next": null,
+	"returnTo": "base"
+}

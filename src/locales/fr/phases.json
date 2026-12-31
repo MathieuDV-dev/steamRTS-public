@@ -1,0 +1,6 @@
+{
+  "_comment": "Ce qui est dit quand la base passe à une nouvelle phase (systems/phases.ts). Le nom et l'introduction de chaque phase sont dans scenarios.json : base.phases.2.name, base.phases.2.intro.",
+  "title": "Phase {{n}}.",
+  "titleNamed": "Phase {{n}} : {{name}}.",
+  "grow": "La carte s'agrandit : {{width}} sur {{height}}, colonnes A à {{lastColumn}}, lignes 1 à {{height}}."
+}
