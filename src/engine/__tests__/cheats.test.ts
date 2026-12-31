@@ -73,6 +73,7 @@ describe("cheats : win", () => {
 		g.answerPrompt(0);
 		c.win();
 		g.answerPrompt(0);
+		if (prompt(g)) g.answerPrompt(0); // le dialogue de la nouvelle phase
 		expect(g.getView().scenarioName).toBe("La Base");
 		expect(c.win()).toContain("déjà accompli");
 	});

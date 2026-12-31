@@ -5,5 +5,6 @@
   "titleDone": "Scenario finished!",
   "started_one": "{{name}}. {{count}} unit in {{town}}. {{objective}}",
   "started_other": "{{name}}. {{count}} units in {{town}}. {{objective}}",
-  "back": "Back to {{name}}. {{objective}}"
+  "back": "Back to {{name}}. {{objective}}",
+  "titleBack": "Back to {{name}}"
 }

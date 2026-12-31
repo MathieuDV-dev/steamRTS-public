@@ -4,7 +4,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { build } from "esbuild";
 
-const HTML = "tools/editeur-scenarios.html";
+const here = import.meta.dirname;
+const HTML = path.join(here, "editeur-scenarios.html");
+const SRC = [path.join(here, "src"), path.join(here, "..", "src")].find((d) => fs.existsSync(d));
 const entry = `
 import { mergeHeroes, withHeroData } from "./data/heroData";
 import { loadGameData } from "./data/loader";
@@ -20,12 +22,12 @@ export function check() {
 `;
 
 const r = await build({
-  stdin: { contents: entry, resolveDir: path.resolve("src"), loader: "ts" },
+  stdin: { contents: entry, resolveDir: SRC, loader: "ts" },
   bundle: true, format: "iife", globalName: "G", write: false, minify: true,
   define: { "import.meta.env.DEV": "false" },
 plugins:[{name:'j',setup(b){
  b.onResolve({filter:/\.json$/},a=>{const p=path.join(a.resolveDir,a.path).split(path.sep).join('/').split('data/json/')[1];if(p)return{path:p,namespace:'j'}});
- b.onResolve({filter:/^\.\/resources$/},a=>a.importer.includes('/i18n/')?{path:'L',namespace:'l'}:undefined);
+ b.onResolve({filter:/^\.\/resources$/},a=>/[\\/]i18n[\\/]/.test(a.importer)?{path:'L',namespace:'l'}:undefined);
  b.onLoad({filter:/.*/,namespace:'j'},a=>({contents:`module.exports=__J[${JSON.stringify(a.path)}]`}));
  b.onLoad({filter:/.*/,namespace:'l'},()=>({contents:'export const RESOURCES=__L'}));}}]
 });

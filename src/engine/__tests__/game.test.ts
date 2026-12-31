@@ -228,6 +228,7 @@ describe("scénarios et récompenses", () => {
 		expect(prompt(g)?.title).toBe("Scénario terminé !");
 		expect(prompt(g)?.text).toContain("Récompense : 10 or toutes les 60 secondes");
 		g.answerPrompt(0);
+		if (prompt(g)?.title.startsWith("Retour à")) g.answerPrompt(0); // nouvelle phase de la base
 		expect(g.getView().scenarioName).toBe("La Base");
 		expect(g.state.incomes).toHaveLength(1);
 

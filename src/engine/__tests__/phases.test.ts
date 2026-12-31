@@ -57,10 +57,13 @@ const finishBase = (g: Game) => {
 	run(g, 0.4);
 	g.answerPrompt(0);
 };
-/** Le scénario d'histoire est tenu 10 s : « Continuer » ramène à la base. */
+/** Le scénario d'histoire est tenu 10 s : « Continuer » ramène à la base, puis ferme le dialogue de la nouvelle phase (rendu, s'il y en a un). */
 const finishStory = (g: Game) => {
 	run(g, 10.4);
 	g.answerPrompt(0);
+	const popup = g.getView().prompt;
+	if (popup?.title.startsWith("Retour à")) g.answerPrompt(0);
+	return popup?.text;
 };
 
 describe("au retour d'un scénario d'histoire, la base passe à la phase suivante", () => {
@@ -70,7 +73,14 @@ describe("au retour d'un scénario d'histoire, la base passe à la phase suivant
 		const units = g.world.units.length;
 		finishBase(g);
 		expect(g.state.currentId).toBe("survie");
-		finishStory(g);
+		run(g, 10.4);
+		g.answerPrompt(0); // « Scénario terminé » : « Continuer » ramène à la base
+
+		const popup = g.getView().prompt; // le dialogue de la nouvelle phase
+		expect(popup?.title).toContain("Retour à");
+		expect(popup?.text).toContain("Phase 2.");
+		expect(popup?.text).toContain("avoir 50 or en stock");
+		g.answerPrompt(0);
 
 		expect(g.state.currentId).toBe("base");
 		expect(g.world.phase).toBe(2);
@@ -79,9 +89,6 @@ describe("au retour d'un scénario d'histoire, la base passe à la phase suivant
 		expect(g.world.units).toHaveLength(units);
 		expect(g.world.stock.gold).toBe(5); // le stock de la base n'a pas bougé
 		expect(g.getView().objective).toBe("Objectif : avoir 50 or en stock, 5 sur 50.");
-		const back = said.find((l) => l.startsWith("Retour à"));
-		expect(back).toContain("Phase 2.");
-		expect(back).toContain("avoir 50 or en stock");
 	});
 
 	it("la phase ajoute ses gisements à la carte", () => {
@@ -173,7 +180,7 @@ describe("une phase peut agrandir la carte", () => {
 		const veils = { ...g.world.veils };
 		const said = heard(g);
 		finishBase(g);
-		finishStory(g);
+		const popupText = finishStory(g);
 
 		expect(g.world.def.width).toBe(w0 + 2);
 		expect(g.world.def.height).toBe(h0 + 1);
@@ -183,7 +190,7 @@ describe("une phase peut agrandir la carte", () => {
 		expect(g.world.discovered).toEqual(expect.arrayContaining(known));
 		for (const [label, kind] of Object.entries(veils)) expect(g.world.veils[label]).toBe(kind);
 		expect(unknownCount(g.world)).toBe((w0 + 2) * (h0 + 1) - known.length);
-		expect(said.find((l) => l.startsWith("Retour à"))).toContain("La carte s'agrandit");
+		expect(popupText).toContain("La carte s'agrandit");
 	});
 
 	it("`reveal` : des nouvelles cases sont connues d'emblée, sans vapeur", () => {
@@ -201,21 +208,19 @@ describe("une phase peut agrandir la carte", () => {
 			data.phases!.base[2].map = { width: b.width + 2, height: b.height, veils: [], reveal: [] };
 			data.phases!.base[3] = { objectives: [{ type: "stock", resource: "gold", amount: 500 }], events: [], rewards: [], next: "survie", addResources: [], terrain: [], tiles: [] };
 		});
-		const said = heard(g);
 		finishBase(g);
-		finishStory(g); // phase 2
+		const back2 = finishStory(g); // phase 2
 		g.state.stock.gold = 50;
 		run(g, 0.4);
 		g.answerPrompt(0); // objectifs de la phase 2 atteints : « survie » de nouveau
-		finishStory(g); // phase 3
+		const back3 = finishStory(g); // phase 3
 
 		expect(g.world.phase).toBe(3);
 		expect(g.world.def.width).toBe(d.scenarios.base.width + 2);
 		expect(g.world.def.resources.some((r) => r.id === "mine-argent")).toBe(true);
 		expect(g.world.def.objectives).toEqual(d.phases!.base[3].objectives);
-		const backs = said.filter((l) => l.startsWith("Retour à"));
-		expect(backs[0]).toContain("La carte s'agrandit");
-		expect(backs[1]).not.toContain("La carte s'agrandit");
+		expect(back2).toContain("La carte s'agrandit");
+		expect(back3).not.toContain("La carte s'agrandit");
 	});
 
 	it("la taille est retrouvée au chargement (elle n'est pas sauvegardée : elle vient de la phase)", () => {

@@ -24,7 +24,7 @@
     "garreth": {
       "options": {
         "daemon": {
-          "label": "Garreth bound to a demon"
+          "label": "Garreth bound to a daemon"
         },
         "robot": {
           "label": "Garreth roboticized"

@@ -63,7 +63,12 @@ function completeScenario(ctx: GameContext, w: World): void {
             bringBack(ctx, w, def.returnTo);
             ctx.state.currentId = def.returnTo;
             const phaseText = enterNextPhase(ctx, def); // la base passe-t-elle à la phase suivante ? (voir phases.ts) ; '' sinon
-            ctx.say(t('endScenario:back', { name: ctx.world.def.name, objective: [phaseText, describeObjective(ctx)].filter(Boolean).join(' ') }));
+            const name = ctx.world.def.name;
+            const objective = [phaseText, describeObjective(ctx)].filter(Boolean).join(' ');
+            if (phaseText) {
+              // Nouvelle phase : son introduction mérite un dialogue (qui est lu à voix haute : pas besoin de le dire en plus).
+              ctx.ask({ title: t('endScenario:titleBack', { name }), text: objective, options: [{ label: t('common:continue'), run: () => undefined }] });
+            } else ctx.say(t('endScenario:back', { name, objective }));
           }
         },
       },

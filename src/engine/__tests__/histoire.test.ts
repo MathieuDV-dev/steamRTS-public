@@ -233,6 +233,7 @@ describe("l'enchaînement des phases de la base", () => {
 		expect(g.getView().objective).toContain("caserne");
 		expect(categoriesOf(g)).not.toContain("Soins");
 
+		g.answerPrompt(0); // le dialogue « Retour à la base » de la phase 2
 		forceWin(g); // objectifs de la phase 2
 		g.answerPrompt(0);
 		expect(g.state.currentId).toBe("rebouteux");
