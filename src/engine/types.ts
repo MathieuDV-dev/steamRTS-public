@@ -762,6 +762,11 @@ export interface WorldState {
 	stock: Stock;
 	/** Évènements déjà déclenchés. */
 	fired: string[];
+	/**
+	 * Attaques de tuile perdues, donc pas closes : id de la tuile -> points de vie de chaque ennemi (0 = mort).
+	 * Facultatif : absent dans les anciennes sauvegardes.
+	 */
+	openAttacks?: Record<Id, number[]>;
 	/** Numéro de la phase en cours (voir systems/phases.ts). Facultatif : absent = phase 1. */
 	phase?: number;
 	/** Valeur de `time` au début de la phase en cours : `at` et `survive` des phases comptent depuis là (engine/phaseTime.ts). */

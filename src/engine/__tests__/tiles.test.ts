@@ -133,3 +133,74 @@ describe("tuiles déclencheuses", () => {
     }
   });
 });
+
+describe("attaque sur une tuile, avec un groupe (vrai scénario, C4)", () => {
+  const setup = (wolfAttack: number) => {
+    const data = structuredClone(GAME_DATA);
+    data.enemies.loup.attack = wolfAttack;
+    data.enemies.loup.hp = 200; // assez solides pour survivre au combat perdu
+    const g = new Game(data, { rng: () => 0.5, store: new MemoryStore() });
+    while (g.getView().prompt) g.answerPrompt(0);
+    for (let i = 0; i < 12 && !g.world.selectedGroup; i++) g.select(1);
+    return g;
+  };
+  const walk = (g: Game, dir: number) => { g.moveDir(dir); for (let i = 0; i < 200 && !g.getView().prompt; i++) g.tick(0.2); };
+  const toC4 = (g: Game) => walk(g, 2);
+  const toC3 = (g: Game) => walk(g, 8);
+  /** Choisit toujours la première option (Combattre, Attaquer, première cible, Continuer). */
+  const playOut = (g: Game) => { for (let i = 0; i < 200 && g.getView().prompt; i++) g.answerPrompt(0); };
+  const open = (g: Game) => g.world.openAttacks?.["embuscade-1"];
+
+  it("un groupe de trois ne déclenche qu’une attaque", () => {
+    const g = setup(0);
+    expect(g.world.units.filter((u) => u.groupId === g.world.selectedGroup).length).toBe(3);
+    toC4(g);
+    g.answerPrompt(0); // Combattre
+    let fights = 1;
+    for (let i = 0; i < 200 && g.getView().prompt; i++) {
+      if (g.getView().prompt!.title === "Attaque de loups !") fights++;
+      g.answerPrompt(0);
+    }
+    expect(fights).toBe(1);
+  });
+
+  it("défaite : l’attaque reste ouverte, les loups gardent leurs blessures, et la victoire la clôt", () => {
+    const g = setup(1000);
+    toC4(g);
+    playOut(g);
+    const left = [...open(g)!];
+    expect(left.length).toBe(2);
+    expect(left.reduce((a, b) => a + b, 0)).toBeLessThan(400); // ils ont été touchés
+    expect(g.world.units.filter((u) => u.kind === "fantassin")).toEqual([]);
+
+    // la sauvegarde conserve l'attaque en cours
+    const saved = JSON.parse(JSON.stringify(exportState(g.state)));
+    expect(importState(saved, g.data).worlds.base.openAttacks).toEqual({ "embuscade-1": left });
+
+    // retour avec Garreth : les mêmes loups, avec les mêmes points de vie
+    g.data.enemies.loup.attack = 0;
+    g.data.units.garreth.attack = 1000;
+    for (let i = 0; i < 12 && !g.world.selectedGroup; i++) g.select(1);
+    toC3(g);
+    expect(g.getView().prompt).toBeFalsy();
+    toC4(g);
+    expect(g.getView().prompt?.title).toBe("Attaque de loups !");
+    g.answerPrompt(0); // Combattre
+    const foes = g.promptInfo("e")!.lines.join(" ");
+    for (const hp of left.filter((h) => h > 0)) expect(foes).toContain(`${hp} points de vie sur 200`);
+    playOut(g);
+    expect(open(g)).toBeUndefined();
+  });
+
+  it("défaite sur une tuile unique : elle se redéclenche quand même", () => {
+    const g = setup(1000);
+    const tile = tilesOf(g.world.def).find((t) => t.id === "embuscade-1")!;
+    Object.assign(tile, { unique: true, always: false, chance: 100 });
+    toC4(g);
+    playOut(g);
+    for (let i = 0; i < 12 && !g.world.selectedGroup; i++) g.select(1);
+    toC3(g);
+    toC4(g);
+    expect(g.getView().prompt?.title).toBe("Attaque de loups !");
+  });
+});

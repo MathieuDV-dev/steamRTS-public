@@ -27,6 +27,7 @@ import { applyReward } from "./rewards";
 import { isListening, signal, takeDueTimer, takeSignalled, type LazyParams, type ScenarioEvent } from "./signals";
 import { holds } from "./conditions";
 import type { AttackEventDef, DialogEventDef, EventDef, HintEventDef, PromptOption, Id } from "../types";
+import type { CombatOutcome, Fighter } from "../combat";
 import { t } from "../../i18n";
 
 /** Déclenche l'évènement à l'heure dont le moment est venu. Retourne true si un évènement vient de se déclencher. */
@@ -64,20 +65,23 @@ function chain(ctx: GameContext, id: Id): void {
 /** Liste des évènements définis dans data/json/events.json (un indice n'a pas forcément de titre : on donne son id). */
 export const listEvents = (ctx: GameContext): { id: string; title: string }[] => Object.entries(ctx.data.events).map(([id, def]) => ({ id, title: def.title ?? id }));
 
-/** Déclenche tout de suite un évènement par son id (codes de triche, tuiles, `next`). Retourne false si l'id n'existe pas. */
-export function triggerEventById(ctx: GameContext, id: string): boolean {
+/**
+ * Déclenche tout de suite un évènement par son id (codes de triche, tuiles, `next`). Retourne false si l'id n'existe pas.
+ * `site` : l'id de la tuile d'où vient l'évènement, pour qu'une attaque perdue y reste ouverte.
+ */
+export function triggerEventById(ctx: GameContext, id: string, site?: Id): boolean {
 	const def = ctx.data.events[id];
 	if (!def) return false;
-	trigger(ctx, def, id);
+	trigger(ctx, def, id, site);
 	return true;
 }
 
-function trigger(ctx: GameContext, def: EventDef, id: Id): void {
+function trigger(ctx: GameContext, def: EventDef, id: Id, site?: Id): void {
 	// Un dialogue ou un indice peut changer la musique de la carte (`music`) ; null ou "" la remet comme avant. Le combat a son propre réglage.
 	if (def.type !== "attack" && "music" in def) ctx.setMusic?.("scene", def.music || null);
 	switch (def.type) {
 		case "attack":
-			return attackEvent(ctx, def);
+			return attackEvent(ctx, def, site);
 		case "dialog":
 			return dialogEvent(ctx, def, id);
 		case "hint":
@@ -86,18 +90,20 @@ function trigger(ctx: GameContext, def: EventDef, id: Id): void {
 }
 
 /** Attaque : combattre, utiliser un joker, ou fuir (en perdant éventuellement une unité). */
-function attackEvent(ctx: GameContext, def: AttackEventDef): void {
+function attackEvent(ctx: GameContext, def: AttackEventDef, site?: Id): void {
 	ctx.emit({ type: "cue", cue: "alert" });
 	const fight = () =>
 		startBattle(
 			ctx,
 			def.enemy,
 			def.count,
-			(outcome) => {
+			(outcome, foes) => {
+				if (site) rememberFoes(ctx, site, outcome, foes);
 				const next = def.then?.[outcome]; // outcome : 'victory' | 'defeat' | 'fled'
 				if (next) chain(ctx, next);
 			},
 			def.music,
+			site ? ctx.world.openAttacks?.[site] : undefined, // lu au moment du combat : les blessures les plus récentes
 		);
 	if (def.direct) return fight();
 
@@ -111,6 +117,7 @@ function attackEvent(ctx: GameContext, def: AttackEventDef): void {
 			label: t("eventPrompts:useJoker", { label: joker.label, left }),
 			run: () => {
 				spendJoker(ctx, def.joker!);
+				if (site) delete ctx.world.openAttacks?.[site];
 				ctx.say(t("eventPrompts:jokerUsed", { label: joker.label, left: left > 0 ? t("eventPrompts:jokerLeft", { n: left }) : t("eventPrompts:jokerNone") }));
 				if (def.then?.joker) chain(ctx, def.then.joker); // le joker « gagne » comme un combat : la suite de l'histoire peut s'enchaîner
 			},
@@ -126,7 +133,21 @@ function attackEvent(ctx: GameContext, def: AttackEventDef): void {
 		},
 	});
 
-	ctx.ask({ title: fillKeys(def.title), text: t("eventPrompts:whatDo", { text: fillKeys(def.text.replace("{count}", String(def.count))) }), options });
+	const saved = site ? ctx.world.openAttacks?.[site] : undefined;
+	const text = saved
+		? t("recap:foesHold", { count: saved.filter((hp) => hp > 0).length })
+		: fillKeys(def.text.replace("{count}", String(def.count)));
+	ctx.ask({ title: fillKeys(def.title), text: t("eventPrompts:whatDo", { text }), options });
+}
+
+/**
+ * Après un combat lié à une tuile : une défaite laisse l'attaque ouverte avec les points de vie des ennemis, une victoire la clôt.
+ * Une fuite ne clôt pas une attaque déjà ouverte (les blessures infligées restent), et n'en ouvre pas.
+ */
+function rememberFoes(ctx: GameContext, site: Id, outcome: CombatOutcome, foes: Fighter[]): void {
+	const w = ctx.world;
+	if (outcome === "victory") delete w.openAttacks?.[site];
+	else if (outcome === "defeat" || w.openAttacks?.[site]) (w.openAttacks ??= {})[site] = foes.map((f) => f.hp);
 }
 
 /**

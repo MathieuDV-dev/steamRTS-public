@@ -12,7 +12,8 @@
  * La situation à tout moment : touches E (ennemis) et A (mes troupes) ; le journal complet : touche J.
  *
  * Menu du tour : Attaquer (puis la cible, ou Retour) · Défendre · Fuir (met fin au combat).
- * Les points de vie perdus restent après le combat (systems/health.ts).
+ * Les points de vie perdus restent après le combat (systems/health.ts). Ceux des ennemis aussi après une défaite sur une
+ * tuile (systems/events.ts).
  */
 import { battleRecap } from "./battleRecap";
 import { applyCombatHealth } from "./health";
@@ -20,7 +21,7 @@ import { combatXpLines } from "./heroes/xp";
 import { chooseDefense, continueWith, eventOrigin, type Defense } from "./defense";
 import { signal } from "./signals";
 import type { GameContext } from "../context";
-import { answerCombat, combatPrompt, combatStatus, createCombat, listFighters, staminaLine, type CombatOutcome } from "../combat";
+import { answerCombat, combatPrompt, combatStatus, createCombat, listFighters, staminaLine, type CombatOutcome, type Fighter } from "../combat";
 import type { Id, PromptInfo } from "../types";
 import { t } from "../../i18n";
 
@@ -35,12 +36,19 @@ const isTurnMarker = (turn: number, line: string): boolean => {
 
 /**
  * `music` : la playlist du combat (music.json). Absent : celle de music.json > combat. `null` : la musique ne change pas.
+ * `foeHp` : points de vie des ennemis restés d'un combat perdu (absent : ennemis indemnes).
  * Elle se coupe à la fin du combat (victoire ou fuite) et la musique « normale » reprend (voir Game.music).
  */
-export function startBattle(ctx: GameContext, enemyId: Id, count: number, onEnd?: (outcome: CombatOutcome) => void, music?: Id | null): void {
+type OnEnd = (outcome: CombatOutcome, foes: Fighter[]) => void;
+
+export function startBattle(ctx: GameContext, enemyId: Id, count: number, onEnd?: OnEnd, music?: Id | null, foeHp?: number[]): void {
 	const playlist = music === undefined ? (ctx.data.music?.combat ?? null) : music;
 	// Qui défend ? (le choix éventuel du groupe est dans systems/defense.ts), puis le combat proprement dit.
-	chooseDefense(ctx, eventOrigin(ctx), (defense) => runBattle(ctx, enemyId, count, onEnd, defense, null, playlist));
+	chooseDefense(ctx, eventOrigin(ctx), (defense) => {
+		const combat = createCombat([], ctx.data, enemyId, count); // les ennemis seuls
+		if (foeHp) combat.foes.forEach((f, i) => (f.hp = foeHp[i] ?? f.hp));
+		runBattle(ctx, enemyId, count, onEnd, defense, combat.foes, playlist);
+	});
 }
 
 /** Le combat d'un groupe. `carriedFoes` : les ennemis d'un combat précédent, qui gardent leurs points de vie. */
@@ -48,15 +56,15 @@ function runBattle(
 	ctx: GameContext,
 	enemyId: Id,
 	count: number,
-	onEnd: ((outcome: CombatOutcome) => void) | undefined,
+	onEnd: OnEnd | undefined,
 	defense: Defense,
-	carriedFoes: ReturnType<typeof createCombat>["foes"] | null,
+	carriedFoes: Fighter[],
 	music: Id | null,
 ): void {
 	ctx.setMusic?.("battle", music); // la musique de combat (un autre groupe qui reprend après une défaite la remet)
 	const settings = ctx.data.game.combat;
 	const combat = createCombat(defense.units, ctx.data, enemyId, count);
-	if (carriedFoes) combat.foes = carriedFoes; // un autre groupe reprend le combat : les ennemis n'ont pas guéri
+	combat.foes = carriedFoes; // groupe suivant ou nouvelle visite : les ennemis n'ont pas guéri
 
 	/** Panneaux consultables à chaque dialogue du combat. */
 	const infos: PromptInfo[] = [
@@ -132,7 +140,7 @@ function runBattle(
 	const finish = (outcome: CombatOutcome) => {
 		if (outcome !== "defeat") {
 			signal(ctx, "combat.end", { outcome, enemy: enemyId }); // évènements à signal et objectifs comptés (systems/signals.ts)
-			return onEnd?.(outcome);
+			return onEnd?.(outcome, combat.foes);
 		}
 		const standing = combat.foes.filter((f) => f.hp > 0).length;
 		const extra = t("recap:foesHold", { count: standing });
@@ -144,7 +152,7 @@ function runBattle(
 			() => {
 				ctx.setMusic?.("battle", null); // personne ne reprend : le combat est perdu, la musique normale revient
 				signal(ctx, "combat.end", { outcome, enemy: enemyId });
-				onEnd?.(outcome);
+				onEnd?.(outcome, combat.foes);
 			},
 		);
 	};
