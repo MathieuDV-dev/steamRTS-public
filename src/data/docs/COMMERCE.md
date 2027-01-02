@@ -36,9 +36,11 @@ Le chargeur vérifie le fichier au démarrage (`data/validatePartners.ts`).
 - Signal `trade.done` (`partner`, `resource`, `gold`) : un évènement peut s'en servir (`"on": "trade.done"`, `"match": { "partner": "metropole" }`)
   pour réagir à la première livraison, par exemple.
 
+Les **commandes** de la métropole (délais, jauge de crise) sont décrites dans [COMMANDES.md](./COMMANDES.md).
+
 ## Ce qui n'existe pas encore
 
-Les commandes de la métropole (délai, jauge de crise), les marchands qui passent au campement, l'attaque d'un convoi, les routes et les rails qui
+Les marchands qui passent au campement, l'attaque d'un convoi, les routes et les rails qui
 raccourcissent le trajet (`distance.ts > infrastructureFactor` vaut 1 pour l'instant).
 
 Les convois sont dans `GameState` (`convoys`, `market`) : champs facultatifs, les anciennes sauvegardes se chargent sans migration.

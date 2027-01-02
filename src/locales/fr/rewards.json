@@ -2,6 +2,7 @@
   "income": "{{amount}} {{label}} toutes les {{every}}",
   "joker": "{{n}} {{label, lowercase}}",
   "xp": "{{amount}} d'expérience pour les héros",
+  "order": "une commande de la métropole arrive",
   "units_one": "{{count}} {{label}} rejoint le campement",
   "units_other": "{{count}} {{label}} rejoignent le campement",
   "line": "Récompense : {{list}}."

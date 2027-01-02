@@ -1,31 +1,42 @@
 {
-  "lockedBuilder": "{{name}} is busy building. Press S to stop the construction (the cost is refunded).",
-  "deselect": {
-    "none": "No unit is selected.",
-    "done": "Unit deselected."
+  "_comment": "Orders from the metropolis (data/json/orders.json): letters, menus and sentences read by NVDA. titles: one title per order template.",
+  "title": "Order from the metropolis",
+  "missiveTitle": "Letter from the metropolis: {{title}}",
+  "titles": {
+    "premiere-commande": "First order",
+    "ravitaillement": "Supplies",
+    "tribut": "War tribute",
+    "renforts-au-front": "Reinforcements for the front"
   },
-  "alreadyMoving": "{{name}} is already on the way.",
-  "diagonalBlocked": "{{cell}} cannot be reached directly: the diagonal passage is blocked.",
-  "move": {
-    "start": "{{name}} heads to {{cell}}.",
-    "startUnknown": "{{name}} heads to {{cell}}, unknown cell."
-  },
-  "alreadyThere": "{{name}} is already there.",
-  "goTo": {
-    "start": "{{name}} heads to {{place, lowercase}}, about {{duration}}.",
-    "startUnknown": "{{name}} heads to {{place, lowercase}}, about {{duration}}, crossing {{crossing}}."
-  },
-  "harvest": {
-    "cannot": "{{name}} cannot gather.",
-    "depleted": "{{name}} is depleted.",
-    "full": "Storage full: {{label}} {{amount}} of {{max}}. Build a warehouse or spend some before gathering.",
-    "start": "{{name}} gathers: {{resource, lowercase}}, going back and forth to the camp.",
-    "stopped": "{{name}} stops. {{problem}}",
-    "gathered": "{{name}} gathered {{amount}} {{label}} and returns to the camp."
-  },
-  "stop": {
-    "nothing": "{{name}} has nothing in progress.",
-    "build": "{{name}} stops building. The cost is refunded.",
-    "done": "{{name}} stops."
+  "asks": "The metropolis demands {{items}}, to be delivered in {{time}}.",
+  "tripAndDeparture": "The convoy takes {{trip}}: it must leave within {{depart}} at the latest.",
+  "tooLateToArrive": "The convoy takes {{trip}}: it will not arrive in time. Ask for a delay, or send it anyway.",
+  "onTheRoad": "The convoy is on the road.",
+  "youLack": "You are missing: {{items}}.",
+  "youHaveAll": "You have everything in stock.",
+  "sendNow": "Send the convoy now",
+  "askDelay": "Ask for a delay (only once, the metropolis grows impatient)",
+  "later": "I will see to it later",
+  "laterSaid": "The order stays open. Press O to read it again, Escape then Orders from the metropolis to act.",
+  "none": "No order in progress.",
+  "line": "{{title}}: {{text}}",
+  "menuEntry": "Orders from the metropolis ({{count}})…",
+  "menuTitle": "Orders from the metropolis",
+  "menuItem": "{{title}}, {{time}} left",
+  "noDelay": "You can no longer ask for a delay on this order.",
+  "delayed": "Delay granted. {{time}} left.",
+  "notHome": "Order convoys leave from the base: go back there first.",
+  "alreadySent": "The convoy for this order has already left.",
+  "missing": "You are missing: {{items}}.",
+  "sent": "Order convoy left, it arrives in {{time}}. {{late}}",
+  "lateWarning": "Warning: it will arrive after the deadline.",
+  "arrived": "Order delivered in time: {{title}}.",
+  "tooLate": "An order convoy arrives, but the order is closed.",
+  "failed": "Order not honoured: {{title}}. The metropolis is worried.",
+  "crisis": {
+    "calm": "The metropolis is holding on.",
+    "tense": "The metropolis is tense.",
+    "critical": "The metropolis is wavering, its letters are pressing.",
+    "breaking": "The metropolis is on the verge of breaking."
   }
 }

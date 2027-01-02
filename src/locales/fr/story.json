@@ -11,6 +11,16 @@
         }
       }
     },
+    "guerre": {
+      "options": {
+        "non": {
+          "label": "La métropole n'est pas en guerre"
+        },
+        "oui": {
+          "label": "La métropole est en guerre"
+        }
+      }
+    },
     "levee-en-masse": {
       "options": {
         "non": {

@@ -11,6 +11,7 @@
   "convoys": "Convoys on the road ({{count}})…",
   "convoysTitle": "Convoys on the road",
   "noConvoy": "No convoy on the road.",
+  "orderConvoyLine": "Order convoy for {{partner}}: {{give}}. Arrives in {{time}}.",
   "convoyLine": "Convoy for {{partner}}: {{give}} for {{take}}. Back in {{time}}.",
   "goodSell": "{{label}}: {{have}} in stock, {{price}} gold each",
   "goodBuy": "{{label}}: {{have}} in stock, {{price}} gold each to buy",

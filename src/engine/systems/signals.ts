@@ -50,6 +50,7 @@ export type Lineage = (kind: string) => string[];
  *   help.open       (aucun)                                               l'aide F1 vient de s'ouvrir (interface)
  *   event.done      event                                                 un dialogue a reçu sa réponse
  *   trade.done      partner, resource, gold                               un convoi de commerce est rentré (systems/trade.ts)
+ *   order.done      order, result (done | failed)                         une commande de la métropole est réglée (systems/orders.ts)
  */
 export const SIGNALS = [
 	"select",
@@ -67,6 +68,7 @@ export const SIGNALS = [
 	"event.done",
 	"expedition.end",
 	"trade.done",
+	"order.done",
 		"choice.set",
 ] as const;
 export type SignalName = (typeof SIGNALS)[number];

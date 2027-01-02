@@ -24,6 +24,13 @@
 				}
 			}
 		},
+		"guerre": {
+			"default": "non",
+			"options": {
+				"non": {},
+				"oui": {}
+			}
+		},
 		"levee-en-masse": {
 			"default": "non",
 			"options": {
@@ -68,6 +75,7 @@
 		}
 	},
 	"scores": {
+		"crise": { "start": 0, "min": 0, "max": 100 },
 		"demon": {
 			"start": 0,
 			"min": 0

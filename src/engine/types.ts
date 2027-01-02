@@ -283,19 +283,18 @@ export interface CraftRecipe {
 	units?: Id[];
 }
 
-/** Jusqu'où agit un effet : la case du bâtiment, sa carte, ou toute la partie (systems/scope.ts). */
-export type EffectScope = "local" | "region" | "global";
-
 export type BuildingEffect =
 	| { type: "storage"; amount: Record<Id, number> }
 	| { type: "food" }
 	| { type: "recruit"; units: Id[]; requires?: { phase?: number } }
 	| { type: "expedition" }
+	/** Permet le commerce avec ces partenaires (data/json/partners.json) : voir systems/trade.ts. */
+	| { type: "trade"; partners: Id[] }
 	| ({ type: "craft" } & CraftRecipe)
 	| { type: "reopen"; amount: number; gatherSeconds?: number }
 	/** Soigne `amount` PV toutes les `everySeconds` secondes les unités qui sont sur le campement. Le système qui le lit n'existe pas encore (les PV ne durent pas hors combat). */
-	| { type: "heal"; amount: number; everySeconds: number; scope?: EffectScope }
-	| ({ type: "modifier"; scope?: EffectScope } & Modifier);
+	| { type: "heal"; amount: number; everySeconds: number }
+	| ({ type: "modifier" } & Modifier);
 
 export interface BuildingDef {
 	/** Son de construction propre à ce bâtiment : remplace units.json > sounds.build pendant le chantier. */
@@ -415,6 +414,10 @@ export type RewardDef =
 	| { type: "addScore"; score: Id; amount: number }
 	/** Transforme une unité en une autre, en gardant sa progression (voir systems/transform.ts). */
 	| { type: "transformUnit"; from: Id; to: Id }
+	/** Des renforts arrivent au campement de la carte en cours (la métropole renvoie des ouvriers…) : voir systems/grant.ts. */
+	| { type: "units"; kind: Id; count: number }
+	/** Une commande de la métropole arrive tout de suite, même si une autre est déjà ouverte (data/json/orders.json) : voir systems/orders.ts. */
+	| { type: "order"; order: Id }
 	/** Change la musique de la carte (playlist de music.json ; null : retour à la musique habituelle). Rien à annoncer. */
 	| { type: "music"; playlist: Id | null };
 
@@ -473,19 +476,7 @@ export interface PhaseDef {
 	intro?: string;
 }
 
-/** Ce qu'une expédition emporte : des quantités par unité, ressource ou bâtiment. */
-export interface ExpeditionCargo {
-	units?: Record<Id, number>;
-	resources?: Record<Id, number>;
-	buildings?: Record<Id, number>;
-}
-
 export interface ScenarioDef {
-	/**
-	 * Ce qu'il faut envoyer pour lancer l'expédition vers ce scénario. `required` : prérempli et impossible à retirer (sans quoi
-	 * on ne part pas). `suggested` : prérempli, mais la joueuse peut le changer. Une variante d'un héros compte pour lui.
-	 */
-	expedition?: { required?: ExpeditionCargo; suggested?: ExpeditionCargo };
 	/** Expédition : secondes avant l'échec (tout le monde rentre). */
 	timeLimit?: number;
 	/** Expédition gagnée : butin ajouté au stock de la base. */
@@ -565,6 +556,8 @@ export interface GameSettings {
 	startJokers: Record<Id, number>;
 	tickMs: number;
 	timeScale: number;
+	/** Échelle de temps du jeu et durée d'une distance (voir systems/distance.ts). Absent : 3 h par seconde, 1 jour par distance. */
+	time?: { hoursPerSecond: number; daysPerDistance: number };
 	pauseWhileMenuOpen: boolean;
 	moveSeconds: number;
 	/** rows : nombre maximum de combattants par ligne et par camp (le reste des ennemis attend en réserve). */
@@ -711,8 +704,6 @@ export interface Unit {
 	gender?: Gender;
 	/** Points de vie perdus au combat (voir systems/health.ts). Absent : indemne. */
 	wounds?: number;
-	/** Fraction de point de vie en cours de soin (systems/healing.ts). */
-	healing?: number;
 }
 
 export interface ResourceNode {
@@ -762,11 +753,6 @@ export interface WorldState {
 	stock: Stock;
 	/** Évènements déjà déclenchés. */
 	fired: string[];
-	/**
-	 * Attaques de tuile perdues, donc pas closes : id de la tuile -> points de vie de chaque ennemi (0 = mort).
-	 * Facultatif : absent dans les anciennes sauvegardes.
-	 */
-	openAttacks?: Record<Id, number[]>;
 	/** Numéro de la phase en cours (voir systems/phases.ts). Facultatif : absent = phase 1. */
 	phase?: number;
 	/** Valeur de `time` au début de la phase en cours : `at` et `survive` des phases comptent depuis là (engine/phaseTime.ts). */
@@ -785,8 +771,6 @@ export interface WorldState {
 	groups?: Group[];
 	/** Améliorations achetées sur cette carte (ids de tools.json) : voir systems/upgrades.ts. */
 	upgrades?: Id[];
-	/** La case de chaque bâtiment construit (systems/scope.ts). Sans entrée : au campement. */
-	buildingSites?: { key: Id; cell: Cell }[];
 	/** File de recrutement du campement (un par un, dans l'ordre) : voir systems/recruit.ts. */
 	recruits?: { kind: Id; timer: number; duration: number }[];
 }
@@ -830,6 +814,46 @@ export interface GameState {
 	playTime: number;
 	/** Choix et jauges de l'histoire ; absent dans les anciennes sauvegardes. */
 	story?: StoryState;
+	/** Convois de commerce en route (systems/trade.ts). Ils avancent quelle que soit la carte en cours. */
+	convoys?: Convoy[];
+	convoySeq?: number;
+	/** Commandes de la métropole : chrono caché et commandes ouvertes (systems/orders.ts). */
+	orders?: OrdersState;
+	/** Prix des partenaires : { partenaire: { ressource: 1 = normal } } ; plus bas quand on a trop vendu. */
+	market?: Record<Id, Record<Id, number>>;
+}
+
+/** Un convoi de commerce : il part avec `give`, arrive chez le partenaire, et revient avec `take` pour la carte `home`. */
+export interface Convoy {
+	id: Id;
+	partner: Id;
+	home: Id;
+	give: Record<Id, number>;
+	take: Record<Id, number>;
+	phase: "out" | "back";
+	timer: number;
+	outSeconds: number;
+	backSeconds: number;
+	/** Convoi d'une COMMANDE (aller simple, rien ne revient) : le numéro de la commande. */
+	orderSeq?: number;
+}
+
+/** Une commande ouverte : ce qui est demandé et le temps qui reste (en secondes de jeu, compté sur la base). */
+export interface OpenOrder {
+	seq: number;
+	id: Id;
+	items: Record<Id, number>;
+	units: Record<Id, number>;
+	left: number;
+	sent?: boolean;
+	delayed?: boolean;
+}
+
+export interface OrdersState {
+	/** Secondes avant la prochaine commande automatique ; null = pas encore tiré. */
+	next: number | null;
+	seq: number;
+	open: OpenOrder[];
 }
 
 /* ============================================================

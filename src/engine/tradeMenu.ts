@@ -11,6 +11,7 @@ import {
 	amountsFor, buy, buyProblem, convoyLines, describePartner, partnerBuys, partnerName, partnerSells, purchaseGold, roundTripOf, sell, sellProblem, saleGold, unitPrice,
 } from "./systems/trade";
 import type { Id } from "./types";
+import { ordersEntry } from "./ordersMenu";
 import { num, t } from "../i18n";
 
 type Mode = "sell" | "buy";
@@ -33,6 +34,7 @@ function partnerMenu(game: Game, partner: Id): Menu {
 			{ label: t("trade:sell"), shortcut: "v", submenu: () => goodsMenu(game, partner, "sell") },
 			{ label: t("trade:buy"), shortcut: "a", submenu: () => goodsMenu(game, partner, "buy") },
 			{ label: t("trade:convoys", { count: game.state.convoys?.length ?? 0 }), shortcut: "c", submenu: () => convoysMenu(game) },
+			...ordersEntry(game),
 		],
 	};
 }

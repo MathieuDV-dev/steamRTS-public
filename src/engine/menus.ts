@@ -24,6 +24,7 @@ import { recruitProblem, recruitableKinds } from "./systems/recruit";
 import { buyUpgrade, ownedUpgrades, upgradeKinds, upgradeOwned, upgradeProblem } from "./systems/upgrades";
 import type { Id, ResourceNode, Unit } from "./types";
 import { unitKindsMenu } from "./kindSheets";
+import { ordersEntry } from "./ordersMenu";
 import { buildMenu } from "./buildMenu";
 import { listPlaces } from "./state";
 import { travelSeconds } from "./systems/travel";
@@ -261,6 +262,7 @@ export function gameMenu(game: Game): Menu {
 					onSubmit: (name) => game.saveAs(name),
 				},
 			},
+			...ordersEntry(game),
 			{ label: t("menus:game.load"), shortcut: "c", submenu: () => loadMenu(game) },
 			...optionsEntry(game),
 		],

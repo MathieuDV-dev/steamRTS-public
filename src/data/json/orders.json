@@ -1,0 +1,58 @@
+{
+	"_comment": "COMMANDES de la métropole (soutenir l'effort de guerre) et jauge de crise. homeWorld : la carte où tournent le chrono et les délais (la base ; ils s'arrêtent pendant une expédition). active : condition (voir engine/systems/conditions.ts) pour que le CHRONO tourne et que la crise monte : tant qu'elle est fausse, aucune commande automatique (« guerre » = non au départ ; l'évènement qui déclenche la guerre pose { type: setChoice, choice: guerre, option: oui }). Une commande MANUELLE (récompense { type: order, order: <id> }) marche toujours, même hors guerre : pratique pour un tutoriel. crisis : la jauge de story.json > scores (score), qui monte de perDay par jour de jeu. cadence : curve = pour chaque palier de jauge (upTo : jusqu'à cette valeur), l'intervalle en jours [min, max] avant la commande suivante (tirage au hasard) ; restDays = répit minimum après une livraison à temps ; firstDays = délai avant la 1re commande automatique. delay : « demander un délai » (une fois par commande) : days de plus, crisis de jauge en plus. orders : les modèles. weight : chance relative d'être tirée ; auto:false = seulement en manuel ; if : condition (phase, choix, jauge) pour pouvoir être tirée ; deadlineDays : délai de LIVRAISON (le trajet du convoi compte) ; partner : le partenaire (partners.json) ; items : ce qui est demandé : { resource, share } = part du STOCKAGE MAX de la base (jamais de quantité démesurée), ou { resource, amount } fixe ; min, max, step (arrondi, 5 par défaut) ; { unit, count } = des soldats envoyés au front (ils partent pour de bon). onTime / failure : récompenses (mêmes types que partout : addScore, setChoice, units…). Les TEXTES (titres, missives) sont dans src/locales/<langue>/orders.json. Voir data/docs/COMMANDES.md.",
+	"homeWorld": "base",
+	"active": { "choice": "guerre", "is": "oui" },
+	"crisis": { "score": "crise", "perDay": 0.5 },
+	"cadence": {
+		"curve": [
+			{ "upTo": 25, "days": [18, 26] },
+			{ "upTo": 60, "days": [10, 16] },
+			{ "upTo": 100, "days": [5, 9] }
+		],
+		"restDays": 6,
+		"firstDays": 6
+	},
+	"delay": { "days": 6, "crisis": 3 },
+	"orders": {
+		"premiere-commande": {
+			"auto": false,
+			"deadlineDays": 16,
+			"partner": "metropole",
+			"items": [{ "resource": "wood", "amount": 20 }],
+			"onTime": [{ "type": "addScore", "score": "crise", "amount": -5 }],
+			"failure": [{ "type": "addScore", "score": "crise", "amount": 4 }]
+		},
+		"ravitaillement": {
+			"weight": 3,
+			"deadlineDays": 14,
+			"partner": "metropole",
+			"items": [
+				{ "resource": "wood", "share": 0.3, "step": 10 },
+				{ "resource": "stone", "share": 0.2, "step": 10 }
+			],
+			"onTime": [{ "type": "addScore", "score": "crise", "amount": -8 }],
+			"failure": [{ "type": "addScore", "score": "crise", "amount": 6 }]
+		},
+		"tribut": {
+			"weight": 2,
+			"deadlineDays": 12,
+			"partner": "metropole",
+			"items": [{ "resource": "gold", "share": 0.25 }],
+			"onTime": [{ "type": "addScore", "score": "crise", "amount": -8 }],
+			"failure": [{ "type": "addScore", "score": "crise", "amount": 6 }]
+		},
+		"renforts-au-front": {
+			"weight": 1,
+			"if": { "phase": 3 },
+			"deadlineDays": 16,
+			"partner": "metropole",
+			"items": [
+				{ "resource": "gold", "amount": 100 },
+				{ "resource": "wood", "amount": 20 },
+				{ "unit": "fantassin", "count": 2 }
+			],
+			"onTime": [{ "type": "addScore", "score": "crise", "amount": -12 }],
+			"failure": [{ "type": "addScore", "score": "crise", "amount": 8 }]
+		}
+	}
+}

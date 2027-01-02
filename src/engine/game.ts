@@ -15,6 +15,8 @@
  *   - une option du joueur (langue, volume…) -> options/options.ts ; `game.options` les lit et les mémorise
  */
 import { updateExpeditions } from "./systems/expeditions";
+import { updateOrders } from "./systems/orders";
+import { updateTrade } from "./systems/trade";
 import { clearEventOrigin } from "./systems/defense";
 import * as groupOrders from "./commands/groupOrders";
 import * as cursor from "./commands/cursor";
@@ -43,7 +45,6 @@ import { OptionsStore } from "../options/options";
 import type { GameData, GameEvent, GameState, GameView, Id, Prompt, World } from "./types";
 import { getLanguage, languageName, setLanguage, t } from "../i18n";
 import { relocalizeNames } from "./systems/localizeState";
-import { updateHealing } from "./systems/healing";
 
 export interface GameDeps {
 	/** Aléatoire (fixé par les tests). */
@@ -231,10 +232,11 @@ export class Game implements GameContext {
 		const w = this.world;
 		w.time += dt;
 		this.state.playTime += dt;
-		updateHealing(this, dt); // les soins des bâtiments (dispensaire), avant que les unités ne bougent
 		for (const u of [...w.units]) updateUnit(this, u, dt); // 1. les unités
 		updateRecruits(this, dt); //                               1b. le recrutement au campement (file d'attente)
 		updateExpeditions(this, dt);
+		updateOrders(this, dt); //                                 1d. les commandes de la métropole : chrono, délais, crise (systems/orders.ts)
+		updateTrade(this, dt); //                                  1c. les convois de commerce (sur toutes les cartes, voir systems/trade.ts)
 		updateIncomes(this, dt); //                                2. les revenus réguliers
 		if (!checkEvents(this)) checkObjective(this); //           3. évènements, sinon objectif
 		this.autosaveIfDue(dt); //                                 4. sauvegarde automatique

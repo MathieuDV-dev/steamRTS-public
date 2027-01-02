@@ -11,6 +11,16 @@
         }
       }
     },
+    "guerre": {
+      "options": {
+        "non": {
+          "label": "The metropolis is not at war"
+        },
+        "oui": {
+          "label": "The metropolis is at war"
+        }
+      }
+    },
     "levee-en-masse": {
       "options": {
         "non": {
@@ -24,7 +34,7 @@
     "garreth": {
       "options": {
         "daemon": {
-          "label": "Garreth bound to a daemon"
+          "label": "Garreth bound to a demon"
         },
         "robot": {
           "label": "Garreth roboticized"

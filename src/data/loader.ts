@@ -13,6 +13,7 @@ import type { GameData } from "../engine/types";
 import { checkAudio, checkMap, checkVeils } from "./validateMap";
 import { checkMusic, checkPlaylistRef } from "./validateMusic";
 import { checkObjectives } from "./validateObjectives";
+import { checkOrders } from "./validateOrders";
 import { checkPartners } from "./validatePartners";
 import { checkCondition, checkReward as checkStoryReward, checkStory } from "./validateStory";
 import { checkTriggers } from "./validateTriggers";
@@ -218,6 +219,7 @@ export function loadGameData(raw: RawData): GameData {
 	}))
 		need(false, message);
 	checkPartners(resources, need);
+	checkOrders(scenarios, { resources, jokers, units, music }, need);
 	need(Array.isArray(levels) && levels.length > 0, "town.json : au moins un niveau de campement est requis");
 	for (const l of levels ?? []) for (const k of Object.keys(l.slots ?? {})) need(has(buildings, k), `town.json : niveau ${l.level}, bâtiment inconnu "${k}"`);
 
@@ -267,14 +269,6 @@ export function loadGameData(raw: RawData): GameData {
 			);
 		}
 		for (const k of Object.keys(s.units ?? {})) need(has(units, k), `${at} : unité inconnue "${k}"`);
-		for (const list of ["required", "suggested"]) {
-			for (const [section, known] of Object.entries({ units, resources, buildings })) {
-				for (const [k, n] of Object.entries(s.expedition?.[list]?.[section] ?? {})) {
-					need(has(known, k), `${at} : expedition.${list}.${section} : "${k}" n'existe pas`);
-					need(typeof n === "number" && n > 0, `${at} : expedition.${list}.${section}."${k}" doit être un nombre > 0`);
-				}
-			}
-		}
 		checkObjectives(s, at, { buildings, resources, units, enemies }, need);
 		checkTriggers(s, at, need);
 		for (const ev of s.events ?? []) need(has(events, ev.event), `${at} : évènement inconnu "${ev.event}"`);

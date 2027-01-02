@@ -103,7 +103,7 @@ export const remaining = (c: Convoy): number => (c.phase === "out" ? c.outSecond
 
 /** Une phrase par convoi en route (pour le menu). */
 export const convoyLines = (ctx: GameContext): string[] =>
-	(ctx.state.convoys ?? []).map((c) => t("trade:convoyLine", { partner: partnerName(c.partner), give: listOf(ctx, c.give), take: listOf(ctx, c.take), time: describeDuration(ctx, remaining(c)) }));
+	(ctx.state.convoys ?? []).map((c) => c.orderSeq !== undefined ? t("trade:orderConvoyLine", { partner: partnerName(c.partner), give: listOf(ctx, c.give), time: describeDuration(ctx, Math.max(0, c.outSeconds - c.timer)) }) : t("trade:convoyLine", { partner: partnerName(c.partner), give: listOf(ctx, c.give), take: listOf(ctx, c.take), time: describeDuration(ctx, remaining(c)) }));
 
 function dispatch(ctx: GameContext, partner: Id, give: Record<Id, number>, take: Record<Id, number>): void {
 	const w = ctx.world;
@@ -169,6 +169,7 @@ export function updateTrade(ctx: GameContext, dt: number): void {
 	const convoys = ctx.state.convoys;
 	if (!convoys?.length) return;
 	for (const c of [...convoys]) {
+		if (c.orderSeq !== undefined) continue; // convoi de commande : systems/orders.ts
 		c.timer += dt;
 		if (c.phase === "out" && c.timer >= c.outSeconds) {
 			c.timer -= c.outSeconds;

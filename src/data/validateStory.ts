@@ -6,6 +6,7 @@
  * checkReward REMPLACE les trois validations de récompenses qui existaient (loader.ts pour les choix d'évènement, loader.ts pour
  * les récompenses de scénario, loadPhases.ts) : un nouveau type d'effet ne s'ajoute plus qu'ICI, dans applyReward et describeReward.
  */
+import { ORDERS } from "../engine/systems/ordersConfig";
 import { STATS } from "../engine/systems/stats";
 import { STORY } from "../engine/systems/story";
 import type { MusicData } from "../engine/types";
@@ -87,6 +88,8 @@ export function checkReward(r: Loose, where: string, tables: RewardTables, need:
 		case "addScore":
 			need(has(STORY.scores, r.score), `${where} : récompense addScore, jauge inconnue "${r.score}" (story.json > scores)`);
 			return need(isNum(r.amount), `${where} : récompense addScore, amount doit être un nombre`);
+		case "order":
+			return need(has(ORDERS, r.order), `${where} : récompense order, commande inconnue "${r.order}" (orders.json)`);
 		case "units":
 			need(has(tables.units, r.kind), `${where} : récompense units, unité inconnue "${r.kind}" (kind)`);
 			return need(Number.isInteger(r.count) && r.count >= 1, `${where} : récompense units, count doit être un entier >= 1`);

@@ -5,6 +5,7 @@ import type { GameContext } from '../context';
 import { describeActivity, describeCell, describeJokers, describeLook, describeObjective, describeStock } from '../describe';
 import { cellLabel } from '../grid';
 import { describeUnknownAround } from '../systems/discovery';
+import { describeOrdersNow } from '../systems/orders';
 import { describeSupply } from '../systems/supply';
 import { selectedUnit } from './orders';
 import { t } from '../../i18n';
@@ -17,7 +18,7 @@ export function info(ctx: GameContext, kind: InfoKind): void {
     case 'inventory':
       return ctx.say(`${describeStock(ctx)} ${describeSupply(ctx)} ${describeJokers(ctx)}`);
     case 'objective':
-      return ctx.say(describeObjective(ctx));
+      return ctx.say([describeObjective(ctx), describeOrdersNow(ctx)].filter(Boolean).join(' '));
     case 'look':
       return ctx.say(describeLook(ctx));
     case 'units':

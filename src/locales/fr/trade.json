@@ -11,6 +11,7 @@
   "convoys": "Convois en route ({{count}})…",
   "convoysTitle": "Convois en route",
   "noConvoy": "Aucun convoi en route.",
+  "orderConvoyLine": "Convoi de commande pour {{partner}} : {{give}}. Arrivée dans {{time}}.",
   "convoyLine": "Convoi pour {{partner}} : {{give}} contre {{take}}. Retour dans {{time}}.",
   "goodSell": "{{label}} : {{have}} en stock, {{price}} or l'unité",
   "goodBuy": "{{label}} : {{have}} en stock, {{price}} or l'unité à l'achat",

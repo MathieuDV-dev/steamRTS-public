@@ -11,6 +11,8 @@
  *
  * { "type": "units", "kind": "ouvrier", "count": 2 } fait arriver des renforts au campement de la carte en cours (systems/grant.ts).
  *
+ * { "type": "order", "order": "premiere-commande" } ouvre tout de suite une commande de la métropole (systems/orders.ts).
+ *
  * Pour ajouter un type de récompense :
  *   1. l'ajouter à `RewardDef` (types.ts)
  *   2. ajouter un `case` dans applyReward() ET describeReward() ci-dessous.
@@ -20,6 +22,7 @@ import { giveXpToHeroes } from "./heroes/xp";
 import { addIncome } from "./incomes";
 import { grantUnits } from "./grant";
 import { giveJoker } from "./jokers";
+import { openOrder } from "./orders";
 import { skipEvents } from "./signals";
 import { addScore, setChoice } from "./story";
 import { transformUnit } from "./transform";
@@ -49,6 +52,8 @@ export function applyReward(ctx: GameContext, r: RewardDef, scenario: ScenarioDe
 			return ctx.setMusic?.("scene", r.playlist);
 		case "units":
 			return grantUnits(ctx, r.kind, r.count);
+		case "order":
+			return void openOrder(ctx, r.order, true);
 	}
 }
 
@@ -59,6 +64,8 @@ export function describeReward(ctx: GameContext, r: RewardDef): string {
 			return t("rewards:income", { amount: r.amount, label: ctx.data.resources[r.resource].label, every: t("common:seconds", { count: r.everySeconds }) });
 		case "joker":
 			return t("rewards:joker", { n: r.count, label: ctx.data.jokers[r.joker].label });
+		case "order":
+			return t("rewards:order");
 		case "units": {
 			const def = ctx.data.units[r.kind];
 			return t("rewards:units", { count: r.count, label: r.count > 1 ? (def.labelPlural ?? def.label) : def.label });
